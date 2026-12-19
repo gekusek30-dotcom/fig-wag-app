@@ -106,25 +106,20 @@ function routineCounted(){
  const app=$("#routineApp").value,seen=new Set();
  const items=routineItems.map((it,index)=>({id:it.id,index,record:records.find(x=>x.id===it.id),dismount:Boolean(it.dismount)})).filter(x=>x.record).filter(x=>{if(seen.has(x.id))return false;seen.add(x.id);return true;});
  if(app==="VT")return items;
- const score=x=>x.record.difficultyValue??-1;
- const isDmt=x=>routineIsDismount(x.record)||(app==="FX"&&x.dismount);
+ const score=x=>typeof x.record.difficultyValue==="number"?x.record.difficultyValue:-1;
+ const isDmt=x=>app==="UB"||app==="BB"?routineIsDismount(x.record):app==="FX"&&x.dismount&&routineType(x.record)==="Acro";
  const dmts=items.filter(isDmt),dmt=dmts.length?dmts[dmts.length-1]:null;
  if(app==="UB"){
   const rest=items.filter(x=>!routineIsDismount(x.record)).sort((a,b)=>score(b)-score(a));
   return [...rest.slice(0,dmt?7:8),...(dmt?[dmt]:[])].sort((a,b)=>a.index-b.index);
  }
- if(app==="BB"||app==="FX"){
-  const dance=items.filter(x=>routineType(x.record)==="Dance").sort((a,b)=>score(b)-score(a));
-  const acro=items.filter(x=>routineType(x.record)==="Acro").sort((a,b)=>score(b)-score(a));
-  const selectedDance=dance.slice(0,3);
-  const selectedAcro=dmt&&routineType(dmt.record)==="Acro"
-   ?[dmt,...acro.filter(x=>x.id!==dmt.id).slice(0,2)]
-   :acro.slice(0,3);
-  const selected=[...selectedDance,...selectedAcro];
-  const optional=items.filter(x=>!selected.some(y=>y.id===x.id)).sort((a,b)=>score(b)-score(a)).slice(0,2);
-  return [...selected,...optional].sort((a,b)=>a.index-b.index);
+ const selected=items.slice().sort((a,b)=>score(b)-score(a)).slice(0,8);
+ if(dmt&&!selected.some(x=>x.id===dmt.id)){
+  selected.sort((a,b)=>score(a)-score(b));
+  selected.shift();
+  selected.push(dmt);
  }
- return items.slice(0,8);
+ return selected.sort((a,b)=>a.index-b.index);
 }
 function routineRenderSequence(){
  const app=$("#routineApp").value;
