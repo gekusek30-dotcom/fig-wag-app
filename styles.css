@@ -39,3 +39,6 @@ dialog{max-height:calc(100dvh - 28px);overflow-y:auto;overscroll-behavior:contai
 }
 button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
 button{touch-action:manipulation}
+
+/* Disabled candidate: this FIG element is already present in the routine */
+.routine-add:disabled{opacity:.55;cursor:not-allowed;background:#263444;border-color:#3a4a5d;color:#aab7c6}
