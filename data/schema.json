@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gekusek30-dotcom.github.io/fig-wag-app/data/schema.json",
+  "title": "FIG WAG element record",
+  "description": "Schema for verified Women's Artistic Gymnastics Code of Points data. Do not populate from memory or unofficial examples.",
+  "type": "object",
+  "required": [
+    "id",
+    "apparatus",
+    "catalogNumber",
+    "name",
+    "source"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Stable internal identifier, not a FIG catalogue number."
+    },
+    "apparatus": {
+      "enum": [
+        "VT",
+        "UB",
+        "BB",
+        "FX"
+      ]
+    },
+    "catalogNumber": {
+      "type": "string",
+      "description": "Exact number printed in the applicable FIG table; preserve formatting."
+    },
+    "name": {
+      "type": "string",
+      "description": "Official English element name/description."
+    },
+    "namePl": {
+      "type": "string",
+      "description": "Polish translation; never replace the official English wording."
+    },
+    "difficultyGroup": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "A-I or further official category where applicable; null for vaults."
+    },
+    "difficultyValue": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Official value; null until verified."
+    },
+    "elementType": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "technicalCriteria": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "document",
+        "edition",
+        "page"
+      ],
+      "properties": {
+        "document": {
+          "type": "string"
+        },
+        "edition": {
+          "type": "string"
+        },
+        "publicationDate": {
+          "type": "string"
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "verifiedAt": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "status": {
+      "enum": [
+        "verified",
+        "needs-review",
+        "superseded"
+      ]
+    }
+  },
+  "additionalProperties": false
+}
