@@ -160,7 +160,8 @@ function routineRenderSummary(){
   const needed=$("#routinePhase").value==="qualification"?1:2,distinct=new Set(items.map(x=>x.id));
   dv=items.slice(0,needed).reduce((s,x)=>s+(x.difficultyValue||0),0);
   if(items.length!==needed){valid=false;status.push("Plan skoku powinien zawierać "+needed+" skok(i).")}
-  if(needed===2&&distinct.size<2){valid=false;status.push("W finale przyrządu wybierz dwa różne skoki.")}
+  if(needed===2&&distinct.size<2){valid=false;status.push("W kwalifikacji do finału skoku i w finale wybierz dwa różne skoki.")}
+  if(needed===2&&items.length>=2){const groups=items.slice(0,2).map(x=>String(x.group??""));if(!groups[0]||!groups[1]||groups[0]===groups[1]){valid=false;status.push("Dwa skoki muszą pochodzić z różnych grup skoków FIG. Wybrano grupy: "+(groups[0]||"brak")+" i "+(groups[1]||"brak")+".")}}
   if(needed===2&&items.length>=2)dv=items.slice(0,2).reduce((s,x)=>s+(x.difficultyValue||0),0)/2;
   status.push("Wartość pokazana jako "+(needed===2?"średnia dwóch skoków":"wartość jednego skoku")+".");
  }else{
