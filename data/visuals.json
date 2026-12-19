@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
-  "description": "Rejestr wyłącznie własnych, zweryfikowanych animacji WAG. Każdy materiał wymaga metadanych weryfikacji względem źródła FIG.",
+  "schemaVersion": 3,
+  "description": "Rejestr wyłącznie własnych, zweryfikowanych animacji WAG. Każdy materiał wymaga metadanych weryfikacji względem źródła FIG oraz opisu co najmniej trzech faz ruchu.",
   "elements": {}
 }
