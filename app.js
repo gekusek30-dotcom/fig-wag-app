@@ -81,13 +81,13 @@ function routineType(x){
 }
 function routineLoad(){
  const saved=readLocal(ROUTINE_KEY,null);if(!saved||typeof saved!=="object")return;
- $("#routineAthlete").value=saved.athlete||"";$("#routineApp").value=saved.app||"UB";$("#routinePhase").value=saved.phase||"qualification";
+ $("#routineAthlete").value=saved.athlete||"";$("#routineCompetition").value=saved.competition||"";$("#routineDate").value=saved.date||"";$("#routineCategory").value=saved.category||"";$("#routineApp").value=saved.app||"UB";$("#routinePhase").value=saved.phase||"qualification";
  routineItems=Array.isArray(saved.items)?saved.items.filter(x=>x&&typeof x.id==="string").map(x=>({...x})): [];
  routineChecks=saved.checks&&typeof saved.checks==="object"?saved.checks:{};
  routineConnections=saved.connections&&typeof saved.connections==="object"?saved.connections:{};
 }
 function routineSave(silent=false){
- const data={athlete:$("#routineAthlete").value,app:$("#routineApp").value,phase:$("#routinePhase").value,items:routineItems,checks:routineChecks,connections:routineConnections};
+ const data={athlete:$("#routineAthlete").value.trim(),competition:$("#routineCompetition").value.trim(),date:$("#routineDate").value,category:$("#routineCategory").value.trim(),app:$("#routineApp").value,phase:$("#routinePhase").value,items:routineItems,checks:routineChecks,connections:routineConnections};
  try{localStorage.setItem(ROUTINE_KEY,JSON.stringify(data));$("#routineSaved").textContent=silent?"Zapisano lokalnie.":"Układ zapisany na tym urządzeniu."}catch{$("#routineSaved").textContent="Nie udało się zapisać. Pamięć przeglądarki może być niedostępna."}
 }
 function routineRenderCandidates(){
@@ -152,6 +152,8 @@ function routineRenderRequirements(){
 function routineRenderSummary(){
  const app=$("#routineApp").value,items=routineItems.map(it=>({...records.find(x=>x.id===it.id),_routineDismount:Boolean(it.dismount)})).filter(x=>x.id);
  let dv=0,cr=0,valid=true,status=[];
+ const athlete=$("#routineAthlete").value.trim(),competition=$("#routineCompetition").value.trim(),date=$("#routineDate").value,category=$("#routineCategory").value.trim();
+ if(!athlete||!competition||!date||!category){valid=false;status.push("Uzupełnij wymagane dane startu: zawodniczka, zawody, data i klasa/kategoria.");}
  if(app==="VT"){
   const needed=$("#routinePhase").value==="qualification"?1:2,distinct=new Set(items.map(x=>x.id));
   dv=items.slice(0,needed).reduce((s,x)=>s+(x.difficultyValue||0),0);
@@ -184,5 +186,6 @@ $("#routineApp").addEventListener("change",routineChangeApp);
 $("#routinePhase").addEventListener("change",()=>{routineRenderSequence();routineRenderSummary();routineSave(true)});
 $("#routineSearch").addEventListener("input",routineRenderCandidates);
 $("#routineClear").onclick=()=>{if(!confirm("Wyczyścić aktualny układ?"))return;routineItems=[];routineChecks={};routineRender();routineSave(true)};
-$("#routineSave").onclick=()=>routineSave(false);
+["#routineAthlete","#routineCompetition","#routineDate","#routineCategory"].forEach(s=>$(s).addEventListener("input",()=>{routineRenderSummary();routineSave(true)}));
+$("#routineSave").onclick=()=>{const missing=["#routineAthlete","#routineCompetition","#routineDate","#routineCategory"].filter(s=>!$(s).value.trim());if(missing.length){$("#routineSaved").textContent="Nie można zapisać: uzupełnij zawodniczkę, zawody, datę i klasę/kategorię.";$(missing[0]).focus();return;}routineSave(false)};
 routineLoad();routineRender();
