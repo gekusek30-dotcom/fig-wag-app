@@ -41,10 +41,9 @@ for (const file of files) {
     if (simpleGroup && item.difficultyValue !== null && item.difficultyValue !== undefined && Math.round(item.difficultyValue * 10) !== group.charCodeAt(0) - 64) fail(item.id + ": grupa i wartość trudności są niespójne.");
     if (conditionalGroup && item.difficultyValue !== null && item.difficultyValue !== undefined) fail(item.id + ": grupa warunkowa nie może mieć stałej wartości liczbowej.");
     if (combinedGroup && typeof item.difficultyValue === "number") {
-      const bounds = group.split("/").map(letter => letter.charCodeAt(0) - 64);
-      const minValue = Math.min(...bounds) / 10;
-      const maxValue = Math.max(...bounds) / 10;
-      if (item.difficultyValue < minValue || item.difficultyValue > maxValue) fail(item.id + ": wartość trudności nie mieści się w zakresie grupy " + group + ".");
+      const allowedValues = group.split("/").map(letter => (letter.charCodeAt(0) - 64) / 10);
+      const matchesAllowedGroup = allowedValues.some(value => Math.abs(item.difficultyValue - value) < 1e-9);
+      if (!matchesAllowedGroup) fail(item.id + ": wartość trudności nie odpowiada żadnej literze grupy " + group + ".");
     }
     if (ids.has(item.id)) fail("Powtórzone id: " + item.id);
     ids.add(item.id);
