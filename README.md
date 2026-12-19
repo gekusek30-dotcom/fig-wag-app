@@ -18,6 +18,14 @@ Otwórz **Settings → Pages**, a następnie ustaw **Build and deployment → So
 
 Docelowy adres: https://gekusek30-dotcom.github.io/fig-wag-app/
 
+## Fundament zweryfikowanej bazy
+
+- `data/schema.json` — schemat rekordu elementu FIG z pochodzeniem i statusem weryfikacji.
+- `docs/source-register.md` — oficjalne źródła FIG i zakres tabel w edycji 2025–2028.
+- `docs/data-model.md` — zasady modelowania katalogu i silnika punktacji.
+
+Pełny katalog nie został jeszcze zaimportowany. Do czasu weryfikacji rekordy demonstracyjne pozostają nieoficjalne.
+
 ## Kolejne etapy
 1. Weryfikacja pełnego katalogu z aktualnym Code of Points WAG i Tables of Elements FIG.
 2. Model danych z numerem katalogowym, grupą, wartością, opisem i źródłem.
