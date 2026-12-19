@@ -82,3 +82,8 @@ Aplikacja: https://gekusek30-dotcom.github.io/fig-wag-app/
 2. Pełne reguły D-score, wymagań kompozycyjnych, połączeń, bonusów i potrąceń.
 3. Testy eksperckie zgodności danych i punktacji z aktualnymi dokumentami FIG.
 4. Multimedia, materiały szkoleniowe i aktualności FIG.
+
+
+### D-score planning
+
+The routine builder is limited to D-score planning (not E-score or execution deductions). For BB and FX, the preview selects up to three Dance, three Acro and two optional counting elements, with the dismount included among the counting elements. On FX, the coach marks the specific dismount salto in the final acrobatic line. CR confirmations remain manual. CV and SB are not yet calculated, so the displayed total is a partial D-score preview, not an official D-jury score.
