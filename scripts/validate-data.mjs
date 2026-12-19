@@ -39,7 +39,13 @@ for (const file of files) {
     // Vault records use numeric difficulty values, not letter groups.
     if (apparatus !== "VT" && !simpleGroup && !combinedGroup && !conditionalGroup) fail((item.id || file) + ": nieprawidłowa grupa trudności.");
     if (simpleGroup && item.difficultyValue !== null && item.difficultyValue !== undefined && Math.round(item.difficultyValue * 10) !== group.charCodeAt(0) - 64) fail(item.id + ": grupa i wartość trudności są niespójne.");
-    if ((combinedGroup || conditionalGroup) && item.difficultyValue !== null && item.difficultyValue !== undefined) fail(item.id + ": grupa łączona/warunkowa nie może mieć jednej wartości liczbowej.");
+    if (conditionalGroup && item.difficultyValue !== null && item.difficultyValue !== undefined) fail(item.id + ": grupa warunkowa nie może mieć stałej wartości liczbowej.");
+    if (combinedGroup && typeof item.difficultyValue === "number") {
+      const bounds = group.split("/").map(letter => letter.charCodeAt(0) - 64);
+      const minValue = Math.min(...bounds) / 10;
+      const maxValue = Math.max(...bounds) / 10;
+      if (item.difficultyValue < minValue || item.difficultyValue > maxValue) fail(item.id + ": wartość trudności nie mieści się w zakresie grupy " + group + ".");
+    }
     if (ids.has(item.id)) fail("Powtórzone id: " + item.id);
     ids.add(item.id);
     const key = apparatus + ":" + item.catalogNumber;
@@ -50,6 +56,6 @@ for (const file of files) {
     if (item.difficultyValue !== null && item.difficultyValue !== undefined && (typeof item.difficultyValue !== "number" || !Number.isFinite(item.difficultyValue))) fail(item.id + ": nieprawidłowa wartość trudności.");
   }
 }
+if (process.exitCode) process.exit(process.exitCode);
 console.log("FIG WAG data validation passed");
 console.log(JSON.stringify({ total, counts, files: files.length, uniqueIds: ids.size, uniqueCatalogNumbers: catalogNumbers.size }, null, 2));
-if (process.exitCode) process.exit(process.exitCode);
