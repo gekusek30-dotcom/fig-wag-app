@@ -1,4 +1,4 @@
-const C="fig-wag-v2";
+const C="fig-wag-v3";
 const ASSETS=["./","./index.html","./styles.css","./app.js","./manifest.webmanifest","./icons/fig-wag.svg","./data/vault.json","./data/uneven-bars.json","./data/uneven-bars-casts.json","./data/uneven-bars-giant-stalder.json"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(C).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
