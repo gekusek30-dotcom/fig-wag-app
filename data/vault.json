@@ -41,7 +41,8 @@
         "verifiedAt": "2026-12-19",
         "page": 60
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód"
     },
     {
       "id": "VT-1.01",
@@ -56,7 +57,8 @@
         "verifiedAt": "2026-12-19",
         "page": 60
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód z półobrotem na rękach i półobrotem w locie"
     },
     {
       "id": "VT-1.02",
@@ -71,7 +73,8 @@
         "verifiedAt": "2026-12-19",
         "page": 60
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód z półobrotem na rękach i pełnym obrotem w locie"
     },
     {
       "id": "VT-1.03",
@@ -86,7 +89,8 @@
         "verifiedAt": "2026-12-19",
         "page": 60
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód z półobrotem na rękach i obrotem 1½ w locie (Kim)"
     },
     {
       "id": "VT-1.04",
@@ -101,7 +105,8 @@
         "verifiedAt": "2026-12-19",
         "page": 60
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód z półobrotem na rękach i podwójnym obrotem w locie"
     },
     {
       "id": "VT-1.05",
@@ -116,7 +121,8 @@
         "verifiedAt": "2026-12-19",
         "page": 60
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód z półobrotem na rękach i obrotem 2½ w locie"
     },
     {
       "id": "VT-1.10",
@@ -131,7 +137,8 @@
         "verifiedAt": "2026-12-19",
         "page": 60
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Skok Yamashity"
     },
     {
       "id": "VT-1.11",
@@ -146,7 +153,8 @@
         "verifiedAt": "2026-12-19",
         "page": 60
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Skok Yamashity z półobrotem w locie"
     },
     {
       "id": "VT-1.12",
@@ -161,7 +169,8 @@
         "verifiedAt": "2026-12-19",
         "page": 60
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Skok Yamashity z pełnym obrotem w locie"
     },
     {
       "id": "VT-1.20",
@@ -176,7 +185,8 @@
         "verifiedAt": "2026-12-19",
         "page": 61
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód z półobrotem na rękach i odbiciem do lądowania"
     },
     {
       "id": "VT-1.21",
@@ -191,7 +201,8 @@
         "verifiedAt": "2026-12-19",
         "page": 61
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód z półobrotem na rękach i półobrotem w locie"
     },
     {
       "id": "VT-1.22",
@@ -206,7 +217,8 @@
         "verifiedAt": "2026-12-19",
         "page": 61
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód z półobrotem na rękach i pełnym obrotem w locie"
     },
     {
       "id": "VT-1.23",
@@ -221,7 +233,8 @@
         "verifiedAt": "2026-12-19",
         "page": 61
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód z półobrotem na rękach i obrotem 1½ w locie"
     },
     {
       "id": "VT-1.24",
@@ -236,7 +249,8 @@
         "verifiedAt": "2026-12-19",
         "page": 61
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód z półobrotem na rękach i podwójnym obrotem w locie"
     },
     {
       "id": "VT-1.30",
@@ -251,7 +265,8 @@
         "verifiedAt": "2026-12-19",
         "page": 61
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód z pełnym obrotem na rękach i przerzutem w przód w locie"
     },
     {
       "id": "VT-1.31",
@@ -266,7 +281,8 @@
         "verifiedAt": "2026-12-19",
         "page": 61
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód z pełnym obrotem na rękach i pełnym obrotem w locie (Korbut)"
     },
     {
       "id": "VT-1.40",
@@ -281,7 +297,8 @@
         "verifiedAt": "2026-12-19",
         "page": 62
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Rundak, fiflak i odbicie do lądowania"
     },
     {
       "id": "VT-1.50",
@@ -296,7 +313,8 @@
         "verifiedAt": "2026-12-19",
         "page": 62
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Rundak, fiflak z półobrotem na rękach i przerzut w przód w locie"
     },
     {
       "id": "VT-1.51",
@@ -311,7 +329,8 @@
         "verifiedAt": "2026-12-19",
         "page": 62
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Rundak, fiflak z półobrotem na rękach i półobrotem w locie"
     },
     {
       "id": "VT-1.52",
@@ -326,7 +345,8 @@
         "verifiedAt": "2026-12-19",
         "page": 62
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Rundak, fiflak z półobrotem na rękach i pełnym obrotem w locie"
     },
     {
       "id": "VT-1.53",
@@ -341,7 +361,8 @@
         "verifiedAt": "2026-12-19",
         "page": 62
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Rundak, fiflak z półobrotem na rękach i obrotem 1½ w locie"
     },
     {
       "id": "VT-1.60",
@@ -356,7 +377,8 @@
         "verifiedAt": "2026-12-19",
         "page": 62
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Rundak, fiflak z pełnym obrotem na rękach i odbicie do lądowania"
     },
     {
       "id": "VT-1.61",
@@ -371,7 +393,8 @@
         "verifiedAt": "2026-12-19",
         "page": 62
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Rundak, fiflak z pełnym obrotem na rękach i półobrotem w locie"
     },
     {
       "id": "VT-1.62",
@@ -386,7 +409,8 @@
         "verifiedAt": "2026-12-19",
         "page": 62
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Rundak, fiflak z pełnym obrotem na rękach i pełnym obrotem w locie"
     },
     {
       "id": "VT-2.10",
@@ -401,7 +425,8 @@
         "verifiedAt": "2026-12-19",
         "page": 63
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód do salta w przód kucznego"
     },
     {
       "id": "VT-2.11",
@@ -416,7 +441,8 @@
         "verifiedAt": "2026-12-19",
         "page": 63
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód do salta kucznego w przód z półśrubem; także salto w tył po półobrocie"
     },
     {
       "id": "VT-2.12",
@@ -431,7 +457,8 @@
         "verifiedAt": "2026-12-19",
         "page": 63
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód do salta kucznego w przód z pełną śrubą"
     },
     {
       "id": "VT-2.13",
@@ -446,7 +473,8 @@
         "verifiedAt": "2026-12-19",
         "page": 63
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód do salta kucznego w przód z półtorą śrubą"
     },
     {
       "id": "VT-2.20",
@@ -461,7 +489,8 @@
         "verifiedAt": "2026-12-19",
         "page": 63
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód do salta łamanego w przód"
     },
     {
       "id": "VT-2.21",
@@ -476,7 +505,8 @@
         "verifiedAt": "2026-12-19",
         "page": 63
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód do salta łamanego w przód z półśrubem; także salto w tył po półobrocie"
     },
     {
       "id": "VT-2.22",
@@ -491,7 +521,8 @@
         "verifiedAt": "2026-12-19",
         "page": 63
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód do salta łamanego w przód z pełną śrubą (Chusovitina)"
     },
     {
       "id": "VT-2.30",
@@ -506,7 +537,8 @@
         "verifiedAt": "2026-12-19",
         "page": 64
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód do salta prostego w przód (Evdokimova)"
     },
     {
       "id": "VT-2.31",
@@ -521,7 +553,8 @@
         "verifiedAt": "2026-12-19",
         "page": 64
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód do salta prostego w przód z półśrubem (Wang)"
     },
     {
       "id": "VT-2.32",
@@ -536,7 +569,8 @@
         "verifiedAt": "2026-12-19",
         "page": 64
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód do salta prostego w przód z pełną śrubą"
     },
     {
       "id": "VT-2.33",
@@ -551,7 +585,8 @@
         "verifiedAt": "2026-12-19",
         "page": 64
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód do salta prostego w przód z półtorą śrubą (Chusovitina)"
     },
     {
       "id": "VT-2.34",
@@ -566,7 +601,8 @@
         "verifiedAt": "2026-12-19",
         "page": 64
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód do salta prostego w przód z podwójną śrubą (Yeo)"
     },
     {
       "id": "VT-2.40",
@@ -581,7 +617,8 @@
         "verifiedAt": "2026-12-19",
         "page": 64
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód z pełnym obrotem na rękach do salta kucznego w przód (Davydova)"
     },
     {
       "id": "VT-2.41",
@@ -596,7 +633,8 @@
         "verifiedAt": "2026-12-19",
         "page": 64
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód z pełnym obrotem na rękach do salta łamanego w przód"
     },
     {
       "id": "VT-2.50",
@@ -611,7 +649,8 @@
         "verifiedAt": "2026-12-19",
         "page": 64
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przerzut w przód do podwójnego salta kucznego w przód (Produnova)"
     },
     {
       "id": "VT-3.10",
@@ -626,7 +665,8 @@
         "verifiedAt": "2026-12-19",
         "page": 65
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Tsukahara kuczna (Tourischeva)"
     },
     {
       "id": "VT-3.11",
@@ -641,7 +681,8 @@
         "verifiedAt": "2026-12-19",
         "page": 65
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Tsukahara kuczna z półśrubem"
     },
     {
       "id": "VT-3.12",
@@ -656,7 +697,8 @@
         "verifiedAt": "2026-12-19",
         "page": 65
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Tsukahara kuczna z pełną śrubą (Kim)"
     },
     {
       "id": "VT-3.13",
@@ -671,7 +713,8 @@
         "verifiedAt": "2026-12-19",
         "page": 65
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Tsukahara kuczna z półtorą śrubą"
     },
     {
       "id": "VT-3.14",
@@ -686,7 +729,8 @@
         "verifiedAt": "2026-12-19",
         "page": 65
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Tsukahara kuczna z podwójną śrubą"
     },
     {
       "id": "VT-3.20",
@@ -701,7 +745,8 @@
         "verifiedAt": "2026-12-19",
         "page": 65
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Tsukahara łamana"
     },
     {
       "id": "VT-3.30",
@@ -716,7 +761,8 @@
         "verifiedAt": "2026-12-19",
         "page": 65
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Tsukahara prosta"
     },
     {
       "id": "VT-3.31",
@@ -731,7 +777,8 @@
         "verifiedAt": "2026-12-19",
         "page": 65
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Tsukahara prosta z półśrubem"
     },
     {
       "id": "VT-3.32",
@@ -746,7 +793,8 @@
         "verifiedAt": "2026-12-19",
         "page": 65
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Tsukahara prosta z pełną śrubą (Kim)"
     },
     {
       "id": "VT-3.33",
@@ -761,7 +809,8 @@
         "verifiedAt": "2026-12-19",
         "page": 65
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Tsukahara prosta z półtorą śrubą"
     },
     {
       "id": "VT-3.34",
@@ -776,7 +825,8 @@
         "verifiedAt": "2026-12-19",
         "page": 65
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Tsukahara prosta z podwójną śrubą (Zamolodchikova)"
     },
     {
       "id": "VT-3.35",
@@ -791,7 +841,8 @@
         "verifiedAt": "2026-12-19",
         "page": 65
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Tsukahara prosta z obrotem 2½"
     },
     {
       "id": "VT-4.10",
@@ -806,7 +857,8 @@
         "verifiedAt": "2026-12-19",
         "page": 66
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Rundak, fiflak do salta kucznego w tył (Yurchenko)"
     },
     {
       "id": "VT-4.11",
@@ -821,7 +873,8 @@
         "verifiedAt": "2026-12-19",
         "page": 66
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Rundak, fiflak do salta kucznego w tył z półśrubem"
     },
     {
       "id": "VT-4.12",
@@ -836,7 +889,8 @@
         "verifiedAt": "2026-12-19",
         "page": 66
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Rundak, fiflak do salta kucznego w tył z pełną śrubą"
     },
     {
       "id": "VT-4.13",
@@ -851,7 +905,8 @@
         "verifiedAt": "2026-12-19",
         "page": 66
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Rundak, fiflak do salta kucznego w tył z półtorą śrubą"
     },
     {
       "id": "VT-4.14",
@@ -866,7 +921,8 @@
         "verifiedAt": "2026-12-19",
         "page": 66
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Rundak, fiflak do salta kucznego w tył z podwójną śrubą (Dungelova)"
     },
     {
       "id": "VT-4.20",
@@ -881,7 +937,8 @@
         "verifiedAt": "2026-12-19",
         "page": 66
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Rundak, fiflak do salta łamanego w tył"
     },
     {
       "id": "VT-5.10",
@@ -896,7 +953,8 @@
         "verifiedAt": "2026-12-19",
         "page": 69
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Rundak, fiflak z półobrotem na rękach do salta kucznego w przód (Ivantcheva)"
     },
     {
       "id": "VT-5.11",
@@ -911,7 +969,8 @@
         "verifiedAt": "2026-12-19",
         "page": 69
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Rundak, fiflak z półobrotem na rękach do salta kucznego w przód z półśrubem; także wariant w tył (Servente)"
     },
     {
       "id": "VT-5.12",
@@ -926,7 +985,8 @@
         "verifiedAt": "2026-12-19",
         "page": 69
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Rundak, fiflak z półobrotem na rękach do salta kucznego w przód z pełną śrubą"
     },
     {
       "id": "VT-5.13",
@@ -941,7 +1001,8 @@
         "verifiedAt": "2026-12-19",
         "page": 69
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Rundak, fiflak z półobrotem na rękach do salta kucznego w przód z półtorą śrubą (Khorkina)"
     },
     {
       "id": "VT-5.20",
@@ -956,7 +1017,8 @@
         "verifiedAt": "2026-12-19",
         "page": 69
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Rundak, fiflak z półobrotem na rękach do salta łamanego w przód (Omelianchik)"
     },
     {
       "id": "VT-5.21",
@@ -971,7 +1033,8 @@
         "verifiedAt": "2026-12-19",
         "page": 69
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Rundak, fiflak z półobrotem na rękach do salta łamanego w przód z półśrubem; także wariant w tył (Podkopayeva)"
     },
     {
       "id": "VT-5.22",
@@ -986,7 +1049,8 @@
         "verifiedAt": "2026-12-19",
         "page": 69
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Rundak, fiflak z półobrotem na rękach do salta łamanego w przód z pełną śrubą"
     }
   ]
 }

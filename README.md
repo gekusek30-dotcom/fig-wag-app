@@ -55,7 +55,7 @@ Pełny katalog nie został jeszcze zaimportowany. Do czasu weryfikacji rekordy d
 
 
 ### Zakres UB — aktualizacja
-- Dodano częściowy, zweryfikowany katalog 5.000 Pike Circles (strony 94–99 Code of Points, wyd. 1.1; 30 opisanych rekordów).
+- Dodano częściowy, zweryfikowany katalog 5.000 Pike Circles (strony 94–99 Code of Points, wyd. 1.1; 31 opisanych rekordów).
 - Opisy są krótkimi parafrazami; puste komórki nie są prezentowane jako elementy.
 - Kategorie 1.000–6.000 nadal nie stanowią kompletnego katalogu UB.
 
@@ -63,3 +63,8 @@ Pełny katalog nie został jeszcze zaimportowany. Do czasu weryfikacji rekordy d
 ### Nazewnictwo polskie
 - Karta wyników pokazuje oryginalną nazwę katalogową FIG oraz mniejszą polską nazwę/objaśnienie pod spodem.
 - Polskie nazwy są objaśniającymi parafrazami terminologii gimnastycznej; oryginalne nazwy FIG pozostają zachowane.
+
+
+### Nazewnictwo polskie — rozszerzenie
+- Polskie objaśnienia dodano do zaimportowanych rekordów katalogu Vault oraz do wszystkich 70 dotychczas zaimportowanych elementów Uneven Bars.
+- Nazwy polskie mają charakter pomocniczy; zachowano oryginalne nazewnictwo i numery FIG.
