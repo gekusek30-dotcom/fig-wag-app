@@ -46,3 +46,117 @@ document.querySelectorAll("[data-app]").forEach(b=>b.onclick=()=>{$("#appFilter"
 $("#close").onclick=()=>$("#detail").close();$("#favoriteToggle").onclick=()=>{if(!currentId)return;if(favorites.has(currentId))favorites.delete(currentId);else favorites.add(currentId);try{localStorage.setItem("figwag-favorites",JSON.stringify([...favorites]))}catch{}$("#favoriteToggle").textContent=favorites.has(currentId)?"★ Usuń z ulubionych":"☆ Dodaj do ulubionych";render()};$("#coachNote").addEventListener("input",()=>{if(!currentId)return;const value=$("#coachNote").value;if(value.trim())notes[currentId]=value;else delete notes[currentId];try{localStorage.setItem("figwag-notes",JSON.stringify(notes))}catch{}});if($("#onlyFav"))$("#onlyFav").addEventListener("change",render);
 function calc(){const d=Number($("#d").value)||0,e=Number($("#e").value)||0,n=Number($("#n").value)||0;$("#total").textContent=Math.max(0,d+e-n).toFixed(3)}
 ["#d","#e","#n"].forEach(s=>$(s).addEventListener("input",calc));calc();if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));loadData();
+
+/* Routine builder: FIG WAG 2025-2028 planning aid */
+const ROUTINE_KEY="figwag-routine-v1";
+const CR_RULES={
+ UB:[
+  "Element lotny z drążka wysokiego na niski",
+  "Element lotny na tym samym drążku",
+  "Zmiana chwytu (nie może to być wymyk/mount ani zeskok)",
+  "Element bez fazy lotu z obrotem co najmniej 360° (nie mount)"
+ ],
+ BB:[
+  "Połączenie dwóch różnych elementów tanecznych; jeden ze szpagatem 180° lub rozkrokiem",
+  "Obrót z grupy 3 lub wskazany w FIG roll/flair",
+  "Seria akrobatyczna: min. 2 elementy lotne, w tym salto",
+  "Elementy akrobatyczne w różnych kierunkach: przód/bok oraz tył"
+ ],
+ FX:[
+  "Pasaż taneczny: 2 różne skoki/przeskoki połączone bezpośrednio lub pośrednio; jeden ze szpagatem 180° lub rozkrokiem",
+  "Salto z obrotem wokół osi podłużnej min. 360°",
+  "Salto podwójne",
+  "Salto w tył i salto w przód (bez przerzutów wolnych/aerials)"
+ ]
+};
+let routineItems=[],routineChecks={},routineConnections={};
+const routineAppNames={UB:"Uneven Bars",BB:"Balance Beam",FX:"Floor",VT:"Vault"};
+function routineRecords(){return records.filter(x=>x.app===$("#routineApp").value)}
+function routineIsDismount(x){return x.app==="UB"?String(x.categoryNumber)==="6.000":x.app==="BB"?String(x.categoryNumber)==="6.000":false}
+function routineType(x){
+ if(x.elementType==="Dance"||x.elementType==="Acro")return x.elementType;
+ if(x.app==="BB")return ["2.000","3.000"].includes(String(x.categoryNumber))?"Dance":["5.000","6.000"].includes(String(x.categoryNumber))?"Acro":"Unclassified";
+ if(x.app==="FX")return ["1.000","2.000"].includes(String(x.categoryNumber))?"Dance": ["3.000","4.000","5.000"].includes(String(x.categoryNumber))?"Acro":"Unclassified";
+ return "Unclassified";
+}
+function routineLoad(){
+ const saved=readLocal(ROUTINE_KEY,null);if(!saved||typeof saved!=="object")return;
+ $("#routineAthlete").value=saved.athlete||"";$("#routineApp").value=saved.app||"UB";$("#routinePhase").value=saved.phase||"qualification";
+ routineItems=Array.isArray(saved.items)?saved.items.filter(x=>x&&typeof x.id==="string").map(x=>({...x})): [];
+ routineChecks=saved.checks&&typeof saved.checks==="object"?saved.checks:{};
+ routineConnections=saved.connections&&typeof saved.connections==="object"?saved.connections:{};
+}
+function routineSave(silent=false){
+ const data={athlete:$("#routineAthlete").value,app:$("#routineApp").value,phase:$("#routinePhase").value,items:routineItems,checks:routineChecks,connections:routineConnections};
+ try{localStorage.setItem(ROUTINE_KEY,JSON.stringify(data));$("#routineSaved").textContent=silent?"Zapisano lokalnie.":"Układ zapisany na tym urządzeniu."}catch{$("#routineSaved").textContent="Nie udało się zapisać. Pamięć przeglądarki może być niedostępna."}
+}
+function routineRenderCandidates(){
+ const q=$("#routineSearch").value.trim().toLowerCase(),app=$("#routineApp").value;
+ const found=routineRecords().filter(x=>[x.id,x.catalogNumber,x.name,x.namePl||"",x.difficultyGroup||"",x.categoryName||""].join(" ").toLowerCase().includes(q)).slice(0,35);
+ $("#routineCandidates").innerHTML=found.length?found.map(x=>'<button class="routine-candidate" data-routine-add="'+esc(x.id)+'"><span><b>'+esc(x.catalogNumber)+' · '+esc(x.namePl||x.name)+'</b><small>'+esc(x.name)+' · '+esc(x.categoryName||"")+'</small></span><strong>'+(typeof x.difficultyValue==="number"?x.difficultyValue.toFixed(1):"—")+'</strong></button>').join(""):'<p class="muted">Brak elementów w aktualnie zaimportowanej bazie.</p>';
+ document.querySelectorAll("[data-routine-add]").forEach(b=>b.onclick=()=>routineAdd(b.dataset.routineAdd));
+}
+function routineAdd(id){
+ const x=records.find(r=>r.id===id);if(!x||x.app!==$("#routineApp").value)return;
+ routineItems.push({id:x.id,connection:false});routineRender();routineRenderCandidates();routineSave(true);
+}
+function routineMove(i,delta){const j=i+delta;if(j<0||j>=routineItems.length)return;[routineItems[i],routineItems[j]]=[routineItems[j],routineItems[i]];routineRender();routineSave(true)}
+function routineRemove(i){routineItems.splice(i,1);routineRender();routineSave(true)}
+function routineCounted(){
+ const app=$("#routineApp").value,items=routineItems.map((it,index)=>({...it,index,record:records.find(x=>x.id===it.id)})).filter(x=>x.record);
+ if(app==="VT")return items;
+ const dismount=items.filter(x=>routineIsDismount(x.record));
+ const rest=items.filter(x=>!routineIsDismount(x.record)).sort((a,b)=>(b.record.difficultyValue??-1)-(a.record.difficultyValue??-1));
+ return [...rest.slice(0,Math.max(0,8-(dismount.length?1:0))),...(dismount.length?[dismount[dismount.length-1]]:[])].sort((a,b)=>a.index-b.index);
+}
+function routineRenderSequence(){
+ const app=$("#routineApp").value;
+ $("#routineCount").textContent=routineItems.length+" ELEMENTÓW";
+ $("#routineSequence").innerHTML=routineItems.map((it,i)=>{const x=records.find(r=>r.id===it.id);if(!x)return "";return '<li class="routine-item"><span class="routine-number">'+(i+1)+'</span><div class="routine-item-main"><b>'+esc(x.namePl||x.name)+'</b><small>'+esc(x.catalogNumber)+' · '+esc(x.name)+' · '+(typeof x.difficultyValue==="number"?x.difficultyValue.toFixed(1):"brak DV")+'</small><small>'+esc(routineType(x)==="Unclassified"?"Rodzaj do ręcznej klasyfikacji":routineType(x))+(routineIsDismount(x)?" · ZESKOK":"")+'</small></div><div class="routine-item-actions"><button data-up="'+i+'" aria-label="Przesuń w górę">↑</button><button data-down="'+i+'" aria-label="Przesuń w dół">↓</button><button data-del="'+i+'" aria-label="Usuń">×</button></div>'+(i<routineItems.length-1?'<label class="routine-link"><input type="checkbox" data-link="'+i+'" '+(it.connection?"checked":"")+'> Połącz bezpośrednio z następnym</label>':"")+'</li>'}).join("")||'<li class="muted">Nie dodano jeszcze elementów.</li>';
+ document.querySelectorAll("[data-up]").forEach(b=>b.onclick=()=>routineMove(Number(b.dataset.up),-1));
+ document.querySelectorAll("[data-down]").forEach(b=>b.onclick=()=>routineMove(Number(b.dataset.down),1));
+ document.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>routineRemove(Number(b.dataset.del)));
+ document.querySelectorAll("[data-link]").forEach(b=>b.onchange=()=>{routineItems[Number(b.dataset.link)].connection=b.checked;routineSave(true)});
+ const hint=$("#routineVaultHint");hint.hidden=app!=="VT";if(app==="VT"){const two=$("#routinePhase").value==="apparatus";hint.textContent=two?"Finał skoku: wymagane są dwa różne skoki; wynik to średnia z dwóch skoków. Dodaj dwa różne skoki.":"Kwalifikacje i wielobój: wykonuje się jeden skok. Wybierz jeden skok do planu."}
+}
+function routineRenderRequirements(){
+ const app=$("#routineApp").value,checks=CR_RULES[app]||[];
+ $("#routineRequirements").innerHTML=checks.length?checks.map((s,i)=>'<label class="routine-check"><input type="checkbox" data-cr="'+i+'" '+(routineChecks[app+"-"+i]?"checked":"")+'> <span><b>CR '+(i+1)+' · 0,50</b><small>'+esc(s)+'</small></span></label>').join(""):'<p class="notice">Skok (VT) nie korzysta z czterech wymagań kompozycyjnych CR stosowanych na pozostałych przyrządach. Wymagania fazy zawodów i liczby skoków pokazano osobno.</p>';
+ document.querySelectorAll("[data-cr]").forEach(b=>b.onchange=()=>{routineChecks[app+"-"+b.dataset.cr]=b.checked;routineRenderSummary();routineSave(true)});
+}
+function routineRenderSummary(){
+ const app=$("#routineApp").value,items=routineItems.map(it=>records.find(x=>x.id===it.id)).filter(Boolean);
+ let dv=0,cr=0,valid=true,status=[];
+ if(app==="VT"){
+  const needed=$("#routinePhase").value==="apparatus"?2:1,distinct=new Set(items.map(x=>x.id));
+  dv=items.slice(0,needed).reduce((s,x)=>s+(x.difficultyValue||0),0);
+  if(items.length!==needed){valid=false;status.push("Plan skoku powinien zawierać "+needed+" skok(i).")}
+  if(needed===2&&distinct.size<2){valid=false;status.push("W finale przyrządu wybierz dwa różne skoki.")}
+  if(needed===2&&items.length>=2)dv=items.slice(0,2).reduce((s,x)=>s+(x.difficultyValue||0),0)/2;
+  status.push("Wartość pokazana jako "+(needed===2?"średnia dwóch skoków":"wartość jednego skoku")+".");
+ }else{
+  const counted=routineCounted(),values=counted.map(x=>x.record.difficultyValue||0);dv=values.reduce((s,v)=>s+v,0);
+  const dismount=items.some(x=>routineIsDismount(x));
+  if(items.length<8){valid=false;status.push("Dodaj elementy; do D-score liczy się maksymalnie 8 najwyższych, z obowiązkowym zeskokiem.")}
+  if(!dismount){valid=false;status.push("Brak rozpoznanego zeskoku w katalogu — oznacz i dodaj zeskok z kategorii 6.000.")}
+  if(app==="BB"||app==="FX"){
+   const dance=counted.filter(x=>routineType(x.record)==="Dance").length,acro=counted.filter(x=>routineType(x.record)==="Acro").length;
+   if(dance<3){valid=false;status.push("Wśród 8 liczonych elementów muszą być min. 3 taneczne (rozpoznane w bazie: "+dance+").")}
+   if(acro<3){valid=false;status.push("Wśród 8 liczonych elementów muszą być min. 3 akrobatyczne (rozpoznane w bazie: "+acro+").")}
+  }
+  cr=CR_RULES[app].filter((_,i)=>routineChecks[app+"-"+i]).length;
+  if(cr<4){valid=false;status.push("Potwierdź ręcznie wszystkie 4 wymagania kompozycyjne CR.")}
+ }
+ const links=routineItems.filter(x=>x.connection).length;
+ $("#routineDV").textContent=dv.toFixed(2);
+ $("#routineCR").textContent=app==="VT"?"—":cr+" / 4";
+ $("#routineStatus").textContent=(valid?"Wstępna kontrola kompletności: bez wykrytych braków. ":"Wymaga uzupełnienia: ")+status.join(" ")+" Połączenia oznaczone w układzie: "+links+". Wartość nie obejmuje CV/SB, bonusów, potrąceń ani oceny wykonania.";
+}
+function routineRender(){routineRenderCandidates();routineRenderSequence();routineRenderRequirements();routineRenderSummary()}
+function routineChangeApp(){routineItems=[];routineChecks={};routineConnections={};$("#routineSearch").value="";routineRender();routineSave(true)}
+$("#routineApp").addEventListener("change",routineChangeApp);
+$("#routinePhase").addEventListener("change",()=>{routineRenderSequence();routineRenderSummary();routineSave(true)});
+$("#routineSearch").addEventListener("input",routineRenderCandidates);
+$("#routineClear").onclick=()=>{if(!confirm("Wyczyścić aktualny układ?"))return;routineItems=[];routineChecks={};routineRender();routineSave(true)};
+$("#routineSave").onclick=()=>routineSave(false);
+routineLoad();routineRender();
