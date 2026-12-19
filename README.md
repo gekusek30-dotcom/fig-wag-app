@@ -8,7 +8,7 @@ Polskojęzyczna aplikacja PWA wspierająca trenerów gimnastyki sportowej kobiet
 - Wyszukiwanie po numerze FIG, nazwie angielskiej, polskim objaśnieniu, grupie i wartości trudności.
 - Filtrowanie według przyrządu, kategorii i grupy trudności.
 - Szczegółowe karty z oryginalną nazwą FIG, polskim objaśnieniem, wartością trudności i odnośnikiem do źródła.
-- Warstwa własnych animacji GIF/WebP/MP4/WebM przypisywanych po kodzie FIG; materiały są wyświetlane tylko po dodaniu do rejestru `data/visuals.json` i muszą mieć zweryfikowaną zgodność techniczną.
+- Warstwa własnych animacji GIF/WebP/MP4/WebM przypisywanych po kodzie FIG; materiały są wyświetlane tylko po dodaniu do rejestru `data/visuals.json` i muszą mieć zweryfikowaną zgodność techniczną. Dla wideo fazy mogą dodatkowo zawierać `startSeconds`, aby nawigacja etapów przewijała nagranie do odpowiedniego momentu; znaczniki czasu muszą być nieujemne.
 - Podgląd strony oficjalnego Code of Points FIG przypisanej do elementu (tam, gdzie rekord ma zweryfikowany numer strony), z bezpośrednim otwarciem PDF oraz wyszukiwaniem nagrań w YouTube. Nagrania są wynikami wyszukiwania, nie zweryfikowanymi materiałami szkoleniowymi.
 - Ulubione elementy oraz prywatne notatki trenerskie zapisywane lokalnie w przeglądarce.
 - Wyświetlanie uwag FIG i kryteriów technicznych, gdy zostały dodane do rekordu.
