@@ -75,7 +75,7 @@ for (const [id, media] of Object.entries(visualData.elements || {})) {
   if (!ids.has(id)) fail("Wizualizacja przypisana do nieistniejącego elementu katalogu: " + id);
   else if (media?.verification?.sourcePage !== sourcePages.get(id)) fail("Strona źródłowa animacji nie zgadza się ze stroną FIG przypisaną do elementu: " + id);
   const checkedAt = media?.verification?.checkedAt;
-  if (typeof checkedAt === "string" && (!/^\d{4}-\d{2}-\d{2}$/.test(checkedAt) || new Date(checkedAt + "T00:00:00Z").toISOString().slice(0, 10) !== checkedAt)) fail("Nieprawidłowa data weryfikacji animacji: " + id);
+  if (typeof checkedAt === "string" && (!/^\d{4}-\d{2}-\d{2}$/.test(checkedAt) || !Number.isFinite(Date.parse(checkedAt + "T00:00:00Z")) || new Date(checkedAt + "T00:00:00Z").toISOString().slice(0, 10) !== checkedAt)) fail("Nieprawidłowa data weryfikacji animacji: " + id);
 }
 
 if (process.exitCode) process.exit(process.exitCode);
