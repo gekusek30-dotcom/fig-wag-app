@@ -45,13 +45,13 @@ Docelowy adres: https://gekusek30-dotcom.github.io/fig-wag-app/
 - `docs/source-register.md` — oficjalne źródła FIG i zakres tabel w edycji 2025–2028.
 - `docs/data-model.md` — zasady modelowania katalogu i silnika punktacji.
 
-Pełny katalog nie został jeszcze zaimportowany. Do czasu weryfikacji rekordy demonstracyjne pozostają nieoficjalne.
+Katalog nie jest pełny. Wszystkie aktualnie zaimportowane rekordy mają status `verified` i wskazują stronę oraz dokument źródłowy. Kolejne pozycje są dodawane dopiero po sprawdzeniu w oficjalnych materiałach FIG.
 
 ## Kolejne etapy
-1. Weryfikacja pełnego katalogu z aktualnym Code of Points WAG i Tables of Elements FIG.
-2. Model danych z numerem katalogowym, grupą, wartością, opisem i źródłem.
-3. Pełne reguły D-score, wymagań kompozycyjnych, połączeń, bonusów i potrąceń.
-4. Rozszerzenie katalogu o kolejne zweryfikowane elementy i warianty; następnie multimedia, aktualności oraz testy eksperckie.
+1. Systematyczne rozszerzanie katalogu o kolejne zweryfikowane elementy i warianty ze wszystkich przyrządów.
+2. Pełne reguły D-score, wymagań kompozycyjnych, połączeń, bonusów i potrąceń.
+3. Testy eksperckie zgodności danych i punktacji z aktualnymi dokumentami FIG.
+4. Multimedia, materiały szkoleniowe i aktualności FIG.
 
 
 <!-- deployment retry: 2026-12-19T19:53:32.812Z -->
@@ -95,3 +95,8 @@ Pełny katalog nie został jeszcze zaimportowany. Do czasu weryfikacji rekordy d
 
 ### FX — Saltos backward
 - `data/floor-saltos-backward.json` — 18 opisanych wpisów kategorii FX 5.000, strony 168–169. Łączone kolumny F/G/H/I/J zachowano bez przypisywania niepotwierdzonych wartości liczbowych; puste komórki pominięto.
+
+
+### Kontrola jakości danych
+- Przed publikacją workflow uruchamia `scripts/validate-data.mjs`.
+- Walidator sprawdza poprawność JSON, spójność list plików aplikacji i service workera, unikalność identyfikatorów i numerów katalogowych, status weryfikacji oraz kompletność źródeł.

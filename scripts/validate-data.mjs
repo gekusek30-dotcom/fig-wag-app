@@ -1,0 +1,46 @@
+import fs from "node:fs";
+import path from "node:path";
+
+const fail = (message) => { console.error("DATA VALIDATION FAILED:", message); process.exitCode = 1; };
+const app = fs.readFileSync("app.js", "utf8");
+const sw = fs.readFileSync("sw.js", "utf8");
+const filesMatch = app.match(/const FILES=(\[[\s\S]*?\]);/);
+const assetsMatch = sw.match(/const ASSETS=(\[[\s\S]*?\]);/);
+if (!filesMatch || !assetsMatch) {
+  fail("Nie znaleziono list FILES lub ASSETS.");
+  process.exit();
+}
+const files = JSON.parse(filesMatch[1]);
+const assets = JSON.parse(assetsMatch[1]).filter(x => x.endsWith(".json")).map(x => x.replace(/^\.\//, ""));
+const sorted = a => [...a].sort();
+if (JSON.stringify(sorted(files)) !== JSON.stringify(sorted(assets))) fail("app.js FILES i sw.js ASSETS nie zawierają tych samych plików JSON.");
+const ids = new Set();
+const catalogNumbers = new Set();
+const counts = { VT: 0, UB: 0, BB: 0, FX: 0 };
+let total = 0;
+for (const file of files) {
+  const fullPath = path.resolve(file);
+  if (!fs.existsSync(fullPath)) { fail("Brak pliku: " + file); continue; }
+  let data;
+  try { data = JSON.parse(fs.readFileSync(fullPath, "utf8")); }
+  catch (error) { fail("Niepoprawny JSON " + file + ": " + error.message); continue; }
+  if (!Array.isArray(data.elements) || !data.apparatus) { fail("Nieprawidłowa struktura katalogu: " + file); continue; }
+  for (const item of data.elements) {
+    total++;
+    const apparatus = item.apparatus || data.apparatus;
+    if (!counts.hasOwnProperty(apparatus)) fail(file + ": nieznany przyrząd " + apparatus);
+    else counts[apparatus]++;
+    if (!item.id || !item.catalogNumber || !item.name) fail(file + ": rekord bez id, numeru katalogowego lub nazwy.");
+    if (ids.has(item.id)) fail("Powtórzone id: " + item.id);
+    ids.add(item.id);
+    const key = apparatus + ":" + item.catalogNumber;
+    if (catalogNumbers.has(key)) fail("Powtórzony numer katalogowy: " + key);
+    catalogNumbers.add(key);
+    if (item.status !== "verified") fail(item.id + ": rekord nie ma statusu verified.");
+    if (!item.source || !Number.isInteger(item.source.page) || item.source.page < 1 || !/^https:\/\//.test(item.source.url || "")) fail(item.id + ": niekompletne źródło (wymagane source.page i https source.url).");
+    if (item.difficultyValue !== null && item.difficultyValue !== undefined && (typeof item.difficultyValue !== "number" || !Number.isFinite(item.difficultyValue))) fail(item.id + ": nieprawidłowa wartość trudności.");
+  }
+}
+console.log("FIG WAG data validation passed");
+console.log(JSON.stringify({ total, counts, files: files.length, uniqueIds: ids.size, uniqueCatalogNumbers: catalogNumbers.size }, null, 2));
+if (process.exitCode) process.exit(process.exitCode);
