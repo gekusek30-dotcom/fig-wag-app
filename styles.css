@@ -26,3 +26,16 @@
 .external-video-reference iframe[hidden],.external-video-placeholder[hidden]{display:none}.external-video-placeholder{padding:14px;background:#172639;border:1px dashed #53677d;border-radius:4px}.external-video-placeholder p{font-size:11px;color:#c2ccd7;margin:0 0 10px}
 
 .backup-tools{margin-top:16px;padding:13px;border:1px solid var(--line);border-radius:5px;background:#0d1724}.backup-tools>b{font:700 12px Manrope;color:#e3c17f}.backup-tools>div{display:grid;grid-template-columns:1fr 1fr;gap:8px}.backup-tools .action{margin:8px 0 0;text-align:center;font:11px "DM Sans";cursor:pointer}.backup-import{display:flex;align-items:center;justify-content:center}.backup-tools .notice{margin:8px 0 0}
+
+/* Native iOS safe-area and compact-screen support */
+@supports (padding: env(safe-area-inset-top)){
+ body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+ header{height:calc(68px + env(safe-area-inset-top));padding-top:env(safe-area-inset-top)}
+ nav{height:calc(65px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom)}
+}
+dialog{max-height:calc(100dvh - 28px);overflow-y:auto;overscroll-behavior:contain}
+@supports (padding: env(safe-area-inset-top)){
+ dialog{max-height:calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 24px)}
+}
+button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
+button{touch-action:manipulation}
