@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
-  "description": "Rejestr wyłącznie własnych, zweryfikowanych animacji elementów WAG. Puste do czasu przygotowania i weryfikacji materiałów.",
+  "schemaVersion": 2,
+  "description": "Rejestr wyłącznie własnych, zweryfikowanych animacji WAG. Każdy materiał wymaga metadanych weryfikacji względem źródła FIG.",
   "elements": {}
 }
