@@ -26,7 +26,7 @@ function refreshFilters(){
 }
 function render(){
  refreshFilters();const q=$("#search").value.trim().toLowerCase(),a=$("#appFilter").value,g=$("#groupFilter").value,c=$("#categoryFilter").value;
- const found=records.filter(x=>(!a||APP_NAMES[x.app]===a)&&(!g||x.group===g)&&(!c||x.category===c)&&(!$("#onlyFav")||!$("#onlyFav").checked||favorites.has(x.id))&&[x.id,x.catalogNumber,x.name,x.namePl||"",x.app,x.group,x.category].join(" ").toLowerCase().includes(q));
+ const found=records.filter(x=>(!a||APP_NAMES[x.app]===a)&&(!g||x.group===g)&&(!c||x.category===c)&&(!$("#onlyFav")||!$("#onlyFav").checked||favorites.has(x.id))&&[x.id,x.catalogNumber,x.name,x.namePl||"",x.app,x.group,x.category,x.difficultyValue??""].join(" ").toLowerCase().includes(q));
  $("#countLabel").textContent=found.length+" elementów · wyłącznie zweryfikowane wpisy";
  $("#results").innerHTML=found.length?found.map(x=>'<button class="element" data-id="'+esc(x.id)+'"><span class="badge">'+esc(x.group||"—")+'</span><span class="eltext"><b>'+esc(x.name)+'</b>'+(x.namePl?'<span class="name-pl">'+esc(x.namePl)+'</span>':'')+'<small>'+esc(APP_NAMES[x.app])+' · '+esc(x.catalogNumber)+' · '+esc(x.category)+'</small></span><span class="value">'+(typeof x.difficultyValue==="number"?x.difficultyValue.toFixed(1):"—")+'</span></button>').join(""):'<p class="muted">Brak wyników.</p>';
  document.querySelectorAll(".element").forEach(b=>b.onclick=()=>showDetail(b.dataset.id));

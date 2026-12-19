@@ -9,7 +9,7 @@ Pierwszy demonstracyjny prototyp polskiej aplikacji dla trenerów gimnastyki spo
 - szczegółowe karty elementów z oryginalną nazwą FIG, polskim objaśnieniem, wartością trudności i źródłem;
 - ulubione elementy oraz prywatne notatki trenerskie zapisywane lokalnie;
 - uwagi FIG i kryteria techniczne wyświetlane w szczegółach, gdy są dostępne;
-- wyszukiwanie również po polskich nazwach.
+- wyszukiwanie również po polskich nazwach i wartościach trudności.
 - poglądowy kalkulator D + E − potrącenia neutralne;
 - odnośniki do oficjalnych źródeł World Gymnastics;
 - manifest PWA, service worker i workflow GitHub Pages.
