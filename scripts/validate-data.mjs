@@ -75,13 +75,14 @@ for (const file of files) {
     if (item.difficultyValue !== null && item.difficultyValue !== undefined && (typeof item.difficultyValue !== "number" || !Number.isFinite(item.difficultyValue))) fail(item.id + ": nieprawidłowa wartość trudności.");
   }
 }
-const visualData = JSON.parse(fs.readFileSync("data/visuals.json", "utf8"));
 for (const [id, media] of Object.entries(visualData.elements || {})) {
   if (!ids.has(id)) fail("Wizualizacja przypisana do nieistniejącego elementu katalogu: " + id);
   else if (media?.verification?.sourcePage !== sourcePages.get(id)) fail("Strona źródłowa animacji nie zgadza się ze stroną FIG przypisaną do elementu: " + id);
-  for (const id of Object.keys(visualData.references || {})) if (!ids.has(id)) fail("Nagranie referencyjne przypisane do nieistniejącego elementu katalogu: " + id);
-const checkedAt = media?.verification?.checkedAt;
-  if (typeof checkedAt === "string" && (!/^\d{4}-\d{2}-\d{2}$/.test(checkedAt) || !Number.isFinite(Date.parse(checkedAt + "T00:00:00Z")) || new Date(checkedAt + "T00:00:00Z").toISOString().slice(0, 10) !== checkedAt)) fail("Nieprawidłowa data weryfikacji animacji: " + id);
+  const checkedAt = media?.verification?.checkedAt;
+  if (typeof checkedAt === "string" && (!/^\\d{4}-\\d{2}-\\d{2}$/.test(checkedAt) || !Number.isFinite(Date.parse(checkedAt + "T00:00:00Z")) || new Date(checkedAt + "T00:00:00Z").toISOString().slice(0, 10) !== checkedAt)) fail("Nieprawidłowa data weryfikacji animacji: " + id);
+}
+for (const id of Object.keys(visualData.references || {})) {
+  if (!ids.has(id)) fail("Nagranie referencyjne przypisane do nieistniejącego elementu katalogu: " + id);
 }
 
 if (process.exitCode) process.exit(process.exitCode);
