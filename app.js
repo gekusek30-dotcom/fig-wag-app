@@ -35,7 +35,7 @@ function showDetail(id){
  const x=records.find(y=>y.id===id);if(!x)return;
  $("#detailApp").textContent=APP_NAMES[x.app].toUpperCase()+" · FIG WAG";
  $("#detailGroup").textContent=x.app==="VT"?"GROUP "+x.group:"DIFFICULTY "+x.group;
- $("#detailName").textContent=x.name;$("#detailNamePl").textContent=x.namePl||"";$("#detailDesc").textContent=x.category+" · Wartość trudności: "+(x.difficultyValue??"—");
+ $("#detailName").textContent=x.name;$("#detailNamePl").textContent=x.namePl||"";$("#detailDesc").textContent=x.category+" · Wartość trudności: "+(x.difficultyValue??"—");\n const detailNotes=[...(x.notes||[]),...(x.technicalCriteria||[])];$("#detailNotes").hidden=!detailNotes.length;$("#detailNotes").textContent=detailNotes.length?"Uwagi FIG / kryteria techniczne: "+detailNotes.join(" "):"";
  $("#detailSource").innerHTML='Źródło: Code of Points WAG 2025–2028, wyd. 1.1, s. '+esc(x.source?.page??"—")+' · <a href="'+esc(x.source?.url||"https://www.gymnastics.sport/site/rules/index.php")+'" target="_blank" rel="noopener">Otwórz dokument FIG ↗</a>';
  currentId=id;$("#favoriteToggle").textContent=favorites.has(id)?"★ Usuń z ulubionych":"☆ Dodaj do ulubionych";$("#coachNote").value=notes[id]||"";$("#detail").showModal();
 }
