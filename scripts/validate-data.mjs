@@ -28,6 +28,7 @@ else {
   } catch (error) { fail("Niepoprawny rejestr wizualizacji: " + error.message); }
 }
 const ids = new Set();
+const sourcePages = new Map();
 const catalogNumbers = new Set();
 const counts = { VT: 0, UB: 0, BB: 0, FX: 0 };
 let total = 0;
@@ -60,6 +61,7 @@ for (const file of files) {
     }
     if (ids.has(item.id)) fail("Powtórzone id: " + item.id);
     ids.add(item.id);
+    if (item.source && Number.isInteger(item.source.page)) sourcePages.set(item.id, item.source.page);
     const key = apparatus + ":" + item.catalogNumber;
     if (catalogNumbers.has(key)) fail("Powtórzony numer katalogowy: " + key);
     catalogNumbers.add(key);
@@ -69,7 +71,12 @@ for (const file of files) {
   }
 }
 const visualData = JSON.parse(fs.readFileSync("data/visuals.json", "utf8"));
-for (const id of Object.keys(visualData.elements || {})) if (!ids.has(id)) fail("Wizualizacja przypisana do nieistniejącego elementu katalogu: " + id);
+for (const [id, media] of Object.entries(visualData.elements || {})) {
+  if (!ids.has(id)) fail("Wizualizacja przypisana do nieistniejącego elementu katalogu: " + id);
+  else if (media?.verification?.sourcePage !== sourcePages.get(id)) fail("Strona źródłowa animacji nie zgadza się ze stroną FIG przypisaną do elementu: " + id);
+  const checkedAt = media?.verification?.checkedAt;
+  if (typeof checkedAt === "string" && (!/^\d{4}-\d{2}-\d{2}$/.test(checkedAt) || new Date(checkedAt + "T00:00:00Z").toISOString().slice(0, 10) !== checkedAt)) fail("Nieprawidłowa data weryfikacji animacji: " + id);
+}
 
 if (process.exitCode) process.exit(process.exitCode);
 console.log("FIG WAG data validation passed");
