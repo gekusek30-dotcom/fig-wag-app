@@ -75,3 +75,8 @@ Pełny katalog nie został jeszcze zaimportowany. Do czasu weryfikacji rekordy d
 ### Nazewnictwo polskie — rozszerzenie
 - Polskie objaśnienia dodano do 64 zaimportowanych rekordów Vault oraz do wszystkich 109 dotychczas zaimportowanych elementów Uneven Bars.
 - Nazwy polskie mają charakter pomocniczy; zachowano oryginalne nazewnictwo i numery FIG.
+
+
+### Zakres FX — aktualizacja
+- `data/floor-leaps-jumps-hops.json` — 41 zweryfikowanych wpisów FX 1.000 (Gymnastic leaps, jumps and hops), strony 149–157; wielowariantowe komórki katalogu zachowano jako pojedyncze rekordy.
+- Wartości trudności i numery elementów przypisano według kolumn A–E; puste komórki F/G bez opisu pominięto.
