@@ -51,6 +51,11 @@ function render(){
  document.querySelectorAll("[data-library-category]").forEach(b=>b.onclick=()=>{$("#categoryFilter").value=b.dataset.libraryCategory;render()});
  document.querySelectorAll("[data-library-back]").forEach(b=>b.onclick=()=>{if($("#categoryFilter").value){$("#categoryFilter").value="";render()}else{$("#appFilter").value="";$("#groupFilter").value="";render()}});
 }
+$("#results").addEventListener("click",event=>{
+ const appCard=event.target.closest("[data-library-app]");if(appCard){$("#appFilter").value=({VT:"Vault",UB:"Uneven Bars",BB:"Balance Beam",FX:"Floor"}[appCard.dataset.libraryApp]);$("#groupFilter").value="";$("#categoryFilter").value="";render();return}
+ const category=event.target.closest("[data-library-category]");if(category){$("#categoryFilter").value=category.dataset.libraryCategory;render();return}
+ const back=event.target.closest("[data-library-back]");if(back){if($("#categoryFilter").value)$("#categoryFilter").value="";else{$("#appFilter").value="";$("#groupFilter").value=""}render()}
+});
 function showDetail(id){
  const x=records.find(y=>y.id===id);if(!x)return;
  $("#detailApp").textContent=APP_NAMES[x.app].toUpperCase()+" · FIG WAG";
