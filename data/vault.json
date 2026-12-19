@@ -11,7 +11,9 @@
     "groups": [
       1,
       2,
-      3
+      3,
+      4,
+      5
     ],
     "pages": [
       60,
@@ -19,9 +21,11 @@
       62,
       63,
       64,
-      65
+      65,
+      66,
+      69
     ],
-    "note": "Partial verified import. Groups 4–5 and remaining entries are not yet imported."
+    "note": "Vault groups 1–5 imported for all non-empty, described and valued entries. Empty catalogue cells are intentionally omitted."
   },
   "elements": [
     {
@@ -786,6 +790,201 @@
         "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
         "verifiedAt": "2026-12-19",
         "page": 65
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-4.10",
+      "catalogNumber": "4.10",
+      "name": "Round-off, flic-flac on – tucked salto bwd off (Yurchenko)",
+      "difficultyValue": 3,
+      "group": 4,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 66
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-4.11",
+      "catalogNumber": "4.11",
+      "name": "Round-off, flic-flac on – tucked salto bwd with ½ twist (180°) off",
+      "difficultyValue": 3.2,
+      "group": 4,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 66
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-4.12",
+      "catalogNumber": "4.12",
+      "name": "Round-off, flic-flac on – tucked salto bwd with 1/1 twist (360°) off",
+      "difficultyValue": 3.6,
+      "group": 4,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 66
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-4.13",
+      "catalogNumber": "4.13",
+      "name": "Round-off, flic-flac on – tucked salto bwd with 1½ twist (540°) off",
+      "difficultyValue": 4,
+      "group": 4,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 66
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-4.14",
+      "catalogNumber": "4.14",
+      "name": "Round-off, flic-flac on – tucked salto bwd with 2/1 twist (720°) off (Dungelova)",
+      "difficultyValue": 4.4,
+      "group": 4,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 66
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-4.20",
+      "catalogNumber": "4.20",
+      "name": "Round-off, flic-flac on – piked salto bwd off",
+      "difficultyValue": 3.2,
+      "group": 4,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 66
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-5.10",
+      "catalogNumber": "5.10",
+      "name": "Round-off, flic-flac with ½ turn (180°) on – tucked salto fwd off (Ivantcheva)",
+      "difficultyValue": 3.8,
+      "group": 5,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 69
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-5.11",
+      "catalogNumber": "5.11",
+      "name": "Round-off, flic-flac with ½ turn (180°) on – tucked salto fwd with ½ twist (180°) off, also – ½ turn (180°) and tucked salto bwd off (Servente)",
+      "difficultyValue": 4,
+      "group": 5,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 69
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-5.12",
+      "catalogNumber": "5.12",
+      "name": "Round-off, flic-flac with ½ turn (180°) on – tucked salto fwd with 1/1 twist (360°) off",
+      "difficultyValue": 4.4,
+      "group": 5,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 69
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-5.13",
+      "catalogNumber": "5.13",
+      "name": "Round-off, flic-flac with ½ turn (180°) on – tucked salto fwd with 1½ twist (540°) off (Khorkina)",
+      "difficultyValue": 4.8,
+      "group": 5,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 69
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-5.20",
+      "catalogNumber": "5.20",
+      "name": "Round-off, flic-flac with ½ turn (180°) on – piked salto fwd off (Omelianchik)",
+      "difficultyValue": 4,
+      "group": 5,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 69
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-5.21",
+      "catalogNumber": "5.21",
+      "name": "Round-off, flic-flac with ½ turn (180°) on – piked salto fwd with ½ twist (180°) off, also – ½ turn (180°) and piked salto bwd off (Podkopayeva)",
+      "difficultyValue": 4.2,
+      "group": 5,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 69
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-5.22",
+      "catalogNumber": "5.22",
+      "name": "Round-off, flic-flac with ½ turn (180°) on – piked salto fwd with 1/1 twist (360°) off",
+      "difficultyValue": 4.6,
+      "group": 5,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 69
       },
       "status": "verified"
     }
