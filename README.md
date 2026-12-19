@@ -8,6 +8,7 @@ Polskojęzyczna aplikacja PWA wspierająca trenerów gimnastyki sportowej kobiet
 - Wyszukiwanie po numerze FIG, nazwie angielskiej, polskim objaśnieniu, grupie i wartości trudności.
 - Filtrowanie według przyrządu, kategorii i grupy trudności.
 - Szczegółowe karty z oryginalną nazwą FIG, polskim objaśnieniem, wartością trudności i odnośnikiem do źródła.
+- Warstwa własnych animacji GIF/WebP/MP4/WebM przypisywanych po kodzie FIG; materiały są wyświetlane tylko po dodaniu do rejestru `data/visuals.json` i muszą mieć zweryfikowaną zgodność techniczną.
 - Podgląd strony oficjalnego Code of Points FIG przypisanej do elementu (tam, gdzie rekord ma zweryfikowany numer strony), z bezpośrednim otwarciem PDF oraz wyszukiwaniem nagrań w YouTube. Nagrania są wynikami wyszukiwania, nie zweryfikowanymi materiałami szkoleniowymi.
 - Ulubione elementy oraz prywatne notatki trenerskie zapisywane lokalnie w przeglądarce.
 - Wyświetlanie uwag FIG i kryteriów technicznych, gdy zostały dodane do rekordu.
@@ -88,3 +89,8 @@ Aplikacja: https://gekusek30-dotcom.github.io/fig-wag-app/
 ### D-score planning
 
 The routine builder is limited to D-score planning (not E-score or execution deductions). For BB and FX, the preview selects up to three Dance, three Acro and two optional counting elements, with the dismount included among the counting elements. On FX, the coach marks the specific dismount salto in the final acrobatic line. CR confirmations remain manual. Connection markers are planning annotations only; CV and SB are not yet calculated, so the displayed total is a partial D-score preview, not an official D-jury score.
+
+
+## Własne wizualizacje ruchu
+
+`data/visuals.json` jest rejestrem animacji przypisywanych do dokładnego identyfikatora elementu (np. `FX-5.101`). Dozwolone pliki są lokalne w `media/visuals/` i mają format GIF, WebP, MP4 lub WebM. Każdy wpis musi zawierać `type` (`image` albo `video`), `src` i opis `alt`; opcjonalnie może mieć `label`. Nie dodajemy animacji z innych aplikacji ani materiałów o nieznanym pochodzeniu. Wpis trafia do rejestru dopiero po sprawdzeniu, że przedstawia dokładnie ten wariant elementu FIG. Do tego czasu karta pokazuje źródłową stronę Code of Points zamiast udawać, że istnieje zweryfikowana animacja.
