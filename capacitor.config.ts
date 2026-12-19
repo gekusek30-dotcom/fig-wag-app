@@ -3,7 +3,7 @@ import type { CapacitorConfig } from '@capacitor/cli';
 const config: CapacitorConfig = {
   appId: 'pl.figwag.app',
   appName: 'FIG WAG',
-  webDir: '.',
+  webDir: 'www',
   bundledWebRuntime: false,
   ios: {
     contentInset: 'automatic'
