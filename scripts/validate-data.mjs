@@ -11,9 +11,22 @@ if (!filesMatch || !assetsMatch) {
   process.exit();
 }
 const files = JSON.parse(filesMatch[1]);
-const assets = JSON.parse(assetsMatch[1]).filter(x => x.endsWith(".json")).map(x => x.replace(/^\.\//, ""));
+const assets = JSON.parse(assetsMatch[1]).filter(x => x.endsWith(".json")).map(x => x.replace(/^\.\//, "")).filter(x => x !== "data/visuals.json");
 const sorted = a => [...a].sort();
 if (JSON.stringify(sorted(files)) !== JSON.stringify(sorted(assets))) fail("app.js FILES i sw.js ASSETS nie zawierają tych samych plików JSON.");
+const visualPath = "data/visuals.json";
+if (!fs.existsSync(visualPath)) fail("Brak rejestru wizualizacji: " + visualPath);
+else {
+  try {
+    const visualData = JSON.parse(fs.readFileSync(visualPath, "utf8"));
+    if (visualData.schemaVersion !== 1 || !visualData.elements || typeof visualData.elements !== "object" || Array.isArray(visualData.elements)) fail("Nieprawidłowa struktura data/visuals.json.");
+    else for (const [id, media] of Object.entries(visualData.elements)) {
+      if (!/^(VT|UB|BB|FX)-[A-Z0-9.]+$/.test(id)) fail("Nieprawidłowy identyfikator elementu wizualizacji: " + id);
+      if (!media || !["image", "video"].includes(media.type) || typeof media.alt !== "string" || !media.alt.trim() || typeof media.src !== "string" || !/^\.\/media\/visuals\/[a-zA-Z0-9._-]+\.(gif|webp|mp4|webm)$/i.test(media.src)) fail("Nieprawidłowy wpis wizualizacji: " + id);
+      else if (!fs.existsSync(media.src.replace(/^\.\//, ""))) fail("Brak pliku wizualizacji: " + media.src);
+    }
+  } catch (error) { fail("Niepoprawny rejestr wizualizacji: " + error.message); }
+}
 const ids = new Set();
 const catalogNumbers = new Set();
 const counts = { VT: 0, UB: 0, BB: 0, FX: 0 };
