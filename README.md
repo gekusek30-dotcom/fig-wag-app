@@ -11,7 +11,7 @@ Polskojęzyczna aplikacja PWA wspierająca trenerów gimnastyki sportowej kobiet
 - Ulubione elementy oraz prywatne notatki trenerskie zapisywane lokalnie w przeglądarce.
 - Wyświetlanie uwag FIG i kryteriów technicznych, gdy zostały dodane do rekordu.
 - Konfigurator układów D-score: wymagane dane zawodniczki i startu (nazwa zawodów, data, klasa/kategoria), wybór przyrządu, budowanie kolejności elementów, oznaczanie bezpośrednich połączeń, kontrola podstawowych wymagań kompozycyjnych i lokalny zapis.
-- Podgląd wstępnej sumy wartości trudności z uwzględnieniem limitu 8 elementów i zeskoku; na VT obsługa jednego lub dwóch różnych skoków zależnie od fazy.
+- Podgląd częściowej sumy DV + ręcznie potwierdzone CR; wybór do 8 liczonych trudności na UB/BB/FX i obsługa jednego lub dwóch różnych skoków na VT zależnie od fazy.
 - Konfigurator nie ocenia E-score, wykonania ani błędów wykonania; służy wyłącznie do planowania D-score.
 - Manifest PWA, service worker z pamięcią podręczną i automatyczna publikacja przez GitHub Pages.
 
@@ -52,7 +52,7 @@ Baza zawiera obecnie **444 zweryfikowane rekordy**: 64 VT, 109 UB, 166 BB i 105 
 
 Konfigurator wykorzystuje katalog FIG zaimportowany do aplikacji. Kolejność elementów, ich usuwanie i przesuwanie oraz bezpośrednie połączenia można przygotować dla zawodniczki i zapisać lokalnie na urządzeniu. Na UB, BB i FX wyświetlana jest lista czterech wymagań kompozycyjnych z potwierdzeniem trenera; pola te nie są automatycznym rozpoznaniem elementów spełniających CR. Na BB i FX kontrolowane są także minimalne liczby elementów tanecznych i akrobatycznych wśród ośmiu liczonych trudności, o ile rekord ma rozpoznany typ.
 
-Wynik pokazywany w konfiguratorze to częściowa suma DV + ręcznie potwierdzone CR; nie jest to oficjalny D-score. Konfigurator nie wylicza CV/SB, nie rozstrzyga wszystkich ograniczeń powtórzeń i korzeni elementów, nie ocenia techniki ani wykonania i nie zastępuje D-jury/E-jury. Na FX trener potwierdza ręcznie zeskok/ostatnią linię akrobatyczną. Wybór fazy skoku rozróżnia jeden skok w kwalifikacjach/wieloboju i dwa różne skoki w kwalifikacjach do finału skoku lub w finale skoku.
+Wynik pokazywany w konfiguratorze to częściowa suma DV + ręcznie potwierdzone CR; nie jest to oficjalny D-score. Wpisy ze starych zapisów, których nie ma już w aktualnym katalogu, są teraz jawnie zgłaszane zamiast cicho pomijane. Konfigurator nie wylicza CV/SB, nie rozstrzyga wszystkich ograniczeń powtórzeń i korzeni elementów, nie ocenia techniki ani wykonania i nie zastępuje D-jury/E-jury. Na FX trener potwierdza ręcznie zeskok/ostatnią linię akrobatyczną. Wybór fazy skoku rozróżnia jeden skok w kwalifikacjach/wieloboju i dwa różne skoki w kwalifikacjach do finału skoku lub w finale skoku.
 
 ## Model danych i kontrola jakości
 
