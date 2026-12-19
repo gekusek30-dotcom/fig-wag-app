@@ -10,9 +10,9 @@ Polskojęzyczna aplikacja PWA wspierająca trenerów gimnastyki sportowej kobiet
 - Szczegółowe karty z oryginalną nazwą FIG, polskim objaśnieniem, wartością trudności i odnośnikiem do źródła.
 - Ulubione elementy oraz prywatne notatki trenerskie zapisywane lokalnie w przeglądarce.
 - Wyświetlanie uwag FIG i kryteriów technicznych, gdy zostały dodane do rekordu.
-- Konfigurator układów: wybór zawodniczki i przyrządu, budowanie kolejności elementów, oznaczanie bezpośrednich połączeń, kontrola podstawowych wymagań kompozycyjnych i lokalny zapis.
+- Konfigurator układów D-score: wymagane dane zawodniczki i startu (nazwa zawodów, data, klasa/kategoria), wybór przyrządu, budowanie kolejności elementów, oznaczanie bezpośrednich połączeń, kontrola podstawowych wymagań kompozycyjnych i lokalny zapis.
 - Podgląd wstępnej sumy wartości trudności z uwzględnieniem limitu 8 elementów i zeskoku; na VT obsługa jednego lub dwóch różnych skoków zależnie od fazy.
-- Poglądowy kalkulator D + E − potrącenia neutralne. Nie jest to pełny kalkulator wyniku WAG ani oficjalny silnik punktacji.
+- Konfigurator nie ocenia E-score, wykonania ani błędów wykonania; służy wyłącznie do planowania D-score.
 - Manifest PWA, service worker z pamięcią podręczną i automatyczna publikacja przez GitHub Pages.
 
 ## Zakres danych
