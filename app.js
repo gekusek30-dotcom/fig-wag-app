@@ -42,4 +42,4 @@ $("#appFilter").addEventListener("change",()=>{$("#groupFilter").value="";$("#ca
 document.querySelectorAll("[data-app]").forEach(b=>b.onclick=()=>{$("#appFilter").value=b.dataset.app;$("#groupFilter").value="";$("#categoryFilter").value="";render();$("#library").scrollIntoView({behavior:"smooth"})});
 $("#close").onclick=()=>$("#detail").close();
 function calc(){const d=Number($("#d").value)||0,e=Number($("#e").value)||0,n=Number($("#n").value)||0;$("#total").textContent=Math.max(0,d+e-n).toFixed(3)}
-["#d","#e","#n"].forEach(s=>$(s).addEventListener("input",calc));calc();loadData();
+["#d","#e","#n"].forEach(s=>$(s).addEventListener("input",calc));calc();if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));loadData();
