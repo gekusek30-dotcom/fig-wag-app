@@ -161,6 +161,8 @@ function routineRenderSummary(){
   if(needed===2&&items.length>=2)dv=items.slice(0,2).reduce((s,x)=>s+(x.difficultyValue||0),0)/2;
   status.push("Wartość pokazana jako "+(needed===2?"średnia dwóch skoków":"wartość jednego skoku")+".");
  }else{
+  if(app==="UB")status.push("Kontrola ograniczenia maksymalnie 3 elementów z tego samego root skill w kolejności chronologicznej pozostaje ręczna.");
+  if(app==="FX")status.push("DMT oznacza ręcznie wskazany element o najwyższej DV z ostatniej liczonej linii akrobatycznej; aplikacja nie rozpoznaje samodzielnie linii ani liczby linii.");
   const counted=routineCounted(),values=counted.map(x=>x.record.difficultyValue||0);dv=values.reduce((s,v)=>s+v,0);
   const dismount=app==="FX"?items.some(x=>x._routineDismount&&routineType(x)==="Acro"&&["4.000","5.000"].includes(String(x.categoryNumber))):items.some(x=>routineIsDismount(x));
   if(counted.length<8){valid=false;status.push("Dodaj elementy do podglądu 8 liczonych trudności. Na BB/FX wymagany układ wyboru to 3 taneczne, 3 akrobatyczne i 2 dowolne.")}
@@ -181,7 +183,7 @@ function routineRenderSummary(){
  $("#routineCR").textContent=app==="VT"?"—":cr+" / 4";
  $("#routineCRValue").textContent=app==="VT"?"—":crValue.toFixed(2);
  $("#routinePartialD").textContent=partialD.toFixed(2);
- $("#routineStatus").textContent=(valid?"Podgląd zawartości D: brak wykrytych braków w sprawdzanych polach. ":"Plan D wymaga uzupełnienia: ")+status.join(" ")+" Liczba wybranych do DV: "+countedNumber+(app==="VT"?" skok(i).":" / 8 elementów.")+" Oznaczone połączenia: "+links+". CV i bonusy nie są doliczane, więc wynik jest częściowy, a nie oficjalnym D-score.";
+ $("#routineStatus").textContent=(valid?"Podgląd częściowy D: spełnione sprawdzane warunki; sprawdź uwagi poniżej. ":"Plan D wymaga uzupełnienia: ")+status.join(" ")+" Liczba wybranych do DV: "+countedNumber+(app==="VT"?" skok(i).":" / 8 elementów.")+" Oznaczone połączenia: "+links+". CV i bonusy nie są doliczane, więc wynik jest częściowy, a nie oficjalnym D-score.";
 }
 function routineRender(){routineRenderCandidates();routineRenderSequence();routineRenderRequirements();routineRenderSummary()}
 function routineChangeApp(){routineItems=[];routineChecks={};routineConnections={};$("#routineSearch").value="";routineRender();routineSave(true)}
