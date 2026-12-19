@@ -49,9 +49,9 @@ Baza zawiera obecnie **444 zweryfikowane rekordy**: 64 VT, 109 UB, 166 BB i 105 
 ## Model danych i kontrola jakości
 
 - `data/catalog-index.json` — indeks grup i kategorii dla czterech przyrządów.
-- `data/schema.json` — schemat rekordu elementu FIG.
+- `data/schema.json` — schemat struktury pliku katalogowego i jego elementów.
 - `docs/source-register.md` — rejestr oficjalnych źródeł FIG i zakresów tabel.
-- `docs/data-model.md` — zasady modelowania katalogu i silnika punktacji.
+- `docs/data-model.md` — opis struktury danych, zasad modelowania i ograniczeń kalkulatora.
 - `scripts/validate-data.mjs` — kontrola poprawności JSON, zgodności list plików aplikacji i service workera, unikalności identyfikatorów i numerów katalogowych, statusu weryfikacji, źródeł oraz spójności grup i wartości trudności.
 
 Workflow przed publikacją uruchamia walidator danych i sprawdzenie składni JavaScript.
