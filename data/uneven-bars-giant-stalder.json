@@ -1,0 +1,244 @@
+{
+  "edition": "2025-2028",
+  "apparatus": "UB",
+  "categories": [
+    "3.000",
+    "4.000"
+  ],
+  "source": {
+    "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+    "publicationDate": "2026-10-14",
+    "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+    "verifiedAt": "2026-12-19"
+  },
+  "coverage": {
+    "pages": [
+      83,
+      90
+    ],
+    "note": "Partial verified import of described elements only; blank cells omitted."
+  },
+  "elements": [
+    {
+      "id": "UB-3.201",
+      "catalogNumber": "3.201",
+      "name": "Giant circle bwd in regular grip, or on one arm (Liu), also with ½ turn (180°) to hstd",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "categoryNumber": "3.000",
+      "categoryName": "Giant Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 83
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-3.301",
+      "catalogNumber": "3.301",
+      "name": "Giant circle bwd with 1/1 turn (360°) to hstd",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "categoryNumber": "3.000",
+      "categoryName": "Giant Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 83
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-3.401",
+      "catalogNumber": "3.401",
+      "name": "Giant circle bwd with 1½ or 2/1 turn (540° or 720°) to hstd, also with hop 1/1 turn (360°) to hstd (Chusovitina)",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "categoryNumber": "3.000",
+      "categoryName": "Giant Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 83
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-3.402",
+      "catalogNumber": "3.402",
+      "name": "Hang on HB – Swing fwd with ½ turn (180°) and flight to hstd on LB",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "categoryNumber": "3.000",
+      "categoryName": "Giant Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 83
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-3.502",
+      "catalogNumber": "3.502",
+      "name": "Hang on HB – Swing fwd with 1½ turn (540°) and flight over LB to hang on LB (Strong)",
+      "difficultyGroup": "E",
+      "difficultyValue": 0.5,
+      "categoryNumber": "3.000",
+      "categoryName": "Giant Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 83
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-4.101",
+      "catalogNumber": "4.101",
+      "name": "Clear straddle circle fwd to clear support",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "categoryNumber": "4.000",
+      "categoryName": "Stalder Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 90
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-4.201",
+      "catalogNumber": "4.201",
+      "name": "Kip on HB, passing through clear straddle support – swing/press to hstd and ½ turn (180°) in hstd phase",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "categoryNumber": "4.000",
+      "categoryName": "Stalder Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 90
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-4.302",
+      "catalogNumber": "4.302",
+      "name": "Clear straddle circle bwd on HB with flight to clear support on LB",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "categoryNumber": "4.000",
+      "categoryName": "Stalder Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 90
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-4.401",
+      "catalogNumber": "4.401",
+      "name": "Stalder fwd to hstd, also with ½ turn (180°) to hstd",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "categoryNumber": "4.000",
+      "categoryName": "Stalder Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 90
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-4.402",
+      "catalogNumber": "4.402",
+      "name": "Clear straddle circle bwd on HB with flight fwd to hstd on LB",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "categoryNumber": "4.000",
+      "categoryName": "Stalder Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 90
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-4.501",
+      "catalogNumber": "4.501",
+      "name": "Stalder fwd with 1/1 turn (360°) to hstd",
+      "difficultyGroup": "E",
+      "difficultyValue": 0.5,
+      "categoryNumber": "4.000",
+      "categoryName": "Stalder Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 90
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-4.502",
+      "catalogNumber": "4.502",
+      "name": "Stalder bwd on HB with counter straddle – reverse hecht over HB to hang (Ricna); also with ½ turn (180°) to hang in mixed L grip (Derwael / Fenton)",
+      "difficultyGroup": "E",
+      "difficultyValue": 0.5,
+      "categoryNumber": "4.000",
+      "categoryName": "Stalder Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 90
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-4.602",
+      "catalogNumber": "4.602",
+      "name": "Stalder bwd on HB with counter pike – reverse hecht over HB to hang (Downie)",
+      "difficultyGroup": "F/G",
+      "difficultyValue": 0.6,
+      "categoryNumber": "4.000",
+      "categoryName": "Stalder Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 90
+      },
+      "status": "verified"
+    }
+  ]
+}
