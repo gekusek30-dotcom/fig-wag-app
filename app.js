@@ -74,7 +74,10 @@ const routineAppNames={UB:"Uneven Bars",BB:"Balance Beam",FX:"Floor",VT:"Vault"}
 function routineRecords(){return records.filter(x=>x.app===$("#routineApp").value)}
 function routineIsDismount(x){return x.app==="UB"?String(x.categoryNumber)==="6.000":x.app==="BB"?String(x.categoryNumber)==="6.000":false}
 function routineType(x){
- if(x.elementType==="Dance"||x.elementType==="Acro")return x.elementType;
+ // FIG turns are dance elements; BB dismounts belong to the acrobatic selection.
+ if(x.elementType==="Dance"||x.elementType==="Turn")return "Dance";
+ if(x.elementType==="Acro")return "Acro";
+ if(x.app==="BB"&&x.elementType==="Dismount")return "Acro";
  if(x.app==="BB")return ["2.000","3.000"].includes(String(x.categoryNumber))?"Dance":["5.000","6.000"].includes(String(x.categoryNumber))?"Acro":"Unclassified";
  if(x.app==="FX")return ["1.000","2.000"].includes(String(x.categoryNumber))?"Dance": ["3.000","4.000","5.000"].includes(String(x.categoryNumber))?"Acro":"Unclassified";
  return "Unclassified";
