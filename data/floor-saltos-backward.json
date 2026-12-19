@@ -1,0 +1,424 @@
+{
+  "apparatus": "FX",
+  "categoryNumber": "5.000",
+  "categoryName": "Saltos backward",
+  "source": {
+    "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+    "edition": "1.1",
+    "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf"
+  },
+  "elements": [
+    {
+      "id": "FX-5.101",
+      "apparatus": "FX",
+      "catalogNumber": "5.101",
+      "name": "Salto bwd tucked, piked, or stretched.",
+      "namePl": "Salto w tył kuczne, łamane lub proste.",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 168,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "5.000",
+      "categoryName": "Saltos backward"
+    },
+    {
+      "id": "FX-5.201",
+      "apparatus": "FX",
+      "catalogNumber": "5.201",
+      "name": "Salto bwd stretched with ½, or salto bwd tucked or stretched with 1/1 twist (180° or 360°).",
+      "namePl": "Salto w tył proste z obrotem ½ albo salto w tył kuczne lub proste z obrotem 1/1 (180° lub 360°).",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 168,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "5.000",
+      "categoryName": "Saltos backward"
+    },
+    {
+      "id": "FX-5.301",
+      "apparatus": "FX",
+      "catalogNumber": "5.301",
+      "name": "Salto bwd stretched with 1½ or 2/1 twist (540° or 720°).",
+      "namePl": "Salto w tył proste z obrotem 1½ lub 2/1 (540° lub 720°).",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 168,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "5.000",
+      "categoryName": "Saltos backward"
+    },
+    {
+      "id": "FX-5.401",
+      "apparatus": "FX",
+      "catalogNumber": "5.401",
+      "name": "Salto bwd stretched with 2½ twist (900°).",
+      "namePl": "Salto w tył proste z obrotem 2½ (900°).",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 168,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "5.000",
+      "categoryName": "Saltos backward"
+    },
+    {
+      "id": "FX-5.501",
+      "apparatus": "FX",
+      "catalogNumber": "5.501",
+      "name": "Salto bwd stretched with 3/1 twist (1080°).",
+      "namePl": "Salto w tył proste z obrotem 3/1 (1080°).",
+      "difficultyGroup": "E",
+      "difficultyValue": 0.5,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 168,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "5.000",
+      "categoryName": "Saltos backward"
+    },
+    {
+      "id": "FX-5.601",
+      "apparatus": "FX",
+      "catalogNumber": "5.601",
+      "name": "Salto bwd stretched with 3½ twist (1260°).",
+      "namePl": "Salto w tył proste z obrotem 3½ (1260°).",
+      "difficultyGroup": "F/G/H/I/J",
+      "difficultyValue": null,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [
+        "Oficjalna tabela łączy kolumny F/G/H/I/J; wartość pozostawiono nieprzypisaną, bez zgadywania."
+      ],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 168,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "5.000",
+      "categoryName": "Saltos backward"
+    },
+    {
+      "id": "FX-5.402",
+      "apparatus": "FX",
+      "catalogNumber": "5.402",
+      "name": "Double salto bwd tucked (Kim); double salto bwd piked.",
+      "namePl": "Podwójne salto w tył kuczne (Kim); podwójne salto w tył łamane.",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 168,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "5.000",
+      "categoryName": "Saltos backward"
+    },
+    {
+      "id": "FX-5.502",
+      "apparatus": "FX",
+      "catalogNumber": "5.502",
+      "name": "Double salto bwd tucked or piked with 1/1 twist (360°) (any technique) (Mukhina) (Oliveira).",
+      "namePl": "Podwójne salto w tył kuczne lub łamane z obrotem 1/1 (360°), dowolną techniką (Mukhina, Oliveira).",
+      "difficultyGroup": "E",
+      "difficultyValue": 0.5,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 168,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "5.000",
+      "categoryName": "Saltos backward"
+    },
+    {
+      "id": "FX-5.602",
+      "apparatus": "FX",
+      "catalogNumber": "5.602",
+      "name": "Double salto bwd tucked with 1½ twist (540°) (Heron).",
+      "namePl": "Podwójne salto w tył kuczne z obrotem 1½ (540°) (Heron).",
+      "difficultyGroup": "F/G/H/I/J",
+      "difficultyValue": null,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [
+        "Oficjalna tabela łączy kolumny F/G/H/I/J; wartość pozostawiono nieprzypisaną, bez zgadywania."
+      ],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 168,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "5.000",
+      "categoryName": "Saltos backward"
+    },
+    {
+      "id": "FX-5.802",
+      "apparatus": "FX",
+      "catalogNumber": "5.802",
+      "name": "Double salto bwd tucked with 2/1 twist (720°) (Silivas).",
+      "namePl": "Podwójne salto w tył kuczne z obrotem 2/1 (720°) (Silivas).",
+      "difficultyGroup": "F/G/H/I/J",
+      "difficultyValue": null,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [
+        "Oficjalna tabela łączy kolumny F/G/H/I/J; wartość pozostawiono nieprzypisaną, bez zgadywania."
+      ],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 168,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "5.000",
+      "categoryName": "Saltos backward"
+    },
+    {
+      "id": "FX-5.1002",
+      "apparatus": "FX",
+      "catalogNumber": "5.1002",
+      "name": "Double salto bwd tucked with 3/1 twist (1080°) (Biles).",
+      "namePl": "Podwójne salto w tył kuczne z obrotem 3/1 (1080°) (Biles).",
+      "difficultyGroup": "F/G/H/I/J",
+      "difficultyValue": null,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [
+        "Oficjalna tabela łączy kolumny F/G/H/I/J; wartość pozostawiono nieprzypisaną, bez zgadywania."
+      ],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 168,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "5.000",
+      "categoryName": "Saltos backward"
+    },
+    {
+      "id": "FX-5.603",
+      "apparatus": "FX",
+      "catalogNumber": "5.603",
+      "name": "Double salto bwd stretched.",
+      "namePl": "Podwójne salto w tył proste.",
+      "difficultyGroup": "F/G/H/I/J",
+      "difficultyValue": null,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [
+        "Oficjalna tabela łączy kolumny F/G/H/I/J; wartość pozostawiono nieprzypisaną, bez zgadywania."
+      ],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 169,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "5.000",
+      "categoryName": "Saltos backward"
+    },
+    {
+      "id": "FX-5.703",
+      "apparatus": "FX",
+      "catalogNumber": "5.703",
+      "name": "Double salto bwd stretched with ½ twist (180°) (Biles).",
+      "namePl": "Podwójne salto w tył proste z obrotem ½ (180°) (Biles).",
+      "difficultyGroup": "F/G/H/I/J",
+      "difficultyValue": null,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [
+        "Oficjalna tabela łączy kolumny F/G/H/I/J; wartość pozostawiono nieprzypisaną, bez zgadywania."
+      ],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 169,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "5.000",
+      "categoryName": "Saltos backward"
+    },
+    {
+      "id": "FX-5.803",
+      "apparatus": "FX",
+      "catalogNumber": "5.803",
+      "name": "Double salto bwd stretched with 1/1 twist (360°) (Chusovitina/Touzhikova).",
+      "namePl": "Podwójne salto w tył proste z obrotem 1/1 (360°) (Chusovitina/Touzhikova).",
+      "difficultyGroup": "F/G/H/I/J",
+      "difficultyValue": null,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [
+        "Oficjalna tabela łączy kolumny F/G/H/I/J; wartość pozostawiono nieprzypisaną, bez zgadywania."
+      ],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 169,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "5.000",
+      "categoryName": "Saltos backward"
+    },
+    {
+      "id": "FX-5.903",
+      "apparatus": "FX",
+      "catalogNumber": "5.903",
+      "name": "Double salto bwd stretched with 2/1 twist (720°) (Moors).",
+      "namePl": "Podwójne salto w tył proste z obrotem 2/1 (720°) (Moors).",
+      "difficultyGroup": "F/G/H/I/J",
+      "difficultyValue": null,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [
+        "Oficjalna tabela łączy kolumny F/G/H/I/J; wartość pozostawiono nieprzypisaną, bez zgadywania."
+      ],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 169,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "5.000",
+      "categoryName": "Saltos backward"
+    },
+    {
+      "id": "FX-5.104",
+      "apparatus": "FX",
+      "catalogNumber": "5.104",
+      "name": "Whip salto bwd.",
+      "namePl": "Mortal tempo w tył.",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 169,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "5.000",
+      "categoryName": "Saltos backward"
+    },
+    {
+      "id": "FX-5.204",
+      "apparatus": "FX",
+      "catalogNumber": "5.204",
+      "name": "Whip salto bwd with ½ twist (180°).",
+      "namePl": "Mortal tempo w tył z obrotem ½ (180°).",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 169,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "5.000",
+      "categoryName": "Saltos backward"
+    },
+    {
+      "id": "FX-5.304",
+      "apparatus": "FX",
+      "catalogNumber": "5.304",
+      "name": "Whip salto bwd with 1/1 twist (360°).",
+      "namePl": "Mortal tempo w tył z obrotem 1/1 (360°).",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 169,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "5.000",
+      "categoryName": "Saltos backward"
+    }
+  ]
+}

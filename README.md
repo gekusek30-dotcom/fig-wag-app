@@ -88,3 +88,7 @@ Pełny katalog nie został jeszcze zaimportowany. Do czasu weryfikacji rekordy d
 
 ### FX — Saltos forward & sideward
 - `data/floor-saltos-forward-sideward.json` — 16 opisanych wpisów kategorii FX 4.000, strony 166–167. Warianty z kolumn F/G zachowano jako grupę łączoną, bez przypisywania niepotwierdzonej wartości liczbowej.
+
+
+### FX — Saltos backward
+- `data/floor-saltos-backward.json` — 18 opisanych wpisów kategorii FX 5.000, strony 168–169. Łączone kolumny F/G/H/I/J zachowano bez przypisywania niepotwierdzonych wartości liczbowych; puste komórki pominięto.
