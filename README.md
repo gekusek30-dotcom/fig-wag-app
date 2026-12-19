@@ -30,7 +30,8 @@ Docelowy adres: https://gekusek30-dotcom.github.io/fig-wag-app/
 - `data/balance-beam-leaps-jumps-hops.json` — 36 wpisów BB 2.000, strony 120–126.
 - `data/balance-beam-turns.json` — 21 wpisów BB 3.000, strony 127–130.
 - `data/balance-beam-holds-nonflight.json` — 22 wpisy BB 4.000, strony 131–135.
-- `data/balance-beam-acrobatic-flight.json` — 34 wpisy BB 5.000, strony 136–142.
+- `data/balance-beam-acrobatic-flight.json` — 36 wpisów BB 5.000, strony 136–142.
+- `data/balance-beam-dismounts.json` — 30 wpisów BB 6.000, strony 144–147.
 - Katalog BB pozostaje częściowy; następne są elementy akrobatyczne z fazą lotu i zeskoki.
 - Interfejs odczytuje powyższe pliki JSON, umożliwia wyszukiwanie po numerze i nazwie oraz filtrowanie po przyrządzie, kategorii i grupie trudności.
 - Service worker buforuje pliki katalogu, aby umożliwić ich ponowne otwarcie offline.

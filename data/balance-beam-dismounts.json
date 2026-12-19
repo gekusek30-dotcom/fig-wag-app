@@ -1,0 +1,618 @@
+{
+  "apparatus": "BB",
+  "categoryNumber": "6.000",
+  "categoryName": "Dismounts",
+  "source": {
+    "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+    "edition": "1.1",
+    "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf"
+  },
+  "elements": [
+    {
+      "id": "BB-6.101",
+      "apparatus": "BB",
+      "catalogNumber": "6.101",
+      "name": "Free (aerial) forward walkover with ½ twist (180°).",
+      "namePl": "Przerzut w przód bez podporu z obrotem ½ (180°).",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 144,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.201",
+      "apparatus": "BB",
+      "catalogNumber": "6.201",
+      "name": "Free (aerial) forward walkover with 1/1 twist (360°); also free aerial cartwheel with ½ twist (180°).",
+      "namePl": "Przerzut w przód bez podporu z obrotem 1/1 (360°); także przerzut bokiem bez podporu z obrotem ½ (180°).",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 144,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.301",
+      "apparatus": "BB",
+      "catalogNumber": "6.301",
+      "name": "Free (aerial) forward walkover with 1½ twist (540°).",
+      "namePl": "Przerzut w przód bez podporu z obrotem 1½ (540°).",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 144,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.501",
+      "apparatus": "BB",
+      "catalogNumber": "6.501",
+      "name": "Free (aerial) cartwheel into backward tucked salto (Kim).",
+      "namePl": "Przerzut bokiem bez podporu przechodzący w salto w tył w pozycji skulonej (Kim).",
+      "difficultyGroup": "E",
+      "difficultyValue": 0.5,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 144,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.102",
+      "apparatus": "BB",
+      "catalogNumber": "6.102",
+      "name": "Forward salto tucked or piked, also with ½ twist (180°).",
+      "namePl": "Salto w przód w pozycji skulonej lub łamanej, także z obrotem ½ (180°).",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 144,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.202",
+      "apparatus": "BB",
+      "catalogNumber": "6.202",
+      "name": "Forward stretched salto, also with ½ twist (180°); also forward tucked salto with 1/1 twist (360°).",
+      "namePl": "Salto w przód w pozycji wyprostowanej, także z obrotem ½ (180°); także salto w przód w pozycji skulonej z obrotem 1/1 (360°).",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 144,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.302",
+      "apparatus": "BB",
+      "catalogNumber": "6.302",
+      "name": "Forward stretched salto with 1/1 twist (360°) or 1½ twist (540°).",
+      "namePl": "Salto w przód w pozycji wyprostowanej z obrotem 1/1 (360°) lub 1½ (540°).",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 144,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.402",
+      "apparatus": "BB",
+      "catalogNumber": "6.402",
+      "name": "Forward stretched salto with 2/1 twist (720°) (Araujo).",
+      "namePl": "Salto w przód w pozycji wyprostowanej z obrotem 2/1 (720°) (Araujo).",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 144,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.602",
+      "apparatus": "BB",
+      "catalogNumber": "6.602",
+      "name": "Double forward tucked salto.",
+      "namePl": "Podwójne salto w przód w pozycji skulonej.",
+      "difficultyGroup": "F/G",
+      "difficultyValue": null,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [
+        "FIG table 6.000 combines difficulty groups F/G; numeric difficulty value is not assigned in this catalogue."
+      ],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 144,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.203",
+      "apparatus": "BB",
+      "catalogNumber": "6.203",
+      "name": "Backward jump with ½ twist (180°), followed by forward tucked or piked salto (Arabian salto).",
+      "namePl": "Wyskoczenie w tył z obrotem ½ (180°), następnie salto w przód w pozycji skulonej lub łamanej (Arabian salto).",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 145,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.303",
+      "apparatus": "BB",
+      "catalogNumber": "6.303",
+      "name": "Stretched forward jump with 1/1 twist (360°), followed by forward tucked or piked salto.",
+      "namePl": "Wyskoczenie w przód w pozycji wyprostowanej z obrotem 1/1 (360°), następnie salto w przód w pozycji skulonej lub łamanej.",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 145,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.403",
+      "apparatus": "BB",
+      "catalogNumber": "6.403",
+      "name": "Stretched forward jump with 1/1 twist (360°), followed by forward stretched salto.",
+      "namePl": "Wyskoczenie w przód w pozycji wyprostowanej z obrotem 1/1 (360°), następnie salto w przód w pozycji wyprostowanej.",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 145,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.703",
+      "apparatus": "BB",
+      "catalogNumber": "6.703",
+      "name": "Arabian double forward tucked salto (Patterson).",
+      "namePl": "Podwójne salto arabskie w przód w pozycji skulonej (Patterson).",
+      "difficultyGroup": "F/G",
+      "difficultyValue": null,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [
+        "FIG table 6.000 combines difficulty groups F/G; numeric difficulty value is not assigned in this catalogue."
+      ],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 145,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.104",
+      "apparatus": "BB",
+      "catalogNumber": "6.104",
+      "name": "Backward salto tucked, piked or stretched, also with ½ twist (180°) in tucked or stretched position.",
+      "namePl": "Salto w tył w pozycji skulonej, łamanej lub wyprostowanej, także z obrotem ½ (180°) w pozycji skulonej lub wyprostowanej.",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 145,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.204",
+      "apparatus": "BB",
+      "catalogNumber": "6.204",
+      "name": "Backward salto tucked or stretched with 1/1 twist (360°).",
+      "namePl": "Salto w tył w pozycji skulonej lub wyprostowanej z obrotem 1/1 (360°).",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 145,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.304",
+      "apparatus": "BB",
+      "catalogNumber": "6.304",
+      "name": "Backward salto tucked or stretched with 1½ twist (540°) (Domingues) or 2/1 twist (720°) (Mordenti).",
+      "namePl": "Salto w tył w pozycji skulonej lub wyprostowanej z obrotem 1½ (540°) (Domingues) lub 2/1 (720°) (Mordenti).",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 145,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.404",
+      "apparatus": "BB",
+      "catalogNumber": "6.404",
+      "name": "Backward stretched salto with 2½ twist (900°).",
+      "namePl": "Salto w tył w pozycji wyprostowanej z obrotem 2½ (900°).",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 145,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.604",
+      "apparatus": "BB",
+      "catalogNumber": "6.604",
+      "name": "Backward stretched salto with 3/1 twist (1080°).",
+      "namePl": "Salto w tył w pozycji wyprostowanej z obrotem 3/1 (1080°).",
+      "difficultyGroup": "F/G",
+      "difficultyValue": null,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [
+        "FIG table 6.000 combines difficulty groups F/G; numeric difficulty value is not assigned in this catalogue."
+      ],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 145,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.405",
+      "apparatus": "BB",
+      "catalogNumber": "6.405",
+      "name": "Double backward tucked salto.",
+      "namePl": "Podwójne salto w tył w pozycji skulonej.",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 146,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.505",
+      "apparatus": "BB",
+      "catalogNumber": "6.505",
+      "name": "Double backward piked salto.",
+      "namePl": "Podwójne salto w tył w pozycji łamanej.",
+      "difficultyGroup": "E",
+      "difficultyValue": 0.5,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 146,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.705",
+      "apparatus": "BB",
+      "catalogNumber": "6.705",
+      "name": "Double backward tucked or piked salto with 1/1 twist (360°).",
+      "namePl": "Podwójne salto w tył w pozycji skulonej lub łamanej z obrotem 1/1 (360°).",
+      "difficultyGroup": "F/G",
+      "difficultyValue": null,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [
+        "FIG table 6.000 combines difficulty groups F/G; numeric difficulty value is not assigned in this catalogue."
+      ],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 146,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.805",
+      "apparatus": "BB",
+      "catalogNumber": "6.805",
+      "name": "Double backward tucked salto with 2/1 twist (720°) (Biles).",
+      "namePl": "Podwójne salto w tył w pozycji skulonej z obrotem 2/1 (720°) (Biles).",
+      "difficultyGroup": "F/G",
+      "difficultyValue": null,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [
+        "FIG table 6.000 combines difficulty groups F/G; numeric difficulty value is not assigned in this catalogue."
+      ],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 146,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.106",
+      "apparatus": "BB",
+      "catalogNumber": "6.106",
+      "name": "Gainer salto tucked, piked or stretched to the side of the beam, also with ½ twist (180°) in tucked or stretched position.",
+      "namePl": "Gainer salto w pozycji skulonej, łamanej lub wyprostowanej na bok równoważni, także z obrotem ½ (180°) w pozycji skulonej lub wyprostowanej.",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 147,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.206",
+      "apparatus": "BB",
+      "catalogNumber": "6.206",
+      "name": "Gainer backward salto tucked or stretched with 1/1 twist (360°) to the side of the beam.",
+      "namePl": "Gainer salto w tył w pozycji skulonej lub wyprostowanej z obrotem 1/1 (360°) na bok równoważni.",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 147,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.306",
+      "apparatus": "BB",
+      "catalogNumber": "6.306",
+      "name": "Gainer backward salto tucked or stretched with 1½ twist (540°) (Bohmerova) or 2/1 twist (720°) to the side of the beam.",
+      "namePl": "Gainer salto w tył w pozycji skulonej lub wyprostowanej z obrotem 1½ (540°) (Bohmerova) lub 2/1 (720°) na bok równoważni.",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 147,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.406",
+      "apparatus": "BB",
+      "catalogNumber": "6.406",
+      "name": "Gainer backward stretched salto with 2½ twist (900°) to the side of the beam (Khorkina).",
+      "namePl": "Gainer salto w tył w pozycji wyprostowanej z obrotem 2½ (900°) na bok równoważni (Khorkina).",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 147,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    },
+    {
+      "id": "BB-6.606",
+      "apparatus": "BB",
+      "catalogNumber": "6.606",
+      "name": "Gainer backward stretched salto with 3/1 twist (1080°) to the side of the beam.",
+      "namePl": "Gainer salto w tył w pozycji wyprostowanej z obrotem 3/1 (1080°) na bok równoważni.",
+      "difficultyGroup": "F/G",
+      "difficultyValue": null,
+      "elementType": "Dismount",
+      "technicalCriteria": [],
+      "notes": [
+        "FIG table 6.000 combines difficulty groups F/G; numeric difficulty value is not assigned in this catalogue."
+      ],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 147,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "6.000",
+      "categoryName": "Dismounts"
+    }
+  ]
+}
