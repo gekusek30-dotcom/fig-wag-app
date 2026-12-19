@@ -8,3 +8,5 @@
 
 /* Required competition details */
 .routine-panel input:required:invalid{border-left:2px solid #d8b46a}.routine-panel input[type="date"]{color-scheme:dark}
+
+.element-visual{margin:18px 0;padding:12px;background:#0d1724;border:1px solid #34485f;border-radius:5px}.visual-heading{display:flex;justify-content:space-between;gap:8px;align-items:center;color:var(--gold);font-size:10px;letter-spacing:.08em}.visual-heading span{color:var(--muted);font-size:9px}.element-visual iframe{display:block;width:100%;height:330px;margin-top:10px;border:1px solid #29394d;background:#fff;border-radius:3px}.visual-links{display:flex;gap:14px;flex-wrap:wrap}.visual-links a{color:var(--gold);font-size:11px;text-decoration:none;padding:7px 0}@media(min-width:700px){dialog{max-width:680px}.element-visual iframe{height:480px}}
