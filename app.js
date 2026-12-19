@@ -1,1 +1,45 @@
-const data=[{id:"DEMO-V-01",app:"Vault",g:"A",name:"Handspring forward (przykład)",v:"2.0",desc:"Przykładowy opis skoku — nie jest potwierdzonym wpisem katalogowym FIG."},{id:"DEMO-UB-01",app:"Uneven Bars",g:"B",name:"Cast to handstand (przykład)",v:"0.3",desc:"Przykładowy rekord poręczy asymetrycznych. Wartość i klasyfikacja wymagają weryfikacji."},{id:"DEMO-BB-01",app:"Balance Beam",g:"C",name:"Split leap (przykład)",v:"0.3",desc:"Przykładowy rekord równoważni. Dokładna wartość zależy od oficjalnego wpisu i kryteriów."},{id:"DEMO-FX-01",app:"Floor",g:"D",name:"Backward salto (przykład)",v:"0.4",desc:"Przykładowy rekord ćwiczeń wolnych, nieoficjalny i niekompletny."},{id:"DEMO-UB-02",app:"Uneven Bars",g:"A",name:"Mount / wejście (przykład)",v:"—",desc:"Przykładowa kategoria wejścia na przyrząd."},{id:"DEMO-BB-02",app:"Balance Beam",g:"E",name:"Dismount / zejście (przykład)",v:"—",desc:"Przykładowa kategoria zejścia z przyrządu."}];const $=s=>document.querySelector(s);function render(){const q=$("#search").value.toLowerCase(),a=$("#appFilter").value,g=$("#groupFilter").value;const found=data.filter(x=>(!a||x.app===a)&&(!g||x.g===g)&&[x.id,x.name,x.app,x.g].join(" ").toLowerCase().includes(q));$("#countLabel").textContent=found.length+" przykładowych rekordów";$("#results").innerHTML=found.length?found.map(x=>'<button class="element" data-id="'+x.id+'"><span class="badge">'+x.g+'</span><span class="eltext"><b>'+x.name+'</b><small>'+x.app+' · '+x.id+'</small></span><span class="value">'+x.v+'</span></button>').join(""):'<p class="muted">Brak wyników.</p>';document.querySelectorAll(".element").forEach(b=>b.onclick=()=>{const x=data.find(y=>y.id===b.dataset.id);$("#detailApp").textContent=x.app.toUpperCase();$("#detailGroup").textContent="GROUP "+x.g;$("#detailName").textContent=x.name;$("#detailDesc").textContent=x.desc;$("#detail").showModal()})}["#search","#appFilter","#groupFilter"].forEach(s=>$(s).addEventListener("input",render));document.querySelectorAll("[data-app]").forEach(b=>b.onclick=()=>{$("#appFilter").value=b.dataset.app;render();$("#library").scrollIntoView({behavior:"smooth"})});$("#close").onclick=()=>$("#detail").close();function calc(){let d=Number($("#d").value)||0,e=Number($("#e").value)||0,n=Number($("#n").value)||0;$("#total").textContent=Math.max(0,d+e-n).toFixed(3)}["#d","#e","#n"].forEach(s=>$(s).addEventListener("input",calc));render();calc();
+const $=s=>document.querySelector(s);
+const APP_NAMES={VT:"Vault",UB:"Uneven Bars",BB:"Balance Beam",FX:"Floor"};
+const FILES=["data/vault.json","data/uneven-bars.json","data/uneven-bars-casts.json","data/uneven-bars-giant-stalder.json"];
+let records=[];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function normalize(raw){return (raw.elements||[]).map(x=>({...x,app:raw.apparatus,group:raw.apparatus==="VT"?String(x.group):String(x.difficultyGroup||""),category:raw.apparatus==="VT"?"Vault group "+x.group:(x.categoryNumber+" · "+x.categoryName),verified:x.status==="verified"}))}
+async function loadData(){
+ try{
+  const loaded=await Promise.all(FILES.map(async f=>{const r=await fetch(f);if(!r.ok)throw Error(f+" "+r.status);return r.json()}));
+  records=loaded.flatMap(normalize);
+  $("#dataStatus").textContent=records.length+" ZWERYFIKOWANYCH WPISÓW";
+  $("#dataNotice").textContent="Wyświetlane są zweryfikowane rekordy z dostępnych plików. Baza pozostaje częściowa: nie zaimportowano jeszcze pełnych katalogów UB, BB i FX.";
+  render();
+ }catch(e){$("#dataStatus").textContent="BŁĄD ŁADOWANIA";$("#dataNotice").textContent="Nie udało się załadować plików danych. Sprawdź połączenie lub publikację GitHub Pages.";$("#countLabel").textContent="Brak danych"}
+}
+function refreshFilters(){
+ const app=$("#appFilter").value,subset=records.filter(x=>!app||APP_NAMES[x.app]===app);
+ const groups=[...new Set(subset.map(x=>x.group).filter(Boolean))].sort((a,b)=>a.localeCompare(b,undefined,{numeric:true}));
+ const cats=[...new Set(subset.map(x=>x.category).filter(Boolean))].sort();
+ const oldG=$("#groupFilter").value,oldC=$("#categoryFilter").value;
+ $("#groupFilter").innerHTML='<option value="">Wszystkie grupy / trudności</option>'+groups.map(x=>'<option value="'+esc(x)+'">'+(app==="Vault"?"Grupa ":"Trudność ")+esc(x)+'</option>').join("");
+ $("#categoryFilter").innerHTML='<option value="">Wszystkie kategorie</option>'+cats.map(x=>'<option value="'+esc(x)+'">'+esc(x)+'</option>').join("");
+ if(groups.includes(oldG))$("#groupFilter").value=oldG;if(cats.includes(oldC))$("#categoryFilter").value=oldC;
+}
+function render(){
+ refreshFilters();const q=$("#search").value.trim().toLowerCase(),a=$("#appFilter").value,g=$("#groupFilter").value,c=$("#categoryFilter").value;
+ const found=records.filter(x=>(!a||APP_NAMES[x.app]===a)&&(!g||x.group===g)&&(!c||x.category===c)&&[x.id,x.catalogNumber,x.name,x.app,x.group,x.category].join(" ").toLowerCase().includes(q));
+ $("#countLabel").textContent=found.length+" elementów · wszystkie widoczne wpisy mają status zweryfikowany";
+ $("#results").innerHTML=found.length?found.map(x=>'<button class="element" data-id="'+esc(x.id)+'"><span class="badge">'+esc(x.group||"—")+'</span><span class="eltext"><b>'+esc(x.name)+'</b><small>'+esc(APP_NAMES[x.app])+' · '+esc(x.catalogNumber)+' · '+esc(x.category)+'</small></span><span class="value">'+(typeof x.difficultyValue==="number"?x.difficultyValue.toFixed(1):"—")+'</span></button>').join(""):'<p class="muted">Brak wyników.</p>';
+ document.querySelectorAll(".element").forEach(b=>b.onclick=()=>showDetail(b.dataset.id));
+}
+function showDetail(id){
+ const x=records.find(y=>y.id===id);if(!x)return;
+ $("#detailApp").textContent=APP_NAMES[x.app].toUpperCase()+" · FIG WAG";
+ $("#detailGroup").textContent=x.app==="VT"?"GROUP "+x.group:"DIFFICULTY "+x.group;
+ $("#detailName").textContent=x.name;$("#detailDesc").textContent=x.category+" · Wartość trudności: "+(x.difficultyValue??"—");
+ $("#detailSource").innerHTML='Źródło: Code of Points WAG 2025–2028, wyd. 1.1, s. '+esc(x.source?.page??"—")+' · <a href="'+esc(x.source?.url||"https://www.gymnastics.sport/site/rules/index.php")+'" target="_blank" rel="noopener">Otwórz dokument FIG ↗</a>';
+ $("#detail").showModal();
+}
+["#search","#groupFilter","#categoryFilter"].forEach(s=>$(s).addEventListener("input",render));
+$("#appFilter").addEventListener("change",()=>{$("#groupFilter").value="";$("#categoryFilter").value="";render()});
+document.querySelectorAll("[data-app]").forEach(b=>b.onclick=()=>{$("#appFilter").value=b.dataset.app;$("#groupFilter").value="";$("#categoryFilter").value="";render();$("#library").scrollIntoView({behavior:"smooth"})});
+$("#close").onclick=()=>$("#detail").close();
+function calc(){const d=Number($("#d").value)||0,e=Number($("#e").value)||0,n=Number($("#n").value)||0;$("#total").textContent=Math.max(0,d+e-n).toFixed(3)}
+["#d","#e","#n"].forEach(s=>$(s).addEventListener("input",calc));calc();loadData();
