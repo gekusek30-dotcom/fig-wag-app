@@ -1,5 +1,14 @@
 {
   "schemaVersion": 3,
   "description": "Rejestr wyłącznie własnych, zweryfikowanych animacji WAG. Każdy materiał wymaga metadanych weryfikacji względem źródła FIG oraz opisu co najmniej trzech faz ruchu.",
-  "elements": {}
+  "elements": {},
+  "references": {
+    "FX-5.101": {
+      "provider": "youtube",
+      "videoId": "jFc8-sxWKfc",
+      "title": "FIG · salto w tył kuczne — materiał testu technicznego",
+      "url": "https://www.youtube.com/watch?v=jFc8-sxWKfc",
+      "note": "Oficjalny materiał World Gymnastics Education Channel. Pokazuje ćwiczenie łączące snap-down (Korbut) z saltem w tył kucznym na podłożu sprężystym; nie jest to izolowana demonstracja elementu FX-5.101 ani wzorzec wykonania całego układu."
+    }
+  }
 }
