@@ -404,17 +404,22 @@
       "catalogNumber": "5.304",
       "name": "Whip salto bwd with 1/1 twist (360°).",
       "namePl": "Mortal tempo w tył z obrotem 1/1 (360°).",
-      "difficultyGroup": "C",
-      "difficultyValue": 0.3,
+      "difficultyGroup": "B/C (conditional)",
+      "difficultyValue": null,
       "elementType": "Acro",
       "technicalCriteria": [],
-      "notes": [],
+      "notes": [
+        "Help Desk FIG, strona 95: jeśli element jest bezpośrednio lub pośrednio połączony z innym saltem w tył, rozpoznawany jako whip salto z obrotem 1/1 (C). Jeśli jest wykonywany jako pojedyncze salto, uznawany za salto proste z obrotem 360° (B)."
+      ],
       "source": {
         "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
         "edition": "1.1",
         "page": 169,
         "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
-        "verifiedAt": "2026-12-19"
+        "verifiedAt": "2026-12-19",
+        "helpDeskDocument": "WAG Help Desk, 1st Edition, 16th cycle",
+        "helpDeskPage": 95,
+        "helpDeskUrl": "https://www.gymnastics.sport/publicdir/rules/files/en_WAG%20Help%20Desk%201%C2%BA%20Edition%2016%20th%20cycle%20%E2%80%93%20Sept%202025.pdf"
       },
       "status": "verified",
       "categoryNumber": "5.000",
