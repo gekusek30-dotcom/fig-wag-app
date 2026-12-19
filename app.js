@@ -129,7 +129,7 @@ function routineRenderSequence(){
  $("#routineSequence").innerHTML=routineItems.map((it,i)=>{
   const x=records.find(r=>r.id===it.id);if(!x)return "";
   const dmt=app==="FX"&&it.dismount;
-  const dmtButton=app==="FX"&&routineType(x)==="Acro"&&["4.000","5.000"].includes(String(x.categoryNumber))
+  const dmtButton=app==="FX"&&routineType(x)==="Acro"
    ?'<button data-dmt="'+i+'" aria-label="Oznacz jako zeskok" title="Oznacz jako zeskok">'+(dmt?"DMT":"D")+'</button>':"";
   return '<li class="routine-item"><span class="routine-number">'+(i+1)+'</span><div class="routine-item-main"><b>'+esc(x.namePl||x.name)+'</b><small>'+esc(x.catalogNumber)+' · '+esc(x.name)+' · '+(typeof x.difficultyValue==="number"?x.difficultyValue.toFixed(1):"brak DV")+'</small><small>'+esc(routineType(x)==="Unclassified"?"Rodzaj do ręcznej klasyfikacji":routineType(x))+(routineIsDismount(x)||dmt?" · ZESKOK":"")+'</small></div><div class="routine-item-actions"><button data-up="'+i+'" aria-label="Przesuń w górę">↑</button><button data-down="'+i+'" aria-label="Przesuń w dół">↓</button>'+dmtButton+'<button data-del="'+i+'" aria-label="Usuń">×</button></div>'+(i<routineItems.length-1?'<label class="routine-link"><input type="checkbox" data-link="'+i+'" '+(it.connection?"checked":"")+'> Połącz bezpośrednio z następnym</label>':"")+'</li>';
  }).join("")||'<li class="muted">Nie dodano jeszcze elementów.</li>';
@@ -164,7 +164,7 @@ function routineRenderSummary(){
   if(app==="UB")status.push("Kontrola ograniczenia maksymalnie 3 elementów z tego samego root skill w kolejności chronologicznej pozostaje ręczna.");
   if(app==="FX")status.push("DMT oznacza ręcznie wskazany element o najwyższej DV z ostatniej liczonej linii akrobatycznej; aplikacja nie rozpoznaje samodzielnie linii ani liczby linii.");
   const counted=routineCounted(),values=counted.map(x=>x.record.difficultyValue||0);dv=values.reduce((s,v)=>s+v,0);
-  const dismount=app==="FX"?items.some(x=>x._routineDismount&&routineType(x)==="Acro"&&["4.000","5.000"].includes(String(x.categoryNumber))):items.some(x=>routineIsDismount(x));
+  const dismount=app==="FX"?items.some(x=>x._routineDismount&&routineType(x)==="Acro"):items.some(x=>routineIsDismount(x));
   if(counted.length<8){valid=false;status.push("Dodaj elementy do podglądu 8 liczonych trudności. Na BB/FX wymagany układ wyboru to 3 taneczne, 3 akrobatyczne i 2 dowolne.")}
   if(new Set(items.map(x=>x.id)).size<items.length)status.push("Powtórzony numer elementu nie jest ponownie zaliczany do DV w tym podglądzie.");
   if(!dismount){valid=false;status.push(app==="FX"?"Oznacz element o najwyższej DV z ostatniej liczonej linii akrobatycznej jako DMT.":"Dodaj element zeskoku z kategorii 6.000.");}
