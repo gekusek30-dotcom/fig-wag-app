@@ -170,6 +170,7 @@ function routineRenderSummary(){
   if(new Set(items.map(x=>x.id)).size<items.length)status.push("Powtórzony numer elementu nie jest ponownie zaliczany do DV w tym podglądzie.");
   if(!dismount){valid=false;status.push(app==="FX"?"Oznacz element o najwyższej DV z ostatniej liczonej linii akrobatycznej jako DMT.":"Dodaj element zeskoku z kategorii 6.000.");}
   if((app==="UB"||app==="BB")&&dismountItems.length!==1){valid=false;status.push("W układzie na poręczach i równoważni powinien być dokładnie jeden zeskok z kategorii 6.000.");}
+  if(app==="FX"&&dismountItems.length!==1){valid=false;status.push("Na wolnych ćwiczeniach oznacz dokładnie jeden element jako DMT. Wskaż najwyższą trudność z ostatniej liczonej linii akrobatycznej.");}
   if((app==="UB"||app==="BB")&&dismountItems.length===1){
    const dismountIndex=items.findIndex(x=>x.id===dismountItems[0].id);
    if(dismountIndex!==items.length-1){valid=false;status.push("Zeskok powinien być ostatnim elementem układu. Sprawdź kolejność.");}
