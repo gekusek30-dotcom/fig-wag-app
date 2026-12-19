@@ -31,14 +31,23 @@ Walidacja nie zastępuje eksperckiego porównania każdej pozycji z aktualnym do
 
 ## Stan aplikacji
 
+Konfigurator zapisuje kolejność elementów i oznaczenia połączeń między sąsiednimi pozycjami. Oznaczenie połączenia jest obecnie wyłącznie notatką planistyczną — nie oznacza automatycznego uznania CV ani SB i nie wpływa na częściowy wynik D.
+
 Wdrożone funkcje obejmują wyszukiwanie po numerze FIG, nazwie angielskiej, polskim objaśnieniu, przyrządzie, kategorii, grupie i wartości trudności, filtrowanie katalogu oraz szczegółowe karty elementów z informacjami i źródłami. Działają również lokalne ulubione i notatki trenerskie.
+
+## Braki modelu potrzebne do pełnych reguł
+
+- Audyt 444 rekordów wykazał, że katalog nie zawiera obecnie pola identyfikującego `root skill` / korzeń elementu. Nie da się więc wiarygodnie automatycznie sprawdzić limitu trzech elementów z tego samego root skill na UB na podstawie obecnych danych. Sama kategoria katalogowa nie jest wystarczającym zamiennikiem root skill.
+- Model nie opisuje jeszcze pełnych właściwości połączeń: rodzaju połączenia, relacji między elementami, warunków technicznych i reguł zależnych od przyrządu. Samo zaznaczenie połączenia nie wystarcza do naliczenia CV/SB.
+- Na FX trener ręcznie wskazuje element DMT. Aplikacja nie modeluje jeszcze przebiegu ani liczby linii akrobatycznych.
 
 ## Dalszy rozwój
 
 1. Systematyczne rozszerzanie katalogu o kolejne zweryfikowane elementy i warianty ze wszystkich przyrządów.
-2. Pełna implementacja CV/SB i reguł powtórzeń root skill, z testami przykładów FIG.
-3. Testy eksperckie zgodności danych i punktacji z aktualnymi dokumentami FIG.
-4. Multimedia, materiały szkoleniowe i aktualności FIG.
+2. Uzupełnienie danych o root skill oraz jawny model połączeń, na podstawie zweryfikowanych reguł FIG.
+3. Pełna implementacja CV/SB i reguł powtórzeń, z testami przykładów FIG.
+4. Testy eksperckie zgodności danych i punktacji z aktualnymi dokumentami FIG.
+5. Multimedia, materiały szkoleniowe i aktualności FIG.
 
 ## Bezpieczeństwo merytoryczne
 
