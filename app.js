@@ -138,8 +138,8 @@ function routineRenderSummary(){
   status.push("Wartość pokazana jako "+(needed===2?"średnia dwóch skoków":"wartość jednego skoku")+".");
  }else{
   const counted=routineCounted(),values=counted.map(x=>x.record.difficultyValue||0);dv=values.reduce((s,v)=>s+v,0);
-  const dismount=app==="FX"?Boolean(routineChecks["FX-dismount"]):items.some(x=>routineIsDismount(x));
-  if(routineCounted().length<8){valid=false;status.push("Dodaj elementy; do D-score liczy się maksymalnie 8 różnych elementów, z obowiązkowym zeskokiem.")}
+  const dismount=app==="FX"?items.some(x=>x._routineDismount):items.some(x=>routineIsDismount(x));
+  if(routineCounted().length<8){valid=false;status.push("Dodaj elementy; podgląd liczy maksymalnie 8 elementów z wymaganym zeskokiem. Na BB/FX: 3 taneczne, 3 akrobatyczne i 2 dowolne.")}
   if(new Set(items.map(x=>x.id)).size<items.length)status.push("Powtórzony element nie został ponownie zaliczony do wartości trudności w tym podglądzie.")
   if(!dismount){valid=false;status.push("Brak zeskoku rozpoznanego w katalogu — dodaj element zeskoku. Na ćwiczeniach wolnych potwierdź ostatnią linię akrobatyczną jako zeskok.")}
   if(app==="BB"||app==="FX"){
