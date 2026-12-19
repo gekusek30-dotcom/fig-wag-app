@@ -44,7 +44,8 @@ function showDetail(id){
 $("#appFilter").addEventListener("change",()=>{$("#groupFilter").value="";$("#categoryFilter").value="";render()});
 document.querySelectorAll("[data-app]").forEach(b=>b.onclick=()=>{$("#appFilter").value=b.dataset.app;$("#groupFilter").value="";$("#categoryFilter").value="";render();$("#library").scrollIntoView({behavior:"smooth"})});
 $("#close").onclick=()=>$("#detail").close();$("#favoriteToggle").onclick=()=>{if(!currentId)return;if(favorites.has(currentId))favorites.delete(currentId);else favorites.add(currentId);try{localStorage.setItem("figwag-favorites",JSON.stringify([...favorites]))}catch{}$("#favoriteToggle").textContent=favorites.has(currentId)?"★ Usuń z ulubionych":"☆ Dodaj do ulubionych";render()};$("#coachNote").addEventListener("input",()=>{if(!currentId)return;const value=$("#coachNote").value;if(value.trim())notes[currentId]=value;else delete notes[currentId];try{localStorage.setItem("figwag-notes",JSON.stringify(notes))}catch{}});if($("#onlyFav"))$("#onlyFav").addEventListener("change",render);
-// No E-score or deductions calculator: this application is scoped to D-score planning only.if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));loadData();
+// No E-score or deductions calculator: this application is scoped to D-score planning only.
+if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));loadData();
 
 /* Routine builder: FIG WAG 2025-2028 planning aid */
 const ROUTINE_KEY="figwag-routine-v1";
