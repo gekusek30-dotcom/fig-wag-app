@@ -44,8 +44,7 @@ function showDetail(id){
 $("#appFilter").addEventListener("change",()=>{$("#groupFilter").value="";$("#categoryFilter").value="";render()});
 document.querySelectorAll("[data-app]").forEach(b=>b.onclick=()=>{$("#appFilter").value=b.dataset.app;$("#groupFilter").value="";$("#categoryFilter").value="";render();$("#library").scrollIntoView({behavior:"smooth"})});
 $("#close").onclick=()=>$("#detail").close();$("#favoriteToggle").onclick=()=>{if(!currentId)return;if(favorites.has(currentId))favorites.delete(currentId);else favorites.add(currentId);try{localStorage.setItem("figwag-favorites",JSON.stringify([...favorites]))}catch{}$("#favoriteToggle").textContent=favorites.has(currentId)?"★ Usuń z ulubionych":"☆ Dodaj do ulubionych";render()};$("#coachNote").addEventListener("input",()=>{if(!currentId)return;const value=$("#coachNote").value;if(value.trim())notes[currentId]=value;else delete notes[currentId];try{localStorage.setItem("figwag-notes",JSON.stringify(notes))}catch{}});if($("#onlyFav"))$("#onlyFav").addEventListener("change",render);
-function calc(){const d=Number($("#d").value)||0,e=Number($("#e").value)||0,n=Number($("#n").value)||0;$("#total").textContent=Math.max(0,d+e-n).toFixed(3)}
-["#d","#e","#n"].forEach(s=>$(s).addEventListener("input",calc));calc();if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));loadData();
+// No E-score or deductions calculator: this application is scoped to D-score planning only.if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));loadData();
 
 /* Routine builder: FIG WAG 2025-2028 planning aid */
 const ROUTINE_KEY="figwag-routine-v1";
@@ -153,7 +152,9 @@ function routineRenderSummary(){
  const app=$("#routineApp").value,items=routineItems.map(it=>({...records.find(x=>x.id===it.id),_routineDismount:Boolean(it.dismount)})).filter(x=>x.id);
  let dv=0,cr=0,valid=true,status=[];
  const athlete=$("#routineAthlete").value.trim(),competition=$("#routineCompetition").value.trim(),date=$("#routineDate").value,category=$("#routineCategory").value.trim();
+ const missingRecords=routineItems.filter(it=>!records.some(r=>r.id===it.id)).length;
  if(!athlete||!competition||!date||!category){valid=false;status.push("Uzupełnij wymagane dane startu: zawodniczka, zawody, data i klasa/kategoria.");}
+ if(missingRecords){valid=false;status.push("Nie odnaleziono "+missingRecords+" elementów z wcześniej zapisanego układu w aktualnym katalogu. Usuń je i dodaj ponownie.");}
  if(app==="VT"){
   const needed=$("#routinePhase").value==="qualification"?1:2,distinct=new Set(items.map(x=>x.id));
   dv=items.slice(0,needed).reduce((s,x)=>s+(x.difficultyValue||0),0);
@@ -176,6 +177,7 @@ function routineRenderSummary(){
   if(cr<4){valid=false;status.push("Potwierdź ręcznie wszystkie 4 wymagania kompozycyjne CR.")}
  }
  const links=routineItems.filter(x=>x.connection).length;
+ const countedNumber=app==="VT"?items.length:routineCounted().length;
  const crValue=app==="VT"?0:cr*0.5,partialD=dv+crValue;
  $("#routineDV").textContent=dv.toFixed(2);
  $("#routineCR").textContent=app==="VT"?"—":cr+" / 4";
