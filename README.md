@@ -57,7 +57,8 @@ Pełny katalog nie został jeszcze zaimportowany. Do czasu weryfikacji rekordy d
 ### Zakres UB — aktualizacja
 - Dodano częściowy, zweryfikowany katalog 5.000 Pike Circles (strony 94–99 Code of Points, wyd. 1.1; 31 opisanych rekordów).
 - Opisy są krótkimi parafrazami; puste komórki nie są prezentowane jako elementy.
-- Kategorie 1.000–6.000 nadal nie stanowią kompletnego katalogu UB.
+- Dodano 39 opisanych elementów kategorii 6.000 Dismounts (strony 100–106); puste komórki tabel FIG pominięto.
+- Łącznie baza obejmuje obecnie 109 zaimportowanych elementów UB. Nie jest to jeszcze pełny katalog wszystkich kategorii i wariantów.
 
 
 ### Nazewnictwo polskie
@@ -66,5 +67,5 @@ Pełny katalog nie został jeszcze zaimportowany. Do czasu weryfikacji rekordy d
 
 
 ### Nazewnictwo polskie — rozszerzenie
-- Polskie objaśnienia dodano do zaimportowanych rekordów katalogu Vault oraz do wszystkich 70 dotychczas zaimportowanych elementów Uneven Bars.
+- Polskie objaśnienia dodano do 64 zaimportowanych rekordów Vault oraz do wszystkich 109 dotychczas zaimportowanych elementów Uneven Bars.
 - Nazwy polskie mają charakter pomocniczy; zachowano oryginalne nazewnictwo i numery FIG.
