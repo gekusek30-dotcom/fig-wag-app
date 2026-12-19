@@ -34,7 +34,8 @@
         "verifiedAt": "2026-12-19",
         "page": 83
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach w tył chwytem nachwytnym lub na jednej ręce; także z półobrotem do stania na rękach"
     },
     {
       "id": "UB-3.301",
@@ -51,7 +52,8 @@
         "verifiedAt": "2026-12-19",
         "page": 83
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach w tył z pełnym obrotem do stania na rękach"
     },
     {
       "id": "UB-3.401",
@@ -68,7 +70,8 @@
         "verifiedAt": "2026-12-19",
         "page": 83
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach w tył z obrotem 1½ lub 2/1 do stania na rękach; także podskok z pełnym obrotem"
     },
     {
       "id": "UB-3.402",
@@ -85,7 +88,8 @@
         "verifiedAt": "2026-12-19",
         "page": 83
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Ze zwisu na górnym wymach w przód z półobrotem i lotem do stania na rękach na dolnym"
     },
     {
       "id": "UB-3.502",
@@ -102,7 +106,8 @@
         "verifiedAt": "2026-12-19",
         "page": 83
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Ze zwisu na górnym wymach w przód z obrotem 1½ i lotem nad dolnym do zwisu na dolnym (Strong)"
     },
     {
       "id": "UB-4.101",
@@ -119,7 +124,8 @@
         "verifiedAt": "2026-12-19",
         "page": 90
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach rozkroczny w przód do podporu wolnego"
     },
     {
       "id": "UB-4.201",
@@ -136,7 +142,8 @@
         "verifiedAt": "2026-12-19",
         "page": 90
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Wymyk na górnym przez podpor rozkroczny; wymach lub wejście siłowe do stania na rękach z półobrotem"
     },
     {
       "id": "UB-4.302",
@@ -153,7 +160,8 @@
         "verifiedAt": "2026-12-19",
         "page": 90
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach rozkroczny w tył na górnym z lotem do podporu wolnego na dolnym"
     },
     {
       "id": "UB-4.401",
@@ -170,7 +178,8 @@
         "verifiedAt": "2026-12-19",
         "page": 90
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach Staldera w przód do stania na rękach; także z półobrotem"
     },
     {
       "id": "UB-4.402",
@@ -187,7 +196,8 @@
         "verifiedAt": "2026-12-19",
         "page": 90
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach rozkroczny w tył na górnym z lotem w przód do stania na rękach na dolnym"
     },
     {
       "id": "UB-4.501",
@@ -204,7 +214,8 @@
         "verifiedAt": "2026-12-19",
         "page": 90
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach Staldera w przód z pełnym obrotem do stania na rękach"
     },
     {
       "id": "UB-4.502",
@@ -221,7 +232,8 @@
         "verifiedAt": "2026-12-19",
         "page": 90
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach Staldera w tył na górnym z przeciwnym rozkrokiem i przerzutem łukiem do zwisu (Ricna); warianty z półobrotem"
     },
     {
       "id": "UB-4.602",
@@ -238,7 +250,8 @@
         "verifiedAt": "2026-12-19",
         "page": 90
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach Staldera w tył na górnym z przeciwnym skłonem łamanym i przerzutem łukiem do zwisu (Downie)"
     }
   ]
 }

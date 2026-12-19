@@ -34,7 +34,8 @@
         "verifiedAt": "2026-12-19",
         "page": 78
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Wymach do stania na rękach w rozkroku lub z ugięciem w biodrach; także ze zmianą chwytu w locie"
     },
     {
       "id": "UB-2.201",
@@ -51,7 +52,8 @@
         "verifiedAt": "2026-12-19",
         "page": 78
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Wymach do stania na rękach z nogami złączonymi i wyprostowanymi biodrami; warianty ze zmianą chwytu lub półobrotem"
     },
     {
       "id": "UB-2.301",
@@ -68,7 +70,8 @@
         "verifiedAt": "2026-12-19",
         "page": 78
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Wymach z pełnym obrotem do stania na rękach"
     },
     {
       "id": "UB-2.401",
@@ -85,7 +88,8 @@
         "verifiedAt": "2026-12-19",
         "page": 78
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Wymach z obrotem 1½ do stania na rękach (Reeder)"
     },
     {
       "id": "UB-2.202",
@@ -102,7 +106,8 @@
         "verifiedAt": "2026-12-19",
         "page": 78
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Z podporu przodem przejście pod drążkiem z lotem lub rozkrokiem w przód i półobrotem do zwisu"
     },
     {
       "id": "UB-2.302",
@@ -119,7 +124,8 @@
         "verifiedAt": "2026-12-19",
         "page": 78
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach biodrowy w tył z przerzutem przez drążek i półobrotem do zwisu"
     },
     {
       "id": "UB-2.105",
@@ -136,7 +142,8 @@
         "verifiedAt": "2026-12-19",
         "page": 80
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach biodrowy w tył z kontaktem bioder z drążkiem lub bez kontaktu; odbicie biodrami i ponowny chwyt"
     },
     {
       "id": "UB-2.305",
@@ -153,7 +160,8 @@
         "verifiedAt": "2026-12-19",
         "page": 80
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach biodrowy w tył do stania na rękach; także ze zmianą chwytu lub półobrotem"
     },
     {
       "id": "UB-2.405",
@@ -170,7 +178,8 @@
         "verifiedAt": "2026-12-19",
         "page": 80
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach biodrowy w tył z pełnym obrotem do stania na rękach"
     },
     {
       "id": "UB-2.505",
@@ -187,7 +196,8 @@
         "verifiedAt": "2026-12-19",
         "page": 80
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach biodrowy w tył z obrotem 1½ do stania na rękach"
     },
     {
       "id": "UB-2.206",
@@ -204,7 +214,8 @@
         "verifiedAt": "2026-12-19",
         "page": 81
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Podwymach pod drążkiem dolnym, puszczenie drążka i lotem z przeciwruchiem w przód do zwisu na górnym"
     },
     {
       "id": "UB-2.306",
@@ -221,7 +232,8 @@
         "verifiedAt": "2026-12-19",
         "page": 81
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach biodrowy w tył na drążku górnym z przerzutem do podporu wolnego na dolnym (Pedrick)"
     },
     {
       "id": "UB-2.406",
@@ -238,7 +250,8 @@
         "verifiedAt": "2026-12-19",
         "page": 81
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Z podporu wewnętrznego na dolnym kołowy wymach biodrowy przez stanie na rękach z lotem do zwisu na górnym (Shaposhnikova)"
     },
     {
       "id": "UB-2.506",
@@ -255,7 +268,8 @@
         "verifiedAt": "2026-12-19",
         "page": 81
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach biodrowy na górnym z przeciwnym rozkrokiem nad drążkiem do zwisu; warianty z półobrotem lub lotem przez stanie na rękach"
     },
     {
       "id": "UB-2.606",
@@ -272,7 +286,8 @@
         "verifiedAt": "2026-12-19",
         "page": 81
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach biodrowy na górnym z przeciwnym skłonem łamanym nad drążkiem do zwisu (Shang); także z półobrotem"
     },
     {
       "id": "UB-2.706",
@@ -289,7 +304,8 @@
         "verifiedAt": "2026-12-19",
         "page": 81
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach biodrowy na górnym z przeciwnym przerzutem łukiem przez drążek do zwisu (Zhang)"
     },
     {
       "id": "UB-2.307",
@@ -306,7 +322,8 @@
         "verifiedAt": "2026-12-19",
         "page": 82
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Z podporu zewnętrznego kołowy wymach biodrowy w tył na dolnym z przerzutem do zwisu na górnym (Yarotska)"
     },
     {
       "id": "UB-2.407",
@@ -323,7 +340,8 @@
         "verifiedAt": "2026-12-19",
         "page": 82
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Z podporu zewnętrznego kołowy wymach biodrowy w tył na dolnym z przerzutem i półobrotem do zwisu na górnym"
     }
   ]
 }

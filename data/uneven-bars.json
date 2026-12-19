@@ -32,7 +32,8 @@
         "verifiedAt": "2026-12-19",
         "page": 72
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Wymyk z wymachu ślizgowego do podporu na drążku dolnym; wariant z półobrotem"
     },
     {
       "id": "UB-1.102",
@@ -49,7 +50,8 @@
         "verifiedAt": "2026-12-19",
         "page": 72
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Wskok z półobrotem do wymyku lub przejścia do podporu tyłem na drążku dolnym"
     },
     {
       "id": "UB-1.202",
@@ -66,7 +68,8 @@
         "verifiedAt": "2026-12-19",
         "page": 72
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Wskok z pełnym obrotem i wymykiem do podporu na drążku dolnym"
     },
     {
       "id": "UB-1.103",
@@ -83,7 +86,8 @@
         "verifiedAt": "2026-12-19",
         "page": 73
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Wymach ślizgowy lub przedni, przejście pod drążkiem do podporu tyłem albo rozkroczne zejście w tył do zwisu"
     },
     {
       "id": "UB-1.203",
@@ -100,7 +104,8 @@
         "verifiedAt": "2026-12-19",
         "page": 73
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Wymyk odwrotny lub wymyk tyłem; zamach i kołowy wymach w tył do podporu tyłem"
     },
     {
       "id": "UB-1.104",
@@ -117,7 +122,8 @@
         "verifiedAt": "2026-12-19",
         "page": 73
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Wskok do zwisu na drążku górnym, także chwytem odwrotnym, następnie wymyk do podporu"
     },
     {
       "id": "UB-1.204",
@@ -134,7 +140,8 @@
         "verifiedAt": "2026-12-19",
         "page": 73
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Wskok przodem do drążka górnego z półobrotem i wymykiem albo przeskok nad dolnym do zwisu na górnym"
     },
     {
       "id": "UB-1.304",
@@ -151,7 +158,8 @@
         "verifiedAt": "2026-12-19",
         "page": 73
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Wskok z półobrotem nad drążkiem dolnym i wymykiem do podporu na górnym"
     }
   ]
 }
