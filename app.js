@@ -143,7 +143,7 @@ function routineRenderSequence(){
 function routineRenderRequirements(){
  const app=$("#routineApp").value,checks=CR_RULES[app]||[];
  $("#routineRequirements").innerHTML=checks.length?checks.map((s,i)=>'<label class="routine-check"><input type="checkbox" data-cr="'+i+'" '+(routineChecks[app+"-"+i]?"checked":"")+'> <span><b>CR '+(i+1)+' · 0,50</b><small>'+esc(s)+'</small></span></label>').join(""):'<p class="notice">Skok (VT) nie korzysta z czterech wymagań kompozycyjnych CR stosowanych na pozostałych przyrządach. Wymagania fazy zawodów i liczby skoków pokazano osobno.</p>';
- if(app==="FX")$("#routineRequirements").insertAdjacentHTML("afterbegin",'<p class="notice">Przy salcie z ostatniej linii akrobatycznej oznacz przycisk DMT w kolejności układu. Aplikacja nie rozpoznaje automatycznie przebiegu linii.</p>');
+ if(app==="FX")$("#routineRequirements").insertAdjacentHTML("afterbegin",'<p class="notice">Na FX oznacz jako DMT element o najwyższej wartości DV z ostatniej liczonej linii akrobatycznej. Zeskok wymaga co najmniej dwóch linii akrobatycznych; aplikacja nie rozpoznaje automatycznie ich przebiegu ani nie nalicza bonusu DMT.</p>');
  document.querySelectorAll("[data-cr]").forEach(b=>b.onchange=()=>{routineChecks[app+"-"+b.dataset.cr]=b.checked;routineRenderSummary();routineSave(true)});
 }
 function routineRenderSummary(){
@@ -165,7 +165,7 @@ function routineRenderSummary(){
   const dismount=app==="FX"?items.some(x=>x._routineDismount&&routineType(x)==="Acro"&&["4.000","5.000"].includes(String(x.categoryNumber))):items.some(x=>routineIsDismount(x));
   if(counted.length<8){valid=false;status.push("Dodaj elementy do podglądu 8 liczonych trudności. Na BB/FX wymagany układ wyboru to 3 taneczne, 3 akrobatyczne i 2 dowolne.")}
   if(new Set(items.map(x=>x.id)).size<items.length)status.push("Powtórzony numer elementu nie jest ponownie zaliczany do DV w tym podglądzie.");
-  if(!dismount){valid=false;status.push(app==="FX"?"Oznacz konkretne salto z ostatniej linii akrobatycznej jako DMT.":"Dodaj element zeskoku z kategorii 6.000.");}
+  if(!dismount){valid=false;status.push(app==="FX"?"Oznacz element o najwyższej DV z ostatniej liczonej linii akrobatycznej jako DMT.":"Dodaj element zeskoku z kategorii 6.000.");}
   if(app==="BB"||app==="FX"){
    const dance=counted.filter(x=>routineType(x.record)==="Dance").length,acro=counted.filter(x=>routineType(x.record)==="Acro").length;
    if(dance<3){valid=false;status.push("Wśród liczonych elementów muszą być min. 3 taneczne (rozpoznane: "+dance+").")}
