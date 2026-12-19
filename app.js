@@ -103,31 +103,54 @@ function routineAdd(id){
 function routineMove(i,delta){const j=i+delta;if(j<0||j>=routineItems.length)return;[routineItems[i],routineItems[j]]=[routineItems[j],routineItems[i]];routineRender();routineSave(true)}
 function routineRemove(i){routineItems.splice(i,1);routineRender();routineSave(true)}
 function routineCounted(){
- const app=$("#routineApp").value,seen=new Set(),items=routineItems.map((it,index)=>({...it,index,record:records.find(x=>x.id===it.id)})).filter(x=>x.record).filter(x=>{if(seen.has(x.id))return false;seen.add(x.id);return true;});
+ const app=$("#routineApp").value,seen=new Set();
+ const items=routineItems.map((it,index)=>({id:it.id,index,record:records.find(x=>x.id===it.id),dismount:Boolean(it.dismount)})).filter(x=>x.record).filter(x=>{if(seen.has(x.id))return false;seen.add(x.id);return true;});
  if(app==="VT")return items;
- const dismount=items.filter(x=>routineIsDismount(x.record));
- const rest=items.filter(x=>!routineIsDismount(x.record)).sort((a,b)=>(b.record.difficultyValue??-1)-(a.record.difficultyValue??-1));
- return [...rest.slice(0,Math.max(0,8-(dismount.length?1:0))),...(dismount.length?[dismount[dismount.length-1]]:[])].sort((a,b)=>a.index-b.index);
+ const score=x=>x.record.difficultyValue??-1;
+ const isDmt=x=>routineIsDismount(x.record)||(app==="FX"&&x.dismount);
+ const dmts=items.filter(isDmt),dmt=dmts.length?dmts[dmts.length-1]:null;
+ if(app==="UB"){
+  const rest=items.filter(x=>!routineIsDismount(x.record)).sort((a,b)=>score(b)-score(a));
+  return [...rest.slice(0,dmt?7:8),...(dmt?[dmt]:[])].sort((a,b)=>a.index-b.index);
+ }
+ if(app==="BB"||app==="FX"){
+  const dance=items.filter(x=>routineType(x.record)==="Dance").sort((a,b)=>score(b)-score(a));
+  const acro=items.filter(x=>routineType(x.record)==="Acro").sort((a,b)=>score(b)-score(a));
+  const selectedDance=dance.slice(0,3);
+  const selectedAcro=dmt&&routineType(dmt.record)==="Acro"
+   ?[dmt,...acro.filter(x=>x.id!==dmt.id).slice(0,2)]
+   :acro.slice(0,3);
+  const selected=[...selectedDance,...selectedAcro];
+  const optional=items.filter(x=>!selected.some(y=>y.id===x.id)).sort((a,b)=>score(b)-score(a)).slice(0,2);
+  return [...selected,...optional].sort((a,b)=>a.index-b.index);
+ }
+ return items.slice(0,8);
 }
 function routineRenderSequence(){
  const app=$("#routineApp").value;
  $("#routineCount").textContent=routineItems.length+" ELEMENTÓW";
- $("#routineSequence").innerHTML=routineItems.map((it,i)=>{const x=records.find(r=>r.id===it.id);if(!x)return "";return '<li class="routine-item"><span class="routine-number">'+(i+1)+'</span><div class="routine-item-main"><b>'+esc(x.namePl||x.name)+'</b><small>'+esc(x.catalogNumber)+' · '+esc(x.name)+' · '+(typeof x.difficultyValue==="number"?x.difficultyValue.toFixed(1):"brak DV")+'</small><small>'+esc(routineType(x)==="Unclassified"?"Rodzaj do ręcznej klasyfikacji":routineType(x))+(routineIsDismount(x)?" · ZESKOK":"")+'</small></div><div class="routine-item-actions"><button data-up="'+i+'" aria-label="Przesuń w górę">↑</button><button data-down="'+i+'" aria-label="Przesuń w dół">↓</button><button data-del="'+i+'" aria-label="Usuń">×</button></div>'+(i<routineItems.length-1?'<label class="routine-link"><input type="checkbox" data-link="'+i+'" '+(it.connection?"checked":"")+'> Połącz bezpośrednio z następnym</label>':"")+'</li>'}).join("")||'<li class="muted">Nie dodano jeszcze elementów.</li>';
+ $("#routineSequence").innerHTML=routineItems.map((it,i)=>{
+  const x=records.find(r=>r.id===it.id);if(!x)return "";
+  const dmt=app==="FX"&&it.dismount;
+  const dmtButton=app==="FX"&&routineType(x)==="Acro"&&["4.000","5.000"].includes(String(x.categoryNumber))
+   ?'<button data-dmt="'+i+'" aria-label="Oznacz jako zeskok" title="Oznacz jako zeskok">'+(dmt?"DMT":"D")+'</button>':"";
+  return '<li class="routine-item"><span class="routine-number">'+(i+1)+'</span><div class="routine-item-main"><b>'+esc(x.namePl||x.name)+'</b><small>'+esc(x.catalogNumber)+' · '+esc(x.name)+' · '+(typeof x.difficultyValue==="number"?x.difficultyValue.toFixed(1):"brak DV")+'</small><small>'+esc(routineType(x)==="Unclassified"?"Rodzaj do ręcznej klasyfikacji":routineType(x))+(routineIsDismount(x)||dmt?" · ZESKOK":"")+'</small></div><div class="routine-item-actions"><button data-up="'+i+'" aria-label="Przesuń w górę">↑</button><button data-down="'+i+'" aria-label="Przesuń w dół">↓</button>'+dmtButton+'<button data-del="'+i+'" aria-label="Usuń">×</button></div>'+(i<routineItems.length-1?'<label class="routine-link"><input type="checkbox" data-link="'+i+'" '+(it.connection?"checked":"")+'> Połącz bezpośrednio z następnym</label>':"")+'</li>';
+ }).join("")||'<li class="muted">Nie dodano jeszcze elementów.</li>';
  document.querySelectorAll("[data-up]").forEach(b=>b.onclick=()=>routineMove(Number(b.dataset.up),-1));
  document.querySelectorAll("[data-down]").forEach(b=>b.onclick=()=>routineMove(Number(b.dataset.down),1));
  document.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>routineRemove(Number(b.dataset.del)));
+ document.querySelectorAll("[data-dmt]").forEach(b=>b.onclick=()=>{const i=Number(b.dataset.dmt);routineItems.forEach((it,j)=>it.dismount=j===i?!it.dismount:false);routineRender();routineSave(true)});
  document.querySelectorAll("[data-link]").forEach(b=>b.onchange=()=>{routineItems[Number(b.dataset.link)].connection=b.checked;routineSave(true)});
  const hint=$("#routineVaultHint");hint.hidden=app!=="VT";if(app==="VT"){const two=$("#routinePhase").value!=="qualification";hint.textContent=two?"W tej fazie wymagane są dwa różne skoki; wynik to średnia z dwóch skoków. Dodaj dwa różne skoki.":"Kwalifikacje / wielobój: wykonuje się jeden skok. Wybierz jeden skok do planu."}
 }
 function routineRenderRequirements(){
  const app=$("#routineApp").value,checks=CR_RULES[app]||[];
  $("#routineRequirements").innerHTML=checks.length?checks.map((s,i)=>'<label class="routine-check"><input type="checkbox" data-cr="'+i+'" '+(routineChecks[app+"-"+i]?"checked":"")+'> <span><b>CR '+(i+1)+' · 0,50</b><small>'+esc(s)+'</small></span></label>').join(""):'<p class="notice">Skok (VT) nie korzysta z czterech wymagań kompozycyjnych CR stosowanych na pozostałych przyrządach. Wymagania fazy zawodów i liczby skoków pokazano osobno.</p>';
- if(app==="FX")$("#routineRequirements").insertAdjacentHTML("afterbegin",'<label class="routine-check"><input type="checkbox" id="routineFxDismount" '+(routineChecks["FX-dismount"]?"checked":"")+'><span><b>Kontrola zeskoku / ostatniej linii</b><small>Potwierdzam, że ostatnia liczona linia akrobatyczna jest zeskokiem i układ zawiera co najmniej dwie linie akrobatyczne. Sprawdź limit maksymalnie czterech linii.</small></span></label>');
- const fxDismount=$("#routineFxDismount");if(fxDismount)fxDismount.onchange=()=>{routineChecks["FX-dismount"]=fxDismount.checked;routineRenderSummary();routineSave(true)};
+ if(app==="FX")$("#routineRequirements").insertAdjacentHTML("afterbegin",'<p class="notice">Przy salcie z ostatniej linii akrobatycznej oznacz przycisk DMT w kolejności układu. Aplikacja nie rozpoznaje automatycznie przebiegu linii.</p>');
  document.querySelectorAll("[data-cr]").forEach(b=>b.onchange=()=>{routineChecks[app+"-"+b.dataset.cr]=b.checked;routineRenderSummary();routineSave(true)});
 }
 function routineRenderSummary(){
- const app=$("#routineApp").value,items=routineItems.map(it=>records.find(x=>x.id===it.id)).filter(Boolean);
+ const app=$("#routineApp").value,items=routineItems.map(it=>({...records.find(x=>x.id===it.id),_routineDismount:Boolean(it.dismount)})).filter(x=>x.id);
  let dv=0,cr=0,valid=true,status=[];
  if(app==="VT"){
   const needed=$("#routinePhase").value==="qualification"?1:2,distinct=new Set(items.map(x=>x.id));
@@ -138,14 +161,14 @@ function routineRenderSummary(){
   status.push("Wartość pokazana jako "+(needed===2?"średnia dwóch skoków":"wartość jednego skoku")+".");
  }else{
   const counted=routineCounted(),values=counted.map(x=>x.record.difficultyValue||0);dv=values.reduce((s,v)=>s+v,0);
-  const dismount=app==="FX"?items.some(x=>x._routineDismount):items.some(x=>routineIsDismount(x));
-  if(routineCounted().length<8){valid=false;status.push("Dodaj elementy; podgląd liczy maksymalnie 8 elementów z wymaganym zeskokiem. Na BB/FX: 3 taneczne, 3 akrobatyczne i 2 dowolne.")}
-  if(new Set(items.map(x=>x.id)).size<items.length)status.push("Powtórzony element nie został ponownie zaliczony do wartości trudności w tym podglądzie.")
-  if(!dismount){valid=false;status.push("Brak zeskoku rozpoznanego w katalogu — dodaj element zeskoku. Na ćwiczeniach wolnych potwierdź ostatnią linię akrobatyczną jako zeskok.")}
+  const dismount=app==="FX"?items.some(x=>x._routineDismount&&routineType(x)==="Acro"&&["4.000","5.000"].includes(String(x.categoryNumber))):items.some(x=>routineIsDismount(x));
+  if(counted.length<8){valid=false;status.push("Dodaj elementy do podglądu 8 liczonych trudności. Na BB/FX wymagany układ wyboru to 3 taneczne, 3 akrobatyczne i 2 dowolne.")}
+  if(new Set(items.map(x=>x.id)).size<items.length)status.push("Powtórzony numer elementu nie jest ponownie zaliczany do DV w tym podglądzie.");
+  if(!dismount){valid=false;status.push(app==="FX"?"Oznacz konkretne salto z ostatniej linii akrobatycznej jako DMT.":"Dodaj element zeskoku z kategorii 6.000.");}
   if(app==="BB"||app==="FX"){
    const dance=counted.filter(x=>routineType(x.record)==="Dance").length,acro=counted.filter(x=>routineType(x.record)==="Acro").length;
-   if(dance<3){valid=false;status.push("Wśród 8 liczonych elementów muszą być min. 3 taneczne (rozpoznane w bazie: "+dance+").")}
-   if(acro<3){valid=false;status.push("Wśród 8 liczonych elementów muszą być min. 3 akrobatyczne (rozpoznane w bazie: "+acro+").")}
+   if(dance<3){valid=false;status.push("Wśród liczonych elementów muszą być min. 3 taneczne (rozpoznane: "+dance+").")}
+   if(acro<3){valid=false;status.push("Wśród liczonych elementów muszą być min. 3 akrobatyczne (rozpoznane: "+acro+").")}
   }
   cr=CR_RULES[app].filter((_,i)=>routineChecks[app+"-"+i]).length;
   if(cr<4){valid=false;status.push("Potwierdź ręcznie wszystkie 4 wymagania kompozycyjne CR.")}
