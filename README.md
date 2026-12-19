@@ -93,7 +93,7 @@ The routine builder is limited to D-score planning (not E-score or execution ded
 
 ## Własne wizualizacje ruchu
 
-`data/visuals.json` jest rejestrem animacji przypisywanych do dokładnego identyfikatora elementu (np. `FX-5.101`). Dozwolone pliki są lokalne w `media/visuals/` i mają format GIF, WebP, MP4 lub WebM. Każdy wpis musi zawierać `type` (`image` albo `video`), `src` i opis `alt`; opcjonalnie może mieć `label`. Nie dodajemy animacji z innych aplikacji ani materiałów o nieznanym pochodzeniu. Wpis trafia do rejestru dopiero po sprawdzeniu, że przedstawia dokładnie ten wariant elementu FIG. Do tego czasu karta pokazuje źródłową stronę Code of Points zamiast udawać, że istnieje zweryfikowana animacja.
+`data/visuals.json` (schemaVersion 2) jest rejestrem animacji przypisywanych do dokładnego identyfikatora elementu (np. `FX-5.101`). Każdy wpis wymaga metadanych `verification`: statusu `verified`, numeru strony źródła FIG, daty kontroli i krótkiej notatki opisującej sprawdzone cechy ruchu. Aplikacja nie wyświetli materiału jako zweryfikowanego, jeśli te pola są nieobecne. Dozwolone pliki są lokalne w `media/visuals/` i mają format GIF, WebP, MP4 lub WebM. Każdy wpis musi zawierać `type` (`image` albo `video`), `src` i opis `alt`; opcjonalnie może mieć `label`. Nie dodajemy animacji z innych aplikacji ani materiałów o nieznanym pochodzeniu. Wpis trafia do rejestru dopiero po sprawdzeniu, że przedstawia dokładnie ten wariant elementu FIG. Do tego czasu karta pokazuje źródłową stronę Code of Points zamiast udawać, że istnieje zweryfikowana animacja.
 
 
 ## Standard przygotowania animacji
@@ -101,3 +101,6 @@ The routine builder is limited to D-score planning (not E-score or execution ded
 Każda animacja musi przedstawiać dokładnie jeden identyfikator elementu FIG, a nie tylko podobny ruch. Przed publikacją należy porównać: pozycję wejściową, kierunek obrotu i lotu, liczbę obrotów, układ ciała (grupowanie/łamanie/prostowanie), moment chwytu lub podporu, sposób lądowania oraz wariant opisany w tabeli FIG. Materiał powinien pokazywać cały ruch w czytelnym kadrze, bez zasłaniania kluczowych faz. Preferowany jest neutralny widok boczny lub ukośny, stała kamera i jednolite tło. Nie wolno dopisywać identyfikatora na podstawie samego podobieństwa wizualnego.
 
 Status ANIMACJA ZWERYFIKOWANA jest wyświetlany wyłącznie wtedy, gdy istnieje wpis w data/visuals.json z lokalnym plikiem. Brak pliku jest jawnie oznaczany jako BRAK ANIMACJI; podgląd strony FIG i wyszukiwarka nagrań są materiałami pomocniczymi, a wyniki YouTube nie są zatwierdzane ani weryfikowane przez aplikację.
+
+
+Walidator odrzuca wpisy bez potwierdzenia źródła FIG, daty sprawdzenia i notatki weryfikacyjnej. Sam plik GIF/MP4 nie wystarcza do uznania animacji za poprawną.
