@@ -4,14 +4,15 @@ Pierwszy demonstracyjny prototyp polskiej aplikacji dla trenerów gimnastyki spo
 
 ## Funkcje
 - cztery przyrządy WAG: Vault, Uneven Bars, Balance Beam i Floor;
-- wyszukiwanie i filtrowanie przykładowych rekordów;
+- wyszukiwanie zweryfikowanych rekordów po nazwie i numerze FIG;
+- dynamiczne filtry przyrządu, kategorii i grupy trudności;
 - karty demonstracyjne elementów;
 - poglądowy kalkulator D + E − potrącenia neutralne;
 - odnośniki do oficjalnych źródeł World Gymnastics;
 - manifest PWA, service worker i workflow GitHub Pages.
 
 ## Ważne
-Wpisy w `app.js` są wyłącznie przykładowymi rekordami interfejsu. Nie są oficjalną, kompletną ani zweryfikowaną bazą FIG. Nie używać ich do planowania układów ani sędziowania.
+Interfejs pobiera teraz rekordy z plików JSON. Wyświetla wyłącznie wpisy oznaczone jako zweryfikowane i pokazuje źródło oraz stronę dokumentu. Zakres całej bazy jest nadal częściowy; brakujące przyrządy i kategorie będą dodawane etapami.
 
 ## Publikacja
 Otwórz **Settings → Pages**, a następnie ustaw **Build and deployment → Source → GitHub Actions**. Workflow uruchomi się po wypchnięciu zmian na gałąź main.
@@ -26,7 +27,8 @@ Docelowy adres: https://gekusek30-dotcom.github.io/fig-wag-app/
 - `data/uneven-bars-giant-stalder.json` — 13 zweryfikowanych elementów z kategorii 3.000 i 4.000, strony 83 i 90.
 - `data/vault.json` — 64 zweryfikowane wpisy skoków z grup 1–5, z numerem katalogowym, opisem, wartością i stroną źródłową. Puste komórki katalogu bez opisu i wartości zostały pominięte.
 - Katalog VT obejmuje wszystkie opisane i wycenione pozycje z grup 1–5; kolejne prace obejmują pełne katalogi UB, BB i FX.
-- Wpisy w plikach danych nie oznaczają jeszcze, że katalog jest w pełni podłączony do interfejsu.
+- Interfejs odczytuje powyższe pliki JSON, umożliwia wyszukiwanie po numerze i nazwie oraz filtrowanie po przyrządzie, kategorii i grupie trudności.
+- Service worker buforuje pliki katalogu, aby umożliwić ich ponowne otwarcie offline.
 
 ## Fundament zweryfikowanej bazy
 
