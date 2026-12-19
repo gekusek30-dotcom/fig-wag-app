@@ -46,3 +46,9 @@ Pełny katalog nie został jeszcze zaimportowany. Do czasu weryfikacji rekordy d
 
 
 <!-- deployment retry: 2026-12-19T19:53:32.812Z -->
+
+
+### Funkcje trenerskie
+- Ulubione elementy z filtrem listy.
+- Prywatne notatki trenerskie przypisane do elementów.
+- Ulubione i notatki zapisywane lokalnie w przeglądarce danego urządzenia.
