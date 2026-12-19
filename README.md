@@ -8,6 +8,7 @@ Polskojęzyczna aplikacja PWA wspierająca trenerów gimnastyki sportowej kobiet
 - Wyszukiwanie po numerze FIG, nazwie angielskiej, polskim objaśnieniu, grupie i wartości trudności.
 - Filtrowanie według przyrządu, kategorii i grupy trudności.
 - Szczegółowe karty z oryginalną nazwą FIG, polskim objaśnieniem, wartością trudności i odnośnikiem do źródła.
+- Podgląd strony oficjalnego Code of Points FIG przypisanej do elementu (tam, gdzie rekord ma zweryfikowany numer strony), z bezpośrednim otwarciem PDF oraz wyszukiwaniem nagrań w YouTube. Nagrania są wynikami wyszukiwania, nie zweryfikowanymi materiałami szkoleniowymi.
 - Ulubione elementy oraz prywatne notatki trenerskie zapisywane lokalnie w przeglądarce.
 - Wyświetlanie uwag FIG i kryteriów technicznych, gdy zostały dodane do rekordu.
 - Konfigurator układów D-score: wymagane dane zawodniczki i startu (nazwa zawodów, data, klasa/kategoria), wybór przyrządu, budowanie kolejności elementów, oznaczanie sąsiednich połączeń do późniejszej oceny, kontrola podstawowych wymagań kompozycyjnych i lokalny zapis.
