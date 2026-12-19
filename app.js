@@ -119,7 +119,7 @@ function routineCounted(){
  const dance=items.filter(x=>routineType(x.record)==="Dance").sort((a,b)=>score(b)-score(a));
  const acro=items.filter(x=>routineType(x.record)==="Acro").sort((a,b)=>score(b)-score(a));
  const selectedDance=dance.slice(0,3);
- const selectedAcro=dmt&&routineType(dmt.record)==="Acro"
+ const selectedAcro=dmt&&(app==="BB"||app==="FX")&&routineType(dmt.record)==="Acro"
   ?[dmt,...acro.filter(x=>x.id!==dmt.id).slice(0,2)]
   :acro.slice(0,3);
  const selected=[...selectedDance,...selectedAcro];
