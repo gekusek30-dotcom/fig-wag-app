@@ -6,13 +6,16 @@ Pierwszy demonstracyjny prototyp polskiej aplikacji dla trenerów gimnastyki spo
 - cztery przyrządy WAG: Vault, Uneven Bars, Balance Beam i Floor;
 - wyszukiwanie zweryfikowanych rekordów po nazwie i numerze FIG;
 - dynamiczne filtry przyrządu, kategorii i grupy trudności;
-- karty demonstracyjne elementów;
+- szczegółowe karty elementów z oryginalną nazwą FIG, polskim objaśnieniem, wartością trudności i źródłem;
+- ulubione elementy oraz prywatne notatki trenerskie zapisywane lokalnie;
+- uwagi FIG i kryteria techniczne wyświetlane w szczegółach, gdy są dostępne;
+- wyszukiwanie również po polskich nazwach.
 - poglądowy kalkulator D + E − potrącenia neutralne;
 - odnośniki do oficjalnych źródeł World Gymnastics;
 - manifest PWA, service worker i workflow GitHub Pages.
 
 ## Ważne
-Interfejs pobiera teraz rekordy z plików JSON. Wyświetla wyłącznie wpisy oznaczone jako zweryfikowane i pokazuje źródło oraz stronę dokumentu. Zakres całej bazy jest nadal częściowy; brakujące przyrządy i kategorie będą dodawane etapami.
+Interfejs pobiera teraz rekordy z plików JSON. Wyświetla wyłącznie wpisy oznaczone jako zweryfikowane i pokazuje źródło oraz stronę dokumentu. Baza obejmuje obecnie 444 zweryfikowane rekordy: 64 VT, 109 UB, 166 BB i 105 FX. To rozbudowany, ale nadal częściowy wybór elementów — nie pełny katalog FIG.
 
 ## Publikacja
 Otwórz **Settings → Pages**, a następnie ustaw **Build and deployment → Source → GitHub Actions**. Workflow uruchomi się po wypchnięciu zmian na gałąź main.
@@ -32,7 +35,7 @@ Docelowy adres: https://gekusek30-dotcom.github.io/fig-wag-app/
 - `data/balance-beam-holds-nonflight.json` — 22 wpisy BB 4.000, strony 131–135.
 - `data/balance-beam-acrobatic-flight.json` — 36 wpisów BB 5.000, strony 136–142.
 - `data/balance-beam-dismounts.json` — 27 wpisów BB 6.000, strony 144–147.
-- Katalog BB pozostaje częściowy; następne są elementy akrobatyczne z fazą lotu i zeskoki.
+- Katalog BB obejmuje obecnie kategorie 1.000–6.000: mounts, leaps/jumps/hops, turns, holds/non-flight, acrobatic flight i dismounts. Jest to wybór 166 rekordów, a nie pełny katalog wszystkich wariantów.
 - Interfejs odczytuje powyższe pliki JSON, umożliwia wyszukiwanie po numerze i nazwie oraz filtrowanie po przyrządzie, kategorii i grupie trudności.
 - Service worker buforuje pliki katalogu, aby umożliwić ich ponowne otwarcie offline.
 
@@ -48,7 +51,7 @@ Pełny katalog nie został jeszcze zaimportowany. Do czasu weryfikacji rekordy d
 1. Weryfikacja pełnego katalogu z aktualnym Code of Points WAG i Tables of Elements FIG.
 2. Model danych z numerem katalogowym, grupą, wartością, opisem i źródłem.
 3. Pełne reguły D-score, wymagań kompozycyjnych, połączeń, bonusów i potrąceń.
-4. Ulubione, notatki trenerskie, multimedia, aktualności i testy eksperckie.
+4. Rozszerzenie katalogu o kolejne zweryfikowane elementy i warianty; następnie multimedia, aktualności oraz testy eksperckie.
 
 
 <!-- deployment retry: 2026-12-19T19:53:32.812Z -->
