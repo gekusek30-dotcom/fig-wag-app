@@ -10,6 +10,8 @@ Polskojęzyczna aplikacja PWA wspierająca trenerów gimnastyki sportowej kobiet
 - Szczegółowe karty z oryginalną nazwą FIG, polskim objaśnieniem, wartością trudności i odnośnikiem do źródła.
 - Ulubione elementy oraz prywatne notatki trenerskie zapisywane lokalnie w przeglądarce.
 - Wyświetlanie uwag FIG i kryteriów technicznych, gdy zostały dodane do rekordu.
+- Konfigurator układów: wybór zawodniczki i przyrządu, budowanie kolejności elementów, oznaczanie bezpośrednich połączeń, kontrola podstawowych wymagań kompozycyjnych i lokalny zapis.
+- Podgląd wstępnej sumy wartości trudności z uwzględnieniem limitu 8 elementów i zeskoku; na VT obsługa jednego lub dwóch różnych skoków zależnie od fazy.
 - Poglądowy kalkulator D + E − potrącenia neutralne. Nie jest to pełny kalkulator wyniku WAG ani oficjalny silnik punktacji.
 - Manifest PWA, service worker z pamięcią podręczną i automatyczna publikacja przez GitHub Pages.
 
@@ -45,6 +47,12 @@ Baza zawiera obecnie **444 zweryfikowane rekordy**: 64 VT, 109 UB, 166 BB i 105 
 - `data/floor-hand-support.json` — 12 elementów kategorii 3.000, strony 162–165.
 - `data/floor-saltos-forward-sideward.json` — 16 elementów kategorii 4.000, strony 166–167.
 - `data/floor-saltos-backward.json` — 18 elementów kategorii 5.000, strony 168–169.
+
+## Konfigurator układów — zakres i ograniczenia
+
+Konfigurator wykorzystuje katalog FIG zaimportowany do aplikacji. Kolejność elementów, ich usuwanie i przesuwanie oraz bezpośrednie połączenia można przygotować dla zawodniczki i zapisać lokalnie na urządzeniu. Na UB, BB i FX wyświetlana jest lista czterech wymagań kompozycyjnych z potwierdzeniem trenera; pola te nie są automatycznym rozpoznaniem elementów spełniających CR. Na BB i FX kontrolowane są także minimalne liczby elementów tanecznych i akrobatycznych wśród ośmiu liczonych trudności, o ile rekord ma rozpoznany typ.
+
+Wartość trudności jest wyłącznie wstępnym podglądem. Konfigurator nie wylicza CV/SB, nie rozstrzyga wszystkich ograniczeń powtórzeń i korzeni elementów, nie ocenia techniki ani wykonania i nie zastępuje D-jury/E-jury. Na FX trener potwierdza ręcznie zeskok/ostatnią linię akrobatyczną. Wybór fazy skoku rozróżnia jeden skok w kwalifikacjach/wieloboju i dwa różne skoki w kwalifikacjach do finału skoku lub w finale skoku.
 
 ## Model danych i kontrola jakości
 
