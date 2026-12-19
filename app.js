@@ -164,10 +164,16 @@ function routineRenderSummary(){
   if(app==="UB")status.push("Kontrola ograniczenia maksymalnie 3 elementów z tego samego root skill w kolejności chronologicznej pozostaje ręczna.");
   if(app==="FX")status.push("DMT oznacza ręcznie wskazany element o najwyższej DV z ostatniej liczonej linii akrobatycznej; aplikacja nie rozpoznaje samodzielnie linii ani liczby linii.");
   const counted=routineCounted(),values=counted.map(x=>x.record.difficultyValue||0);dv=values.reduce((s,v)=>s+v,0);
-  const dismount=app==="FX"?items.some(x=>x._routineDismount&&routineType(x)==="Acro"):items.some(x=>routineIsDismount(x));
+  const dismountItems=app==="FX"?items.filter(x=>x._routineDismount&&routineType(x)==="Acro"):items.filter(x=>routineIsDismount(x));
+  const dismount=dismountItems.length>0;
   if(counted.length<8){valid=false;status.push("Dodaj elementy do podglądu 8 liczonych trudności. Na BB/FX wymagany układ wyboru to 3 taneczne, 3 akrobatyczne i 2 dowolne.")}
   if(new Set(items.map(x=>x.id)).size<items.length)status.push("Powtórzony numer elementu nie jest ponownie zaliczany do DV w tym podglądzie.");
   if(!dismount){valid=false;status.push(app==="FX"?"Oznacz element o najwyższej DV z ostatniej liczonej linii akrobatycznej jako DMT.":"Dodaj element zeskoku z kategorii 6.000.");}
+  if((app==="UB"||app==="BB")&&dismountItems.length!==1){valid=false;status.push("W układzie na poręczach i równoważni powinien być dokładnie jeden zeskok z kategorii 6.000.");}
+  if((app==="UB"||app==="BB")&&dismountItems.length===1){
+   const dismountIndex=items.findIndex(x=>x.id===dismountItems[0].id);
+   if(dismountIndex!==items.length-1){valid=false;status.push("Zeskok powinien być ostatnim elementem układu. Sprawdź kolejność.");}
+  }
   if(app==="BB"||app==="FX"){
    const dance=counted.filter(x=>routineType(x.record)==="Dance").length,acro=counted.filter(x=>routineType(x.record)==="Acro").length;
    if(dance<3){valid=false;status.push("Wśród liczonych elementów muszą być min. 3 taneczne (rozpoznane: "+dance+").")}
