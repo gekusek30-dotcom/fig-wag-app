@@ -184,7 +184,7 @@ function routineRenderSummary(){
  $("#routineCR").textContent=app==="VT"?"—":cr+" / 4";
  $("#routineCRValue").textContent=app==="VT"?"—":crValue.toFixed(2);
  $("#routinePartialD").textContent=partialD.toFixed(2);
- $("#routineStatus").textContent=(valid?"Podgląd zawartości D: brak wykrytych braków w sprawdzanych polach. ":"Plan D wymaga uzupełnienia: ")+status.join(" ")+" Oznaczone połączenia: "+links+". CV i bonusy nie są doliczane, więc wynik jest częściowy, a nie oficjalnym D-score.";
+ $("#routineStatus").textContent=(valid?"Podgląd zawartości D: brak wykrytych braków w sprawdzanych polach. ":"Plan D wymaga uzupełnienia: ")+status.join(" ")+" Liczba wybranych do DV: "+countedNumber+(app==="VT"?" skok(i).":" / 8 elementów.")+" Oznaczone połączenia: "+links+". CV i bonusy nie są doliczane, więc wynik jest częściowy, a nie oficjalnym D-score.";
 }
 function routineRender(){routineRenderCandidates();routineRenderSequence();routineRenderRequirements();routineRenderSummary()}
 function routineChangeApp(){routineItems=[];routineChecks={};routineConnections={};$("#routineSearch").value="";routineRender();routineSave(true)}
