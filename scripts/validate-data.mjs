@@ -34,7 +34,7 @@ for (const file of files) {
     if (!item.namePl || typeof item.namePl !== "string") fail((item.id || file) + ": brak polskiego objaśnienia.");
     const group = item.difficultyGroup;
     const simpleGroup = typeof group === "string" && /^[A-J]$/.test(group);
-    const combinedGroup = typeof group === "string" && /^(?:[A-J](?:\\/[A-J])+|[A-J]\\/\\[A-J\\])$/.test(group);
+        const combinedGroup = typeof group === "string" && /^[A-J](?:[/][A-J])+$/.test(group);
     const conditionalGroup = typeof group === "string" && /conditional/i.test(group);
     // Vault records use numeric difficulty values, not letter groups.
     if (apparatus !== "VT" && !simpleGroup && !combinedGroup && !conditionalGroup) fail((item.id || file) + ": nieprawidłowa grupa trudności.");
