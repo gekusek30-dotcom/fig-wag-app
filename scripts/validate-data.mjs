@@ -15,17 +15,20 @@ const assets = JSON.parse(assetsMatch[1]).filter(x => x.endsWith(".json")).map(x
 const sorted = a => [...a].sort();
 if (JSON.stringify(sorted(files)) !== JSON.stringify(sorted(assets))) fail("app.js FILES i sw.js ASSETS nie zawierają tych samych plików JSON.");
 const visualPath = "data/visuals.json";
+let visualData = { schemaVersion: 3, elements: {}, references: {} };
 if (!fs.existsSync(visualPath)) fail("Brak rejestru wizualizacji: " + visualPath);
 else {
   try {
-    const visualData = JSON.parse(fs.readFileSync(visualPath, "utf8"));
+    visualData = JSON.parse(fs.readFileSync(visualPath, "utf8"));
     if (visualData.schemaVersion !== 3 || !visualData.elements || typeof visualData.elements !== "object" || Array.isArray(visualData.elements)) fail("Nieprawidłowa struktura data/visuals.json.");
     if (visualData.references !== undefined && (!visualData.references || typeof visualData.references !== "object" || Array.isArray(visualData.references))) fail("Nieprawidłowa struktura references w data/visuals.json.");
-    else for (const [id, ref] of Object.entries(visualData.references || {})) if (!/^(VT|UB|BB|FX)-[A-Z0-9.]+$/.test(id) || !ref || ref.provider !== "youtube" || !/^[A-Za-z0-9_-]{11}$/.test(ref.videoId || "") || ref.url !== "https://www.youtube.com/watch?v=" + ref.videoId || typeof ref.title !== "string" || !ref.title.trim() || typeof ref.note !== "string" || !ref.note.trim()) fail("Nieprawidłowe źródło zewnętrznego nagrania: " + id);
-    else for (const [id, media] of Object.entries(visualData.elements)) {
+    for (const [id, ref] of Object.entries(visualData.references || {})) {
+      if (!/^(VT|UB|BB|FX)-[A-Z0-9.]+$/.test(id) || !ref || ref.provider !== "youtube" || !/^[A-Za-z0-9_-]{11}$/.test(ref.videoId || "") || ref.url !== "https://www.youtube.com/watch?v=" + ref.videoId || typeof ref.title !== "string" || !ref.title.trim() || typeof ref.note !== "string" || !ref.note.trim()) fail("Nieprawidłowe źródło zewnętrznego nagrania: " + id);
+    }
+    for (const [id, media] of Object.entries(visualData.elements || {})) {
       if (!/^(VT|UB|BB|FX)-[A-Z0-9.]+$/.test(id)) fail("Nieprawidłowy identyfikator elementu wizualizacji: " + id);
-      if (!media || !["image", "video"].includes(media.type) || typeof media.alt !== "string" || !media.alt.trim() || typeof media.src !== "string" || !/^\.\/media\/visuals\/[a-zA-Z0-9._-]+\.(gif|webp|mp4|webm)$/i.test(media.src) || !media.verification || media.verification.status !== "verified" || !Number.isInteger(media.verification.sourcePage) || !/^\d{4}-\d{2}-\d{2}$/.test(media.verification.checkedAt || "") || !Number.isFinite(Date.parse((media.verification.checkedAt || "") + "T00:00:00Z")) || new Date((media.verification.checkedAt || "") + "T00:00:00Z").toISOString().slice(0, 10) !== media.verification.checkedAt || typeof media.verification.notes !== "string" || !media.verification.notes.trim() || !Array.isArray(media.phases) || media.phases.length < 3 || media.phases.length > 8 || media.phases.some(p => !p || typeof p.label !== "string" || !p.label.trim() || typeof p.description !== "string" || !p.description.trim() || (p.startSeconds !== undefined && (typeof p.startSeconds !== "number" || !Number.isFinite(p.startSeconds) || p.startSeconds < 0)))) fail("Nieprawidłowy wpis wizualizacji lub brak danych weryfikacji FIG: " + id);
-      else if (!fs.existsSync(media.src.replace(/^\.\//, ""))) fail("Brak pliku wizualizacji: " + media.src);
+      if (!media || !["image", "video"].includes(media.type) || typeof media.alt !== "string" || !media.alt.trim() || typeof media.src !== "string" || !/^\\.\\/media\\/visuals\\/[a-zA-Z0-9._-]+\\.(gif|webp|mp4|webm)$/i.test(media.src) || !media.verification || media.verification.status !== "verified" || !Number.isInteger(media.verification.sourcePage) || !/^\\d{4}-\\d{2}-\\d{2}$/.test(media.verification.checkedAt || "") || !Number.isFinite(Date.parse((media.verification.checkedAt || "") + "T00:00:00Z")) || new Date((media.verification.checkedAt || "") + "T00:00:00Z").toISOString().slice(0, 10) !== media.verification.checkedAt || typeof media.verification.notes !== "string" || !media.verification.notes.trim() || !Array.isArray(media.phases) || media.phases.length < 3 || media.phases.length > 8 || media.phases.some(p => !p || typeof p.label !== "string" || !p.label.trim() || typeof p.description !== "string" || !p.description.trim() || (p.startSeconds !== undefined && (typeof p.startSeconds !== "number" || !Number.isFinite(p.startSeconds) || p.startSeconds < 0)))) fail("Nieprawidłowy wpis wizualizacji lub brak danych weryfikacji FIG: " + id);
+      else if (!fs.existsSync(media.src.replace(/^\\.\\//, ""))) fail("Brak pliku wizualizacji: " + media.src);
     }
   } catch (error) { fail("Niepoprawny rejestr wizualizacji: " + error.message); }
 }
@@ -76,7 +79,8 @@ const visualData = JSON.parse(fs.readFileSync("data/visuals.json", "utf8"));
 for (const [id, media] of Object.entries(visualData.elements || {})) {
   if (!ids.has(id)) fail("Wizualizacja przypisana do nieistniejącego elementu katalogu: " + id);
   else if (media?.verification?.sourcePage !== sourcePages.get(id)) fail("Strona źródłowa animacji nie zgadza się ze stroną FIG przypisaną do elementu: " + id);
-  const checkedAt = media?.verification?.checkedAt;
+  for (const id of Object.keys(visualData.references || {})) if (!ids.has(id)) fail("Nagranie referencyjne przypisane do nieistniejącego elementu katalogu: " + id);
+const checkedAt = media?.verification?.checkedAt;
   if (typeof checkedAt === "string" && (!/^\d{4}-\d{2}-\d{2}$/.test(checkedAt) || !Number.isFinite(Date.parse(checkedAt + "T00:00:00Z")) || new Date(checkedAt + "T00:00:00Z").toISOString().slice(0, 10) !== checkedAt)) fail("Nieprawidłowa data weryfikacji animacji: " + id);
 }
 
