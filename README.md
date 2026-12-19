@@ -18,6 +18,13 @@ Otwórz **Settings → Pages**, a następnie ustaw **Build and deployment → So
 
 Docelowy adres: https://gekusek30-dotcom.github.io/fig-wag-app/
 
+## Zaimportowane dane FIG
+
+- `data/catalog-index.json` — oficjalny indeks grup/kategorii dla VT, UB, BB i FX.
+- `data/vault.json` — 51 zweryfikowanych wpisów skoków z grup 1–3, z numerem katalogowym, opisem, wartością i stroną źródłową.
+- Zakres importu VT jest częściowy: grupy 4–5 oraz pozostałe wpisy wymagają dalszego importu.
+- Wpisy w plikach danych nie oznaczają jeszcze, że katalog jest w pełni podłączony do interfejsu.
+
 ## Fundament zweryfikowanej bazy
 
 - `data/schema.json` — schemat rekordu elementu FIG z pochodzeniem i statusem weryfikacji.
