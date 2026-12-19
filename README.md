@@ -84,3 +84,7 @@ Pełny katalog nie został jeszcze zaimportowany. Do czasu weryfikacji rekordy d
 
 ### FX — Hand support elements
 - `data/floor-hand-support.json` — 12 zweryfikowanych wpisów FX 3.000 (Hand support elements), strony 162–165. Puste pola trudności bez opisu pominięto; warianty w jednej komórce zachowano razem.
+
+
+### FX — Saltos forward & sideward
+- `data/floor-saltos-forward-sideward.json` — 16 opisanych wpisów kategorii FX 4.000, strony 166–167. Warianty z kolumn F/G zachowano jako grupę łączoną, bez przypisywania niepotwierdzonej wartości liczbowej.
