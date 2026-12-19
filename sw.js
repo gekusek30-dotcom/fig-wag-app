@@ -1,4 +1,4 @@
-const C="fig-wag-v43";
+const C="fig-wag-v44";
 const ASSETS=["./","./index.html","./styles.css","./app.js","./manifest.webmanifest","./icons/fig-wag.svg","./data/visuals.json","./data/vault.json","./data/uneven-bars.json","./data/uneven-bars-casts.json","./data/uneven-bars-giant-stalder.json","./data/uneven-bars-pike-circles.json",
   "./data/uneven-bars-dismounts.json","./data/balance-beam-mounts.json","./data/balance-beam-leaps-jumps-hops.json","./data/balance-beam-turns.json","./data/balance-beam-holds-nonflight.json","./data/balance-beam-acrobatic-flight.json","./data/balance-beam-dismounts.json","./data/floor-leaps-jumps-hops.json","./data/floor-turns.json","./data/floor-hand-support.json","./data/floor-saltos-forward-sideward.json","./data/floor-saltos-backward.json"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(C).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
