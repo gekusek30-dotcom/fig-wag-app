@@ -1,0 +1,157 @@
+{
+  "edition": "2025-2028",
+  "apparatus": "UB",
+  "categoryNumber": "1.000",
+  "categoryName": "Mounts",
+  "source": {
+    "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+    "publicationDate": "2026-10-14",
+    "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+    "verifiedAt": "2026-12-19"
+  },
+  "coverage": {
+    "pages": [
+      72,
+      73
+    ],
+    "note": "Partial verified import of described mounts only. Empty catalogue cells and remaining pages in category 1.000 are not yet imported."
+  },
+  "elements": [
+    {
+      "id": "UB-1.101",
+      "catalogNumber": "1.101",
+      "name": "Glide kip to support on LB, or glide with ½ turn (180°) kip to support on LB",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "categoryNumber": "1.000",
+      "categoryName": "Mounts",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 72
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-1.102",
+      "catalogNumber": "1.102",
+      "name": "Jump with ½ turn (180°) kip to support on LB; or jump with ½ turn (180°) stoop through to rear support on LB (back kip)",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "categoryNumber": "1.000",
+      "categoryName": "Mounts",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 72
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-1.202",
+      "catalogNumber": "1.202",
+      "name": "Jump with 1/1 turn (360°) and Glide kip to support on LB",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "categoryNumber": "1.000",
+      "categoryName": "Mounts",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 72
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-1.103",
+      "catalogNumber": "1.103",
+      "name": "Glide on LB (or swing fwd on HB) and stoop through to rear support (back kip); or straddle cut bwd to hang on same bar",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "categoryNumber": "1.000",
+      "categoryName": "Mounts",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 73
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-1.203",
+      "catalogNumber": "1.203",
+      "name": "Reverse kip from glide fwd on LB, swing fwd on HB, or stoop through to kip hang; back kip swing, seat (pike) circle bwd to rear support",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "categoryNumber": "1.000",
+      "categoryName": "Mounts",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 73
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-1.104",
+      "catalogNumber": "1.104",
+      "name": "Jump to hang on HB – also with reverse grip – kip to support",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "categoryNumber": "1.000",
+      "categoryName": "Mounts",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 73
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-1.204",
+      "catalogNumber": "1.204",
+      "name": "Facing HB – jump with ½ turn (180°) – kip to support on HB; or free jump with ½ turn (180°) over LB to hang on HB",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "categoryNumber": "1.000",
+      "categoryName": "Mounts",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 73
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-1.304",
+      "catalogNumber": "1.304",
+      "name": "Jump with ½ turn (180°) over LB – kip to support on HB",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "categoryNumber": "1.000",
+      "categoryName": "Mounts",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 73
+      },
+      "status": "verified"
+    }
+  ]
+}
