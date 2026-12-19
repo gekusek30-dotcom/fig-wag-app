@@ -31,6 +31,14 @@ for (const file of files) {
     if (!counts.hasOwnProperty(apparatus)) fail(file + ": nieznany przyrząd " + apparatus);
     else counts[apparatus]++;
     if (!item.id || !item.catalogNumber || !item.name) fail(file + ": rekord bez id, numeru katalogowego lub nazwy.");
+    if (!item.namePl || typeof item.namePl !== "string") fail((item.id || file) + ": brak polskiego objaśnienia.");
+    const group = item.difficultyGroup;
+    const simpleGroup = typeof group === "string" && /^[A-J]$/.test(group);
+    const combinedGroup = typeof group === "string" && /^(?:[A-J](?:\/[A-J])+|[A-J]\/\[A-J\])$/.test(group);
+    const conditionalGroup = typeof group === "string" && /conditional/i.test(group);
+    if (!simpleGroup && !combinedGroup && !conditionalGroup) fail((item.id || file) + ": nieprawidłowa grupa trudności.");
+    if (simpleGroup && item.difficultyValue !== null && item.difficultyValue !== undefined && Math.round(item.difficultyValue * 10) !== group.charCodeAt(0) - 64) fail(item.id + ": grupa i wartość trudności są niespójne.");
+    if ((combinedGroup || conditionalGroup) && item.difficultyValue !== null && item.difficultyValue !== undefined) fail(item.id + ": grupa łączona/warunkowa nie może mieć jednej wartości liczbowej.");
     if (ids.has(item.id)) fail("Powtórzone id: " + item.id);
     ids.add(item.id);
     const key = apparatus + ":" + item.catalogNumber;
