@@ -6,10 +6,12 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 function normalize(raw){return (raw.elements||[]).map(x=>({...x,app:raw.apparatus,group:raw.apparatus==="VT"?String(x.group):String(x.difficultyGroup||""),category:raw.apparatus==="VT"?"Vault group "+x.group:(x.categoryNumber+" · "+x.categoryName),verified:x.status==="verified"}))}
 async function loadData(){
  try{
-  const loaded=await Promise.all(FILES.map(async f=>{const r=await fetch(f);if(!r.ok)throw Error(f+" "+r.status);return r.json()}));
+  const settled=await Promise.all(FILES.map(async f=>{try{const r=await fetch(f);if(!r.ok)throw Error(f+" "+r.status);return {file:f,data:await r.json()}}catch(error){return {file:f,error}}}));
+  const loaded=settled.filter(x=>x.data).map(x=>x.data);
   records=loaded.flatMap(normalize);
+  if(!records.length)throw Error("No catalog data loaded");
   $("#dataStatus").textContent=records.length+" ZWERYFIKOWANYCH WPISÓW";
-  $("#dataNotice").textContent="Wyświetlane są zweryfikowane rekordy z dostępnych plików. Baza pozostaje częściowa: nie zaimportowano jeszcze pełnych katalogów UB, BB i FX.";
+  $("#dataNotice").textContent="Wyświetlane są zweryfikowane rekordy. Baza pozostaje częściowa: nie zaimportowano jeszcze pełnych katalogów UB, BB i FX. Pliki niedostępne: "+settled.filter(x=>x.error).map(x=>x.file).join(", ");
   render();
  }catch(e){$("#dataStatus").textContent="BŁĄD ŁADOWANIA";$("#dataNotice").textContent="Nie udało się załadować plików danych. Sprawdź połączenie lub publikację GitHub Pages.";$("#countLabel").textContent="Brak danych"}
 }
