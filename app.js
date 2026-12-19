@@ -28,14 +28,14 @@ function render(){
  refreshFilters();const q=$("#search").value.trim().toLowerCase(),a=$("#appFilter").value,g=$("#groupFilter").value,c=$("#categoryFilter").value;
  const found=records.filter(x=>(!a||APP_NAMES[x.app]===a)&&(!g||x.group===g)&&(!c||x.category===c)&&(!$("#onlyFav")||!$("#onlyFav").checked||favorites.has(x.id))&&[x.id,x.catalogNumber,x.name,x.app,x.group,x.category].join(" ").toLowerCase().includes(q));
  $("#countLabel").textContent=found.length+" elementów · wszystkie widoczne wpisy mają status zweryfikowany";
- $("#results").innerHTML=found.length?found.map(x=>'<button class="element" data-id="'+esc(x.id)+'"><span class="badge">'+esc(x.group||"—")+'</span><span class="eltext"><b>'+esc(x.name)+'</b><small>'+esc(APP_NAMES[x.app])+' · '+esc(x.catalogNumber)+' · '+esc(x.category)+'</small></span><span class="value">'+(typeof x.difficultyValue==="number"?x.difficultyValue.toFixed(1):"—")+'</span></button>').join(""):'<p class="muted">Brak wyników.</p>';
+ $("#results").innerHTML=found.length?found.map(x=>'<button class="element" data-id="'+esc(x.id)+'"><span class="badge">'+esc(x.group||"—")+'</span><span class="eltext"><b>'+esc(x.name)+'</b>'+(x.namePl?'<span class="name-pl">'+esc(x.namePl)+'</span>':'')+'<small>'+esc(APP_NAMES[x.app])+' · '+esc(x.catalogNumber)+' · '+esc(x.category)+'</small></span><span class="value">'+(typeof x.difficultyValue==="number"?x.difficultyValue.toFixed(1):"—")+'</span></button>').join(""):'<p class="muted">Brak wyników.</p>';
  document.querySelectorAll(".element").forEach(b=>b.onclick=()=>showDetail(b.dataset.id));
 }
 function showDetail(id){
  const x=records.find(y=>y.id===id);if(!x)return;
  $("#detailApp").textContent=APP_NAMES[x.app].toUpperCase()+" · FIG WAG";
  $("#detailGroup").textContent=x.app==="VT"?"GROUP "+x.group:"DIFFICULTY "+x.group;
- $("#detailName").textContent=x.name;$("#detailDesc").textContent=x.category+" · Wartość trudności: "+(x.difficultyValue??"—");
+ $("#detailName").textContent=x.name;$("#detailNamePl").textContent=x.namePl||"";$("#detailDesc").textContent=x.category+" · Wartość trudności: "+(x.difficultyValue??"—");
  $("#detailSource").innerHTML='Źródło: Code of Points WAG 2025–2028, wyd. 1.1, s. '+esc(x.source?.page??"—")+' · <a href="'+esc(x.source?.url||"https://www.gymnastics.sport/site/rules/index.php")+'" target="_blank" rel="noopener">Otwórz dokument FIG ↗</a>';
  currentId=id;$("#favoriteToggle").textContent=favorites.has(id)?"★ Usuń z ulubionych":"☆ Dodaj do ulubionych";$("#coachNote").value=notes[id]||"";$("#detail").showModal();
 }

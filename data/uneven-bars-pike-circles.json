@@ -36,7 +36,8 @@
         "verifiedAt": "2026-12-19",
         "page": 94
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Z podporu tyłem na dolnym lub górnym drążku: kołowy ruch w przód w pozycji skulonej i rozkrok do zwisu na tym samym drążku."
     },
     {
       "id": "UB-5.201",
@@ -53,7 +54,8 @@
         "verifiedAt": "2026-12-19",
         "page": 94
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Z podporu tyłem na górnym drążku: opad w tył do wymachu w podporze odwróconym w pozycji skulonej lub kołowy ruch w przód z rozkrokiem i przelotem nad dolnym drążkiem do zwisu."
     },
     {
       "id": "UB-5.301",
@@ -70,7 +72,8 @@
         "verifiedAt": "2026-12-19",
         "page": 94
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Z podporu tyłem na górnym drążku: opad w tył do wymachu w podporze odwróconym lub kołowy ruch w przód z przelotem nad dolnym drążkiem do zwisu; także zmiana chwytu z dolnego drążka do zwisu na górnym."
     },
     {
       "id": "UB-5.501",
@@ -87,7 +90,8 @@
         "verifiedAt": "2026-12-19",
         "page": 94
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Wejście do kołowego ruchu Adler przez wyprostowany podporowy układ ciała, zakończone chwytem L; również z półobrotem."
     },
     {
       "id": "UB-5.202",
@@ -104,7 +108,8 @@
         "verifiedAt": "2026-12-19",
         "page": 95
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Z podporu tyłem na górnym drążku: kołowy ruch w tył w pozycji siadu i puszczenie drążka do zwisu na dolnym."
     },
     {
       "id": "UB-5.302",
@@ -121,7 +126,8 @@
         "verifiedAt": "2026-12-19",
         "page": 95
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Z wolnego podporu tyłem w pozycji skulonej na górnym drążku: pełny kołowy wymach w tył zakończony w wolnym podporze tyłem."
     },
     {
       "id": "UB-5.402",
@@ -138,7 +144,8 @@
         "verifiedAt": "2026-12-19",
         "page": 95
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Z wolnego podporu tyłem w pozycji skulonej na górnym drążku: pełny kołowy wymach w tył z przejściem nad drążkiem do zwisu; lub z stania na rękach do podporu odwróconego tyłem w pozycji skulonej."
     },
     {
       "id": "UB-5.502",
@@ -155,7 +162,8 @@
         "verifiedAt": "2026-12-19",
         "page": 95
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Z wolnego podporu tyłem w pozycji skulonej: kołowy wymach w tył z saltem w tył w pozycji wyprostowanej między drążkami do wolnego podporu na dolnym; lub z półobrotem i przelotem do stania na rękach na dolnym."
     },
     {
       "id": "UB-5.303",
@@ -172,7 +180,8 @@
         "verifiedAt": "2026-12-19",
         "page": 95
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Z wolnego podporu tyłem w pozycji skulonej na górnym drążku: pełny kołowy wymach w tył z wyjściem przez skłon w tył do zwisu na górnym."
     },
     {
       "id": "UB-5.403",
@@ -189,7 +198,8 @@
         "verifiedAt": "2026-12-19",
         "page": 95
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Z wolnego podporu tyłem w pozycji skulonej na górnym drążku: pełny kołowy wymach w tył z przeciwnym przelotem w rozkroku."
     },
     {
       "id": "UB-5.104",
@@ -206,7 +216,8 @@
         "verifiedAt": "2026-12-19",
         "page": 96
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Wymach w tył w podporze odwróconym w pozycji skulonej, przejście przez rozłączenie do zwisu na górnym drążku."
     },
     {
       "id": "UB-5.304",
@@ -223,7 +234,8 @@
         "verifiedAt": "2026-12-19",
         "page": 96
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Schleudern do pozycji zbliżonej do stania na rękach ze zmianą chwytu w locie; lub przejście przez skłon i rozłączenie z półobrotem między drążkami do chwytu dolnego."
     },
     {
       "id": "UB-5.404",
@@ -240,7 +252,8 @@
         "verifiedAt": "2026-12-19",
         "page": 96
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Na górnym drążku: wymach w tył w podporze odwróconym w pozycji skulonej, rozłączenie z przelotem do stania na rękach na dolnym."
     },
     {
       "id": "UB-5.105",
@@ -257,7 +270,8 @@
         "verifiedAt": "2026-12-19",
         "page": 97
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach nóg w przód w pozycji skulonej lub rozkrocznej."
     },
     {
       "id": "UB-5.305",
@@ -274,7 +288,8 @@
         "verifiedAt": "2026-12-19",
         "page": 97
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach nóg w przód w pozycji skulonej, nachwytem odwrotnym do stania na rękach; również z półobrotem."
     },
     {
       "id": "UB-5.405",
@@ -291,7 +306,8 @@
         "verifiedAt": "2026-12-19",
         "page": 97
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach nóg w przód w pozycji skulonej, nachwytem odwrotnym, z pełnym obrotem do stania na rękach."
     },
     {
       "id": "UB-5.106",
@@ -308,7 +324,8 @@
         "verifiedAt": "2026-12-19",
         "page": 97
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach nóg w przód chwytem L, w pozycji skulonej lub rozkrocznej."
     },
     {
       "id": "UB-5.306",
@@ -325,7 +342,8 @@
         "verifiedAt": "2026-12-19",
         "page": 97
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach nóg w przód w pozycji skulonej chwytem L do stania na rękach; również z półobrotem."
     },
     {
       "id": "UB-5.406",
@@ -342,7 +360,8 @@
         "verifiedAt": "2026-12-19",
         "page": 97
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach nóg w przód w pozycji skulonej chwytem L, z pełnym obrotem do stania na rękach."
     },
     {
       "id": "UB-5.207",
@@ -359,7 +378,8 @@
         "verifiedAt": "2026-12-19",
         "page": 98
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Na dolnym drążku: wymach pod drążkiem z podparciem stopami i przeciwnym przelotem w przód do zwisu na górnym."
     },
     {
       "id": "UB-5.307",
@@ -376,7 +396,8 @@
         "verifiedAt": "2026-12-19",
         "page": 98
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Wymach pod drążkiem na górnym lub dolnym, puszczenie rękami i obrót o 1½ do zwisu."
     },
     {
       "id": "UB-5.308",
@@ -393,7 +414,8 @@
         "verifiedAt": "2026-12-19",
         "page": 98
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach nóg w tył w pozycji skulonej do stania na rękach; również ze zmianą chwytu w locie na odwrotny lub z półobrotem."
     },
     {
       "id": "UB-5.408",
@@ -410,7 +432,8 @@
         "verifiedAt": "2026-12-19",
         "page": 98
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach nóg w tył w pozycji skulonej z pełnym obrotem do stania na rękach."
     },
     {
       "id": "UB-5.508",
@@ -427,7 +450,8 @@
         "verifiedAt": "2026-12-19",
         "page": 98
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach nóg w tył w pozycji skulonej z obrotem o 1½ do stania na rękach."
     },
     {
       "id": "UB-5.607",
@@ -444,7 +468,8 @@
         "verifiedAt": "2026-12-19",
         "page": 98
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Z ustawienia przodem na zewnątrz na górnym drążku: wymach pod drążkiem z podparciem stopami i przeciwnym saltem w przód w rozkroku do chwytu na górnym."
     },
     {
       "id": "UB-5.108",
@@ -461,7 +486,8 @@
         "verifiedAt": "2026-12-19",
         "page": 98
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach nóg w tył w pozycji skulonej lub rozkrocznej."
     },
     {
       "id": "UB-5.409",
@@ -478,7 +504,8 @@
         "verifiedAt": "2026-12-19",
         "page": 99
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Z wewnętrznego podporu przodem na dolnym: kołowy wymach nóg w tył w pozycji skulonej przez stanie na rękach, z przelotem do zwisu na górnym."
     },
     {
       "id": "UB-5.509",
@@ -495,7 +522,8 @@
         "verifiedAt": "2026-12-19",
         "page": 99
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Przodem na zewnątrz na dolnym: kołowy wymach nóg w tył w pozycji skulonej przez stanie na rękach, z przelotem i półobrotem lub pełnym obrotem do zwisu na górnym."
     },
     {
       "id": "UB-5.410",
@@ -512,7 +540,8 @@
         "verifiedAt": "2026-12-19",
         "page": 99
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach nóg w tył w pozycji skulonej z przeciwnym przelotem w rozkroku nad górnym drążkiem do zwisu; również z półobrotem do chwytu mieszanego L."
     },
     {
       "id": "UB-5.510",
@@ -529,7 +558,8 @@
         "verifiedAt": "2026-12-19",
         "page": 99
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach nóg w tył w pozycji skulonej z przeciwnym przelotem w skłonie nad górnym drążkiem do zwisu; również z półobrotem do chwytu mieszanego L."
     },
     {
       "id": "UB-5.610",
@@ -546,7 +576,8 @@
         "verifiedAt": "2026-12-19",
         "page": 99
       },
-      "status": "verified"
+      "status": "verified",
+      "namePl": "Kołowy wymach nóg w tył w pozycji wyprostowanej z przeciwnym przelotem w układzie wyprostowanym nad górnym drążkiem do zwisu; również z półobrotem do chwytu mieszanego L."
     }
   ]
 }
