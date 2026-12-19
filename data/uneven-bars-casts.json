@@ -1,0 +1,329 @@
+{
+  "edition": "2025-2028",
+  "apparatus": "UB",
+  "categoryNumber": "2.000",
+  "categoryName": "Casts and Clear Hip Circles",
+  "source": {
+    "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+    "publicationDate": "2026-10-14",
+    "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+    "verifiedAt": "2026-12-19"
+  },
+  "coverage": {
+    "pages": [
+      78,
+      80,
+      81,
+      82
+    ],
+    "note": "Verified described elements from the cited pages only; blank cells and other pages are intentionally not represented."
+  },
+  "elements": [
+    {
+      "id": "UB-2.101",
+      "catalogNumber": "2.101",
+      "name": "Cast to hstd with legs straddled or with hips bent; also with hop-grip change",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "categoryNumber": "2.000",
+      "categoryName": "Casts and Clear Hip Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 78
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-2.201",
+      "catalogNumber": "2.201",
+      "name": "Cast to hstd with legs together and hips extended; also with hop-grip change, also with ½ turn (180°) legs together or straddled",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "categoryNumber": "2.000",
+      "categoryName": "Casts and Clear Hip Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 78
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-2.301",
+      "catalogNumber": "2.301",
+      "name": "Cast with 1/1 turn (360°) to hstd",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "categoryNumber": "2.000",
+      "categoryName": "Casts and Clear Hip Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 78
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-2.401",
+      "catalogNumber": "2.401",
+      "name": "Cast with 1½ turn (540°) to hstd (Reeder)",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "categoryNumber": "2.000",
+      "categoryName": "Casts and Clear Hip Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 78
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-2.202",
+      "catalogNumber": "2.202",
+      "name": "Front support on HB – stoop with flight or free straddle fwd over HB and ½ turn (180°) to hang on HB",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "categoryNumber": "2.000",
+      "categoryName": "Casts and Clear Hip Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 78
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-2.302",
+      "catalogNumber": "2.302",
+      "name": "Hip circle bwd hecht with flight and ½ turn (180°) passing over bar to hang on same bar – also from clear hip circle bwd",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "categoryNumber": "2.000",
+      "categoryName": "Casts and Clear Hip Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 78
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-2.105",
+      "catalogNumber": "2.105",
+      "name": "Hip circle bwd (hips touching bar); Clear hip circle bwd or hip circle bwd on LB – hip repulsion (“false-pop”) – with regrasp on LB",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "categoryNumber": "2.000",
+      "categoryName": "Casts and Clear Hip Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 80
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-2.305",
+      "catalogNumber": "2.305",
+      "name": "Clear hip circle to hstd, also with hop-grip change in hstd phase, or with ½ turn (180°) to hstd",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "categoryNumber": "2.000",
+      "categoryName": "Casts and Clear Hip Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 80
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-2.405",
+      "catalogNumber": "2.405",
+      "name": "Clear hip circle with 1/1 turn (360°) to hstd",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "categoryNumber": "2.000",
+      "categoryName": "Casts and Clear Hip Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 80
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-2.505",
+      "catalogNumber": "2.505",
+      "name": "Clear hip circle with 1½ turn (540°) to hstd",
+      "difficultyGroup": "E",
+      "difficultyValue": 0.5,
+      "categoryNumber": "2.000",
+      "categoryName": "Casts and Clear Hip Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 80
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-2.206",
+      "catalogNumber": "2.206",
+      "name": "Clear underswing on LB, release and counter movement fwd in flight to hang on HB",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "categoryNumber": "2.000",
+      "categoryName": "Casts and Clear Hip Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 81
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-2.306",
+      "catalogNumber": "2.306",
+      "name": "Clear hip circle bwd on HB with hecht to clear support on LB (Pedrick)",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "categoryNumber": "2.000",
+      "categoryName": "Casts and Clear Hip Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 81
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-2.406",
+      "catalogNumber": "2.406",
+      "name": "Inner front support on LB – clear hip circle through hstd with flight to hang on HB (Shaposhnikova)",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "categoryNumber": "2.000",
+      "categoryName": "Casts and Clear Hip Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 81
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-2.506",
+      "catalogNumber": "2.506",
+      "name": "Clear hip circle on HB, counter straddle over HB to hang on HB (Hindorff); also with ½ turn (180°) to hang in mixed L grip (Martins); or clear hip circle through hstd with ½ turn (180°) in flight to hang on HB (Khorkina)",
+      "difficultyGroup": "E",
+      "difficultyValue": 0.5,
+      "categoryNumber": "2.000",
+      "categoryName": "Casts and Clear Hip Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 81
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-2.606",
+      "catalogNumber": "2.606",
+      "name": "Clear hip circle on HB, counter pike over HB to hang on HB (Shang); also with ½ turn (180°) to hang in mixed L grip (Black)",
+      "difficultyGroup": "F/G",
+      "difficultyValue": 0.6,
+      "categoryNumber": "2.000",
+      "categoryName": "Casts and Clear Hip Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 81
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-2.706",
+      "catalogNumber": "2.706",
+      "name": "Clear hip circle on HB, with counter stretched-reverse hecht in layout position over HB to hang (Zhang)",
+      "difficultyGroup": "F/G",
+      "difficultyValue": 0.6,
+      "categoryNumber": "2.000",
+      "categoryName": "Casts and Clear Hip Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 81
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-2.307",
+      "catalogNumber": "2.307",
+      "name": "Outer front support – clear hip circle bwd on LB with hecht to hang on HB (Yarotska)",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "categoryNumber": "2.000",
+      "categoryName": "Casts and Clear Hip Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 82
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-2.407",
+      "catalogNumber": "2.407",
+      "name": "Outer front support – clear hip circle bwd on LB with hecht with ½ turn (180°) to hang on HB (legs together or straddled)",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "categoryNumber": "2.000",
+      "categoryName": "Casts and Clear Hip Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 82
+      },
+      "status": "verified"
+    }
+  ]
+}
