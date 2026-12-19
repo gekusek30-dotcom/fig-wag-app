@@ -68,6 +68,9 @@ for (const file of files) {
     if (item.difficultyValue !== null && item.difficultyValue !== undefined && (typeof item.difficultyValue !== "number" || !Number.isFinite(item.difficultyValue))) fail(item.id + ": nieprawidłowa wartość trudności.");
   }
 }
+const visualData = JSON.parse(fs.readFileSync("data/visuals.json", "utf8"));
+for (const id of Object.keys(visualData.elements || {})) if (!ids.has(id)) fail("Wizualizacja przypisana do nieistniejącego elementu katalogu: " + id);
+
 if (process.exitCode) process.exit(process.exitCode);
 console.log("FIG WAG data validation passed");
 console.log(JSON.stringify({ total, counts, files: files.length, uniqueIds: ids.size, uniqueCatalogNumbers: catalogNumbers.size }, null, 2));
