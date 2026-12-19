@@ -1,0 +1,281 @@
+{
+  "apparatus": "FX",
+  "categoryNumber": "3.000",
+  "categoryName": "Hand support elements",
+  "source": {
+    "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+    "edition": "1.1",
+    "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf"
+  },
+  "elements": [
+    {
+      "id": "FX-3.101",
+      "apparatus": "FX",
+      "catalogNumber": "3.101",
+      "name": "Jump kick or press to handstand; return movement optional; also with ½ or 1/1 turn (180° or 360°) in handstand.",
+      "namePl": "Wyrzut lub wejście siłowe do stania na rękach; zejście dowolne; także z obrotem ½ lub 1/1 (180° lub 360°) w staniu na rękach.",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 162,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "3.000",
+      "categoryName": "Hand support elements"
+    },
+    {
+      "id": "FX-3.201",
+      "apparatus": "FX",
+      "catalogNumber": "3.201",
+      "name": "Jump kick or press to handstand with 1½ or 2/1 turn (540° or 720°) in handstand; return movement optional.",
+      "namePl": "Wyrzut lub wejście siłowe do stania na rękach z obrotem 1½ lub 2/1 (540° lub 720°) w staniu na rękach; zejście dowolne.",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 162,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "3.000",
+      "categoryName": "Hand support elements"
+    },
+    {
+      "id": "FX-3.102",
+      "apparatus": "FX",
+      "catalogNumber": "3.102",
+      "name": "Hecht roll.",
+      "namePl": "Przewrót hecht.",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 163,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "3.000",
+      "categoryName": "Hand support elements"
+    },
+    {
+      "id": "FX-3.103",
+      "apparatus": "FX",
+      "catalogNumber": "3.103",
+      "name": "Backward roll to handstand with ½ or 1/1 turn (180°–360°) in handstand.",
+      "namePl": "Przewrót w tył do stania na rękach z obrotem ½ lub 1/1 (180°–360°) w staniu na rękach.",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 163,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "3.000",
+      "categoryName": "Hand support elements"
+    },
+    {
+      "id": "FX-3.203",
+      "apparatus": "FX",
+      "catalogNumber": "3.203",
+      "name": "Backward roll to handstand with 1½–2/1 turn (540°–720°) in handstand.",
+      "namePl": "Przewrót w tył do stania na rękach z obrotem 1½–2/1 (540°–720°) w staniu na rękach.",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 163,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "3.000",
+      "categoryName": "Hand support elements"
+    },
+    {
+      "id": "FX-3.104",
+      "apparatus": "FX",
+      "catalogNumber": "3.104",
+      "name": "Backward walkover from stand or extended tuck-sit to handstand with 1/1 turn (360°) in handstand; return movement optional.",
+      "namePl": "Przerzut w tył ze stania lub siadu kucznego z wyprostem do stania na rękach z pełnym obrotem (360°); zejście dowolne.",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 163,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "3.000",
+      "categoryName": "Hand support elements"
+    },
+    {
+      "id": "FX-3.105",
+      "apparatus": "FX",
+      "catalogNumber": "3.105",
+      "name": "Forward handspring, take-off from one leg, or flyspring, take-off from both legs, with or without hecht phase before hand support; landing optional. Also: backward jump with ½ twist (180°) to forward handspring; landing optional.",
+      "namePl": "Przerzut w przód z odbicia jednej nogi lub flyspring z odbicia dwóch nóg, z fazą hecht przed podporze lub bez niej; lądowanie dowolne. Także: skok w tył z półobrotem (180°) do przerzutu w przód; lądowanie dowolne.",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [
+        "Element oznaczony gwiazdką (*) w tej samej komórce otrzymuje uznanie tylko raz, w kolejności wykonania.",
+        "Dwa warianty opisane w tej samej komórce katalogu."
+      ],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 164,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "3.000",
+      "categoryName": "Hand support elements"
+    },
+    {
+      "id": "FX-3.305",
+      "apparatus": "FX",
+      "catalogNumber": "3.305",
+      "name": "Forward handspring with 1/1 twist (360°) after hand support or before (Mostepanova).",
+      "namePl": "Przerzut w przód z pełnym obrotem (360°) po podporze lub przed podporą (Mostepanova).",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 164,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "3.000",
+      "categoryName": "Hand support elements"
+    },
+    {
+      "id": "FX-3.106",
+      "apparatus": "FX",
+      "catalogNumber": "3.106",
+      "name": "Round-off.",
+      "namePl": "Rundak.",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 164,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "3.000",
+      "categoryName": "Hand support elements"
+    },
+    {
+      "id": "FX-3.107",
+      "apparatus": "FX",
+      "catalogNumber": "3.107",
+      "name": "All flic-flac and gainer flic-flac variations, also with support of one arm.",
+      "namePl": "Wszystkie odmiany flic-flac i gainer flic-flac, także z podporą na jednej ręce.",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 165,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "3.000",
+      "categoryName": "Hand support elements"
+    },
+    {
+      "id": "FX-3.207",
+      "apparatus": "FX",
+      "catalogNumber": "3.207",
+      "name": "Flic-flac with 1/1 twist (360°) before hand support.",
+      "namePl": "Flic-flac z pełnym obrotem (360°) przed podporą rękami.",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 165,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "3.000",
+      "categoryName": "Hand support elements"
+    },
+    {
+      "id": "FX-3.407",
+      "apparatus": "FX",
+      "catalogNumber": "3.407",
+      "name": "Arabian (backward take-off) with ¼ twist (90°) – free (aerial) cartwheel – continuing with ¼ twist (90°) to front lying support (Tsavdaridou).",
+      "namePl": "Arabian z odbicia w tył i ćwierćobrotem (90°), następnie wolne koło (aerial cartwheel) i kolejny ćwierćobrót (90°) do podporu leżąc przodem (Tsavdaridou).",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "elementType": "Acro",
+      "technicalCriteria": [],
+      "notes": [
+        "Element oznaczony gwiazdką (*) w tej samej komórce otrzymuje uznanie tylko raz, w kolejności wykonania."
+      ],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 165,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "3.000",
+      "categoryName": "Hand support elements"
+    }
+  ]
+}

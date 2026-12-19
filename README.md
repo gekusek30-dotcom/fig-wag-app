@@ -80,3 +80,7 @@ Pełny katalog nie został jeszcze zaimportowany. Do czasu weryfikacji rekordy d
 ### Zakres FX — aktualizacja
 - `data/floor-leaps-jumps-hops.json` — 41 zweryfikowanych wpisów FX 1.000 (Gymnastic leaps, jumps and hops), strony 149–157; wielowariantowe komórki katalogu zachowano jako pojedyncze rekordy.
 - Wartości trudności i numery elementów przypisano według kolumn A–E; puste komórki F/G bez opisu pominięto.
+
+
+### FX — Hand support elements
+- `data/floor-hand-support.json` — 12 zweryfikowanych wpisów FX 3.000 (Hand support elements), strony 162–165. Puste pola trudności bez opisu pominięto; warianty w jednej komórce zachowano razem.
