@@ -237,3 +237,38 @@ $("#routineClear").onclick=()=>{if(!confirm("Wyczyścić aktualny układ?"))retu
 ["#routineAthlete","#routineCompetition","#routineDate","#routineCategory"].forEach(s=>$(s).addEventListener("input",()=>{routineRenderSummary();routineSave(true)}));
 $("#routineSave").onclick=()=>{const missing=["#routineAthlete","#routineCompetition","#routineDate","#routineCategory"].filter(s=>!$(s).value.trim());if(missing.length){$("#routineSaved").textContent="Nie można zapisać: uzupełnij zawodniczkę, zawody, datę i klasę/kategorię.";$(missing[0]).focus();return;}routineSave(false)};
 routineLoad();routineRender();
+/* Local backup and restore */
+function downloadLocalBackup(){
+ const backup={schemaVersion:1,exportedAt:new Date().toISOString(),favorites:[...favorites],notes,routine:readLocal(ROUTINE_KEY,null)};
+ const blob=new Blob([JSON.stringify(backup,null,2)],{type:"application/json"});
+ const url=URL.createObjectURL(blob),link=document.createElement("a");
+ link.href=url;link.download="fig-wag-backup-"+new Date().toISOString().slice(0,10)+".json";
+ document.body.appendChild(link);link.click();link.remove();URL.revokeObjectURL(url);
+ $("#backupStatus").textContent="Kopia danych została przygotowana do zapisania.";
+}
+function validateLocalBackup(data){
+ if(!data||typeof data!=="object"||Array.isArray(data)||data.schemaVersion!==1)return "Nieobsługiwany format kopii.";
+ if(!Array.isArray(data.favorites)||data.favorites.some(x=>typeof x!=="string"||x.length>100))return "Nieprawidłowa lista ulubionych.";
+ if(!data.notes||typeof data.notes!=="object"||Array.isArray(data.notes)||Object.entries(data.notes).some(([k,v])=>!k||k.length>100||typeof v!=="string"||v.length>10000))return "Nieprawidłowe notatki.";
+ if(data.routine!==null&&data.routine!==undefined){
+  const r=data.routine;
+  if(!r||typeof r!=="object"||Array.isArray(r)||!Array.isArray(r.items)||r.items.length>300||r.items.some(x=>!x||typeof x.id!=="string"||x.id.length>100))return "Nieprawidłowy zapis układu.";
+  if(r.checks!==undefined&&(!r.checks||typeof r.checks!=="object"||Array.isArray(r.checks)))return "Nieprawidłowe potwierdzenia CR.";
+ }
+ return "";
+}
+$("#backupExport").addEventListener("click",downloadLocalBackup);
+$("#backupImport").addEventListener("change",async event=>{
+ const file=event.target.files?.[0];if(!file)return;
+ try{
+  if(file.size>1048576)throw Error("Plik kopii jest zbyt duży (limit 1 MB).");
+  const data=JSON.parse(await file.text()),error=validateLocalBackup(data);if(error)throw Error(error);
+  if(!confirm("Import zastąpi lokalne ulubione, notatki i zapisany układ. Kontynuować?"))return;
+  localStorage.setItem("figwag-favorites",JSON.stringify(data.favorites));
+  localStorage.setItem("figwag-notes",JSON.stringify(data.notes));
+  if(data.routine===null||data.routine===undefined)localStorage.removeItem(ROUTINE_KEY);else localStorage.setItem(ROUTINE_KEY,JSON.stringify(data.routine));
+  $("#backupStatus").textContent="Kopia przywrócona. Odświeżam aplikację…";location.reload();
+ }catch(error){$("#backupStatus").textContent="Nie udało się przywrócić kopii: "+(error.message||"błąd pliku");}
+ finally{event.target.value="";}
+});
+
