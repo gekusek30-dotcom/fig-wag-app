@@ -115,7 +115,7 @@ function routineType(x){
 function routineLoad(){
  const saved=readLocal(ROUTINE_KEY,null);if(!saved||typeof saved!=="object")return;
  $("#routineAthlete").value=saved.athlete||"";$("#routineCompetition").value=saved.competition||"";$("#routineDate").value=saved.date||"";$("#routineCategory").value=saved.category||"";$("#routineApp").value=saved.app||"UB";$("#routinePhase").value=saved.phase||"qualification";
- routineItems=Array.isArray(saved.items)?saved.items.filter(x=>x&&typeof x.id==="string").map(x=>({...x})): [];
+ routineItems=Array.isArray(saved.items)?saved.items.filter(x=>x&&typeof x.id==="string").filter((x,i,arr)=>arr.findIndex(y=>y.id===x.id)===i).map(x=>({...x})): [];
  routineChecks=saved.checks&&typeof saved.checks==="object"?saved.checks:{};
  routineConnections=saved.connections&&typeof saved.connections==="object"?saved.connections:{};
 }
@@ -126,13 +126,17 @@ function routineSave(silent=false){
 function routineRenderCandidates(){
  const q=$("#routineSearch").value.trim().toLowerCase(),app=$("#routineApp").value;
  const found=routineRecords().filter(x=>[x.id,x.catalogNumber,x.name,x.namePl||"",x.difficultyGroup||"",x.categoryName||""].join(" ").toLowerCase().includes(q)).slice(0,35);
- $("#routineCandidates").innerHTML=found.length?found.map(x=>'<div class="routine-candidate"><span class="routine-candidate-text"><b>'+esc(x.catalogNumber)+' · '+esc(x.namePl||x.name)+'</b><small>'+esc(x.name)+' · '+esc(x.categoryName||"")+'</small></span><strong>'+(typeof x.difficultyValue==="number"?x.difficultyValue.toFixed(1):"—")+'</strong><button type="button" class="routine-preview" data-routine-preview="'+esc(x.id)+'">Podgląd</button><button type="button" class="routine-add" data-routine-add="'+esc(x.id)+'">Dodaj</button></div>').join(""):'<p class="muted">Brak elementów w aktualnie zaimportowanej bazie.</p>';
+ $("#routineCandidates").innerHTML=found.length?found.map(x=>{const alreadyAdded=routineItems.some(item=>item.id===x.id);return '<div class="routine-candidate"><span class="routine-candidate-text"><b>'+esc(x.catalogNumber)+' · '+esc(x.namePl||x.name)+'</b><small>'+esc(x.name)+' · '+esc(x.categoryName||"")+'</small></span><strong>'+(typeof x.difficultyValue==="number"?x.difficultyValue.toFixed(1):"—")+'</strong><button type="button" class="routine-preview" data-routine-preview="'+esc(x.id)+'">Podgląd</button><button type="button" class="routine-add" data-routine-add="'+esc(x.id)+'" '+(alreadyAdded?'disabled aria-label="Element już dodany"':'')+'>'+(alreadyAdded?'Dodano':'Dodaj')+'</button></div>'}).join(""):'<p class="muted">Brak elementów w aktualnie zaimportowanej bazie.</p>';
  document.querySelectorAll("[data-routine-add]").forEach(b=>b.onclick=()=>routineAdd(b.dataset.routineAdd));
  document.querySelectorAll("[data-routine-preview]").forEach(b=>b.onclick=()=>showDetail(b.dataset.routinePreview));
 }
 function routineAdd(id){
  const x=records.find(r=>r.id===id);if(!x||x.app!==$("#routineApp").value)return;
- routineItems.push({id:x.id,connection:false});routineRender();routineRenderCandidates();routineSave(true);
+ if(routineItems.some(item=>item.id===x.id)){
+  $("#routineSaved").textContent="Tego samego elementu FIG nie można dodać ponownie do układu. Powtórzenie nie otrzyma drugiej wartości trudności (DV).";
+  routineRenderCandidates();return;
+ }
+ routineItems.push({id:x.id,connection:false});$("#routineSaved").textContent="Dodano element do układu.";routineRender();routineRenderCandidates();routineSave(true);
 }
 function routineMove(i,delta){const j=i+delta;if(j<0||j>=routineItems.length)return;[routineItems[i],routineItems[j]]=[routineItems[j],routineItems[i]];routineRender();routineSave(true)}
 function routineRemove(i){routineItems.splice(i,1);routineRender();routineSave(true)}
