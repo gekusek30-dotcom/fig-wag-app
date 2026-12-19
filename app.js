@@ -26,11 +26,30 @@ function refreshFilters(){
  if(groups.includes(oldG))$("#groupFilter").value=oldG;if(cats.includes(oldC))$("#categoryFilter").value=oldC;
 }
 function render(){
- refreshFilters();const q=$("#search").value.trim().toLowerCase(),a=$("#appFilter").value,g=$("#groupFilter").value,c=$("#categoryFilter").value;
- const found=records.filter(x=>(!a||APP_NAMES[x.app]===a)&&(!g||x.group===g)&&(!c||x.category===c)&&(!$("#onlyFav")||!$("#onlyFav").checked||favorites.has(x.id))&&[x.id,x.catalogNumber,x.name,x.namePl||"",x.app,x.group,x.category,x.difficultyValue??""].join(" ").toLowerCase().includes(q));
+ refreshFilters();const q=$("#search").value.trim().toLowerCase(),a=$("#appFilter").value,g=$("#groupFilter").value,c=$("#categoryFilter").value,onlyFav=$("#onlyFav")&&$("#onlyFav").checked;
+ const matches=x=>(!a||APP_NAMES[x.app]===a)&&(!g||x.group===g)&&(!c||x.category===c)&&(!onlyFav||favorites.has(x.id))&&[x.id,x.catalogNumber,x.name,x.namePl||"",x.app,x.group,x.category,x.difficultyValue??""].join(" ").toLowerCase().includes(q);
+ const found=records.filter(matches);
+ const renderElements=items=>items.map(x=>'<button class="element" data-id="'+esc(x.id)+'"><span class="badge">'+esc(x.group||"—")+'</span><span class="eltext"><b>'+esc(x.name)+'</b>'+(x.namePl?'<span class="name-pl">'+esc(x.namePl)+'</span>':'')+'<small>'+esc(APP_NAMES[x.app])+' · '+esc(x.catalogNumber)+' · '+esc(x.category)+'</small></span><span class="value">'+(typeof x.difficultyValue==="number"?x.difficultyValue.toFixed(1):"—")+'</span></button>').join("");
+ if(!q&&!a&&!g&&!c&&!onlyFav){
+  const cards=[["VT","Vault","Skok"],["UB","Uneven Bars","Poręcze asymetryczne"],["BB","Balance Beam","Równoważnia"],["FX","Floor","Ćwiczenia wolne"]];
+  $("#countLabel").textContent="Wybierz przyrząd, aby przejść do odpowiednich grup elementów.";
+  $("#results").innerHTML='<div class="library-apparatus-grid">'+cards.map(([key,en,pl])=>{const list=records.filter(x=>x.app===key);return '<button class="library-apparatus" data-library-app="'+key+'"><span class="library-index">'+({VT:"01",UB:"02",BB:"03",FX:"04"}[key])+' / WAG</span><strong>'+pl+'</strong><small>'+en+'</small><span class="library-count">'+list.length+' elementów w katalogu</span><span class="library-open">Przeglądaj grupy →</span></button>'}).join("")+'</div>';
+  return;
+ }
+ if(!q&&a&&!g&&!c&&!onlyFav){
+  const appKey=Object.keys(APP_NAMES).find(k=>APP_NAMES[k]===a);
+  const categories=[...new Set(records.filter(x=>x.app===appKey).map(x=>x.category))].sort((x,y)=>x.localeCompare(y,"pl"));
+  $("#countLabel").textContent=a+" · wybierz kategorię, aby rozwinąć elementy.";
+  $("#results").innerHTML='<div class="library-back-row"><button class="library-back" data-library-back>← Wszystkie przyrządy</button></div><div class="library-category-list">'+categories.map(cat=>{const list=records.filter(x=>x.app===appKey&&x.category===cat);return '<button class="library-category" data-library-category="'+esc(cat)+'"><span><strong>'+esc(cat)+'</strong><small>'+list.length+' elementów</small></span><b>Otwórz →</b></button>'}).join("")+'</div>';
+  return;
+ }
  $("#countLabel").textContent=found.length+" elementów · wyłącznie zweryfikowane wpisy";
- $("#results").innerHTML=found.length?found.map(x=>'<button class="element" data-id="'+esc(x.id)+'"><span class="badge">'+esc(x.group||"—")+'</span><span class="eltext"><b>'+esc(x.name)+'</b>'+(x.namePl?'<span class="name-pl">'+esc(x.namePl)+'</span>':'')+'<small>'+esc(APP_NAMES[x.app])+' · '+esc(x.catalogNumber)+' · '+esc(x.category)+'</small></span><span class="value">'+(typeof x.difficultyValue==="number"?x.difficultyValue.toFixed(1):"—")+'</span></button>').join(""):'<p class="muted">Brak wyników.</p>';
+ const back=!q&&a?'<div class="library-back-row"><button class="library-back" data-library-back>← Wróć do kategorii</button></div>':"";
+ $("#results").innerHTML=back+(found.length?renderElements(found):'<p class="muted">Brak wyników.</p>');
  document.querySelectorAll(".element").forEach(b=>b.onclick=()=>showDetail(b.dataset.id));
+ document.querySelectorAll("[data-library-app]").forEach(b=>b.onclick=()=>{$("#appFilter").value=({VT:"Vault",UB:"Uneven Bars",BB:"Balance Beam",FX:"Floor"}[b.dataset.libraryApp]);$("#groupFilter").value="";$("#categoryFilter").value="";render()});
+ document.querySelectorAll("[data-library-category]").forEach(b=>b.onclick=()=>{$("#categoryFilter").value=b.dataset.libraryCategory;render()});
+ document.querySelectorAll("[data-library-back]").forEach(b=>b.onclick=()=>{if($("#categoryFilter").value){$("#categoryFilter").value="";render()}else{$("#appFilter").value="";$("#groupFilter").value="";render()}});
 }
 function showDetail(id){
  const x=records.find(y=>y.id===id);if(!x)return;
