@@ -11,7 +11,7 @@ async function loadData(){
   records=loaded.flatMap(normalize);
   if(!records.length)throw Error("No catalog data loaded");
   $("#dataStatus").textContent=records.length+" ZWERYFIKOWANYCH WPISÓW";
-  $("#dataNotice").textContent="Wyświetlane są zweryfikowane rekordy. Baza pozostaje częściowa: nie zaimportowano jeszcze pełnych katalogów UB, BB i FX. Pliki niedostępne: "+settled.filter(x=>x.error).map(x=>x.file).join(", ");
+  const counts=Object.fromEntries(["VT","UB","BB","FX"].map(k=>[k,records.filter(x=>x.app===k).length])); const missing=settled.filter(x=>x.error).map(x=>x.file); $("#dataNotice").textContent="Zweryfikowane rekordy: VT "+counts.VT+", UB "+counts.UB+", BB "+counts.BB+", FX "+counts.FX+". Katalogi są uzupełniane etapami; liczby oznaczają zaimportowane pozycje, nie pełną liczbę elementów FIG."+(missing.length?" Pliki niedostępne: "+missing.join(", "):" Wszystkie pliki danych załadowano poprawnie.");
   render();
  }catch(e){$("#dataStatus").textContent="BŁĄD ŁADOWANIA";$("#dataNotice").textContent="Nie udało się załadować plików danych. Sprawdź połączenie lub publikację GitHub Pages.";$("#countLabel").textContent="Brak danych"}
 }
