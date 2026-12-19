@@ -52,3 +52,8 @@ Wdrożone funkcje obejmują wyszukiwanie po numerze FIG, nazwie angielskiej, pol
 ## Bezpieczeństwo merytoryczne
 
 Nie wyliczać D-score z samej sumy wartości elementów. Na UB, BB i FX liczy się maksymalnie osiem najwyższych DV, z obowiązkowym zeskokiem; na BB i FX w ośmiu elementach muszą znaleźć się co najmniej 3 elementy taneczne, 3 akrobatyczne i 2 opcjonalne. Dochodzą CR, CV oraz zależne od przyrządu bonusy. Konfigurator w obecnym etapie pokazuje częściową sumę DV + ręcznie potwierdzone CR. Nie nalicza CV/SB i nie kontroluje jeszcze wszystkich ograniczeń powtórzeń. Na UB pozostaje do wdrożenia limit trzech elementów z tego samego root skill; na FX ręcznie oznaczany jest najwyższy DV z ostatniej liczonej linii akrobatycznej.
+
+
+## Ochrona przed powtórzeniem tego samego elementu
+
+Konfigurator nie pozwala dodać drugi raz tego samego identyfikatora FIG do jednego układu. Przy ładowaniu starszych zapisów usuwa duplikaty identycznego ID, zachowując pierwsze wystąpienie i jego pozycję. Jest to zgodne z zasadą WAG Code of Points 2025–2028, pkt 7.2.1 b: ten sam element otrzymuje wartość trudności tylko jeden raz w ćwiczeniu, w kolejności chronologicznej. Ta kontrola dotyczy identycznego ID; nie zastępuje jeszcze pełnego modelu różnych elementów z tej samej komórki tabeli ani pozostałych reguł powtórzeń.
