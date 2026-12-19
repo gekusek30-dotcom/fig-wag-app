@@ -141,7 +141,7 @@ function routineRenderSummary(){
   const dismount=app==="FX"?Boolean(routineChecks["FX-dismount"]):items.some(x=>routineIsDismount(x));
   if(routineCounted().length<8){valid=false;status.push("Dodaj elementy; do D-score liczy się maksymalnie 8 różnych elementów, z obowiązkowym zeskokiem.")}
   if(new Set(items.map(x=>x.id)).size<items.length)status.push("Powtórzony element nie został ponownie zaliczony do wartości trudności w tym podglądzie.")
-  if(!dismount){valid=false;status.push("Brak rozpoznanego zeskoku w katalogu — oznacz i dodaj zeskok z kategorii 6.000.")}
+  if(!dismount){valid=false;status.push("Brak zeskoku rozpoznanego w katalogu — dodaj element zeskoku. Na ćwiczeniach wolnych potwierdź ostatnią linię akrobatyczną jako zeskok.")}
   if(app==="BB"||app==="FX"){
    const dance=counted.filter(x=>routineType(x.record)==="Dance").length,acro=counted.filter(x=>routineType(x.record)==="Acro").length;
    if(dance<3){valid=false;status.push("Wśród 8 liczonych elementów muszą być min. 3 taneczne (rozpoznane w bazie: "+dance+").")}
@@ -153,7 +153,7 @@ function routineRenderSummary(){
  const links=routineItems.filter(x=>x.connection).length;
  $("#routineDV").textContent=dv.toFixed(2);
  $("#routineCR").textContent=app==="VT"?"—":cr+" / 4";
- $("#routineStatus").textContent=(valid?"Wstępna kontrola kompletności: bez wykrytych braków. ":"Wymaga uzupełnienia: ")+status.join(" ")+" Połączenia oznaczone w układzie: "+links+". Wartość nie obejmuje CV/SB, bonusów, potrąceń ani oceny wykonania.";
+ $("#routineStatus").textContent=(valid?"Podgląd D-score: brak wykrytych braków w sprawdzanych polach. ":"D-score wymaga uzupełnienia: ")+status.join(" ")+" Połączenia oznaczone w układzie: "+links+". CV i SB nie są jeszcze doliczane do podglądu.";
 }
 function routineRender(){routineRenderCandidates();routineRenderSequence();routineRenderRequirements();routineRenderSummary()}
 function routineChangeApp(){routineItems=[];routineChecks={};routineConnections={};$("#routineSearch").value="";routineRender();routineSave(true)}
