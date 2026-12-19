@@ -36,10 +36,10 @@ Wdrożone funkcje obejmują wyszukiwanie po numerze FIG, nazwie angielskiej, pol
 ## Dalszy rozwój
 
 1. Systematyczne rozszerzanie katalogu o kolejne zweryfikowane elementy i warianty ze wszystkich przyrządów.
-2. Pełne reguły D-score, wymagań kompozycyjnych, połączeń, bonusów i potrąceń.
+2. Pełna implementacja CV/SB i reguł powtórzeń root skill, z testami przykładów FIG.
 3. Testy eksperckie zgodności danych i punktacji z aktualnymi dokumentami FIG.
 4. Multimedia, materiały szkoleniowe i aktualności FIG.
 
 ## Bezpieczeństwo merytoryczne
 
-Nie wyliczać D-score z samej sumy wartości elementów. Dla UB, BB i FX Code of Points uwzględnia m.in. najwyższe wartości trudności, wymagania kompozycyjne, wartość połączeń i bonusy; szczegóły zależą od przyrządu i aktualnych reguł. Kalkulator w prototypie pozostaje demonstracyjny.
+Nie wyliczać D-score z samej sumy wartości elementów. Na UB, BB i FX liczy się maksymalnie osiem najwyższych DV, z obowiązkowym zeskokiem; na BB i FX w ośmiu elementach muszą znaleźć się co najmniej 3 elementy taneczne, 3 akrobatyczne i 2 opcjonalne. Dochodzą CR, CV oraz zależne od przyrządu bonusy. Konfigurator w obecnym etapie pokazuje częściową sumę DV + ręcznie potwierdzone CR. Nie nalicza CV/SB i nie kontroluje jeszcze wszystkich ograniczeń powtórzeń. Na UB pozostaje do wdrożenia limit trzech elementów z tego samego root skill; na FX ręcznie oznaczany jest najwyższy DV z ostatniej liczonej linii akrobatycznej.
