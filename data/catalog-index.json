@@ -1,0 +1,149 @@
+{
+  "edition": "2025-2028",
+  "source": {
+    "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+    "publicationDate": "2026-10-14",
+    "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+    "verifiedAt": "2026-12-19"
+  },
+  "apparatus": [
+    {
+      "apparatus": "VT",
+      "section": "14.1",
+      "page": 59,
+      "categories": [
+        {
+          "group": 1,
+          "name": "Handspring, Yamashita, round-off with/without turn in 1st and/or 2nd flight phase",
+          "page": 60
+        },
+        {
+          "group": 2,
+          "name": "Handspring fwd with/without 1/1 turn (360°) in 1st flight phase – salto fwd/bwd with/without twist in 2nd flight phase",
+          "page": 63
+        },
+        {
+          "group": 3,
+          "name": "Handspring with ¼–½ turn (90°–180°) in 1st flight phase (Tsukahara) – salto bwd with/without twist in 2nd flight phase",
+          "page": 65
+        },
+        {
+          "group": 4,
+          "name": "Round-off (Yurchenko) with/without ¾ turn (270°) in 1st flight phase – salto bwd with/without twist in 2nd flight phase",
+          "page": 66
+        },
+        {
+          "group": 5,
+          "name": "Round-off with ½ turn (180°) in 1st flight phase – salto fwd/bwd with/without twist in 2nd flight phase",
+          "page": 69
+        }
+      ]
+    },
+    {
+      "apparatus": "UB",
+      "section": "14.2",
+      "page": 71,
+      "categories": [
+        {
+          "number": "1.000",
+          "name": "Mounts",
+          "page": 72
+        },
+        {
+          "number": "2.000",
+          "name": "Casts and clear hip circles",
+          "page": 78
+        },
+        {
+          "number": "3.000",
+          "name": "Giant circles",
+          "page": 84
+        },
+        {
+          "number": "4.000",
+          "name": "Stalder circles",
+          "page": 90
+        },
+        {
+          "number": "5.000",
+          "name": "Pike circles",
+          "page": 94
+        },
+        {
+          "number": "6.000",
+          "name": "Dismounts",
+          "page": 100
+        }
+      ]
+    },
+    {
+      "apparatus": "BB",
+      "section": "14.3",
+      "page": 107,
+      "categories": [
+        {
+          "number": "1.000",
+          "name": "Mounts",
+          "page": 109
+        },
+        {
+          "number": "2.000",
+          "name": "Gymnastic leaps, jumps and hops",
+          "page": 120
+        },
+        {
+          "number": "3.000",
+          "name": "Gymnastic turns",
+          "page": 127
+        },
+        {
+          "number": "4.000",
+          "name": "Holds and acrobatic non-flight",
+          "page": 131
+        },
+        {
+          "number": "5.000",
+          "name": "Acrobatic flight",
+          "page": 136
+        },
+        {
+          "number": "6.000",
+          "name": "Dismounts",
+          "page": 144
+        }
+      ]
+    },
+    {
+      "apparatus": "FX",
+      "section": "14.4",
+      "page": 148,
+      "categories": [
+        {
+          "number": "1.000",
+          "name": "Gymnastic leaps, jumps and hops",
+          "page": 149
+        },
+        {
+          "number": "2.000",
+          "name": "Gymnastic turns",
+          "page": 159
+        },
+        {
+          "number": "3.000",
+          "name": "Hand support elements",
+          "page": 162
+        },
+        {
+          "number": "4.000",
+          "name": "Saltos forward & sideward",
+          "page": 166
+        },
+        {
+          "number": "5.000",
+          "name": "Saltos backward",
+          "page": 168
+        }
+      ]
+    }
+  ]
+}
