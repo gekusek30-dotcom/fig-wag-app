@@ -52,3 +52,9 @@ Pełny katalog nie został jeszcze zaimportowany. Do czasu weryfikacji rekordy d
 - Ulubione elementy z filtrem listy.
 - Prywatne notatki trenerskie przypisane do elementów.
 - Ulubione i notatki zapisywane lokalnie w przeglądarce danego urządzenia.
+
+
+### Zakres UB — aktualizacja
+- Dodano częściowy, zweryfikowany katalog 5.000 Pike Circles (strony 94–99 Code of Points, wyd. 1.1; 30 opisanych rekordów).
+- Opisy są krótkimi parafrazami; puste komórki nie są prezentowane jako elementy.
+- Kategorie 1.000–6.000 nadal nie stanowią kompletnego katalogu UB.

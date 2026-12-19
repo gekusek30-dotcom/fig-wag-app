@@ -1,0 +1,552 @@
+{
+  "edition": "2025-2028",
+  "apparatus": "UB",
+  "categoryNumber": "5.000",
+  "categoryName": "Pike Circles",
+  "source": {
+    "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+    "publicationDate": "2026-10-14",
+    "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+    "verifiedAt": "2026-12-19"
+  },
+  "coverage": {
+    "pages": [
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+    ],
+    "note": "Częściowy import opisanych komórek kategorii 5.000. Puste komórki pominięto; nazwy są krótkimi parafrazami."
+  },
+  "elements": [
+    {
+      "id": "UB-5.101",
+      "catalogNumber": "5.101",
+      "name": "Rear support on LB or HB – forward pike seat circle with straddle cut backward to hang on the same bar.",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 94
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.201",
+      "catalogNumber": "5.201",
+      "name": "Outer rear support on HB – backward fall to inverted pike swing or forward pike seat circle with straddle cut and flight over LB to hang.",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 94
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.301",
+      "catalogNumber": "5.301",
+      "name": "Outer rear support on HB – backward fall to inverted pike swing or forward pike seat circle with flight over LB to hang; also rear support on LB with grip change to hang on HB.",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 94
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.501",
+      "catalogNumber": "5.501",
+      "name": "Stoop in to Adler-seat circle through clear extended support, finishing in L grip; also with half turn.",
+      "difficultyGroup": "E",
+      "difficultyValue": 0.5,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 94
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.202",
+      "catalogNumber": "5.202",
+      "name": "Rear support on HB – backward seat circle with release to hang on LB.",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 95
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.302",
+      "catalogNumber": "5.302",
+      "name": "Clear rear pike support on HB – full backward circle swing to finish in clear rear pike support.",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 95
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.402",
+      "catalogNumber": "5.402",
+      "name": "Clear rear pike support on HB – full backward circle swing continuing over HB into hang; or from handstand to rear inverted pike support.",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 95
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.502",
+      "catalogNumber": "5.502",
+      "name": "Clear rear pike support on HB – backward circle swing to stretched backward salto between bars to clear support on LB; or with half turn and flight to handstand on LB.",
+      "difficultyGroup": "E",
+      "difficultyValue": 0.5,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 95
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.303",
+      "catalogNumber": "5.303",
+      "name": "Clear rear pike support on HB – full backward circle swing with backward stoop-out to hang on HB.",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 95
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.403",
+      "catalogNumber": "5.403",
+      "name": "Clear rear pike support on HB – full backward circle swing with backward straddled counter-flight.",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 95
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.104",
+      "catalogNumber": "5.104",
+      "name": "Backward inverted pike swing, dislocate to hang on HB.",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 96
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.304",
+      "catalogNumber": "5.304",
+      "name": "Schleudern to near handstand with hop grip change; or stoop-through dislocate and half-turn release between bars to catch LB.",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 96
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.404",
+      "catalogNumber": "5.404",
+      "name": "Backward inverted pike swing on HB – dislocate with flight to handstand on LB.",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 96
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.105",
+      "catalogNumber": "5.105",
+      "name": "Forward sole circle, piked or straddled.",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 97
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.305",
+      "catalogNumber": "5.305",
+      "name": "Forward pike sole circle in reverse grip to handstand, also with half turn.",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 97
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.405",
+      "catalogNumber": "5.405",
+      "name": "Forward pike sole circle in reverse grip with full turn to handstand.",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 97
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.106",
+      "catalogNumber": "5.106",
+      "name": "Forward sole circle in L grip, piked or straddled.",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 97
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.306",
+      "catalogNumber": "5.306",
+      "name": "Forward pike sole circle in L grip to handstand, also with half turn.",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 97
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.406",
+      "catalogNumber": "5.406",
+      "name": "Forward pike sole circle in L grip with full turn to handstand.",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 97
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.207",
+      "catalogNumber": "5.207",
+      "name": "Forward underswing on LB with foot support and counter forward flight to hang on HB.",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 98
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.307",
+      "catalogNumber": "5.307",
+      "name": "Underswing on HB or LB with hand release and one-and-a-half turn to hang.",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 98
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.308",
+      "catalogNumber": "5.308",
+      "name": "Backward pike sole circle to handstand, also with hop grip change to reverse grip or half turn.",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 98
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.408",
+      "catalogNumber": "5.408",
+      "name": "Backward pike sole circle with full turn to handstand.",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 98
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.508",
+      "catalogNumber": "5.508",
+      "name": "Backward pike sole circle with one-and-a-half turn to handstand.",
+      "difficultyGroup": "E",
+      "difficultyValue": 0.5,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 98
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.607",
+      "catalogNumber": "5.607",
+      "name": "Facing outward on HB – underswing with foot support and counter forward straddled salto to catch on HB.",
+      "difficultyGroup": "F/G",
+      "difficultyValue": 0.6,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 98
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.108",
+      "catalogNumber": "5.108",
+      "name": "Backward sole circle, piked or straddled.",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 98
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.409",
+      "catalogNumber": "5.409",
+      "name": "Inner front support on LB – backward pike sole circle through handstand with flight to hang on HB.",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 99
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.509",
+      "catalogNumber": "5.509",
+      "name": "Facing outward on LB – backward pike sole circle through handstand with flight and half or full turn to hang on HB.",
+      "difficultyGroup": "E",
+      "difficultyValue": 0.5,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 99
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.410",
+      "catalogNumber": "5.410",
+      "name": "Backward pike sole circle with counter straddle-reverse hecht over HB to hang; also with half turn to mixed L grip.",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 99
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.510",
+      "catalogNumber": "5.510",
+      "name": "Backward pike sole circle with counter pike hecht over HB to hang; also with half turn to mixed L grip.",
+      "difficultyGroup": "E",
+      "difficultyValue": 0.5,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 99
+      },
+      "status": "verified"
+    },
+    {
+      "id": "UB-5.610",
+      "catalogNumber": "5.610",
+      "name": "Backward pike sole circle with counter stretched reverse hecht in layout position over HB to hang; also with half turn to mixed L grip.",
+      "difficultyGroup": "F/G",
+      "difficultyValue": 0.6,
+      "categoryNumber": "5.000",
+      "categoryName": "Pike Circles",
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 99
+      },
+      "status": "verified"
+    }
+  ]
+}

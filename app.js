@@ -1,6 +1,6 @@
 const $=s=>document.querySelector(s);
 const APP_NAMES={VT:"Vault",UB:"Uneven Bars",BB:"Balance Beam",FX:"Floor"};
-const FILES=["data/vault.json","data/uneven-bars.json","data/uneven-bars-casts.json","data/uneven-bars-giant-stalder.json"];
+const FILES=["data/vault.json","data/uneven-bars.json","data/uneven-bars-casts.json","data/uneven-bars-giant-stalder.json","data/uneven-bars-pike-circles.json"];
 let records=[];let currentId=null;const favorites=new Set(JSON.parse(localStorage.getItem("figwag-favorites")||"[]"));const notes=JSON.parse(localStorage.getItem("figwag-notes")||"{}");
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function normalize(raw){return (raw.elements||[]).map(x=>({...x,app:raw.apparatus,group:raw.apparatus==="VT"?String(x.group):String(x.difficultyGroup||""),category:raw.apparatus==="VT"?"Vault group "+x.group:(x.categoryNumber+" · "+x.categoryName),verified:x.status==="verified"}))}
