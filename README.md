@@ -52,7 +52,7 @@ Baza zawiera obecnie **444 zweryfikowane rekordy**: 64 VT, 109 UB, 166 BB i 105 
 
 Konfigurator wykorzystuje katalog FIG zaimportowany do aplikacji. Kolejność elementów, ich usuwanie i przesuwanie oraz bezpośrednie połączenia można przygotować dla zawodniczki i zapisać lokalnie na urządzeniu. Na UB, BB i FX wyświetlana jest lista czterech wymagań kompozycyjnych z potwierdzeniem trenera; pola te nie są automatycznym rozpoznaniem elementów spełniających CR. Na BB i FX kontrolowane są także minimalne liczby elementów tanecznych i akrobatycznych wśród ośmiu liczonych trudności, o ile rekord ma rozpoznany typ.
 
-Wartość trudności jest wyłącznie wstępnym podglądem. Konfigurator nie wylicza CV/SB, nie rozstrzyga wszystkich ograniczeń powtórzeń i korzeni elementów, nie ocenia techniki ani wykonania i nie zastępuje D-jury/E-jury. Na FX trener potwierdza ręcznie zeskok/ostatnią linię akrobatyczną. Wybór fazy skoku rozróżnia jeden skok w kwalifikacjach/wieloboju i dwa różne skoki w kwalifikacjach do finału skoku lub w finale skoku.
+Wynik pokazywany w konfiguratorze to częściowa suma DV + ręcznie potwierdzone CR; nie jest to oficjalny D-score. Konfigurator nie wylicza CV/SB, nie rozstrzyga wszystkich ograniczeń powtórzeń i korzeni elementów, nie ocenia techniki ani wykonania i nie zastępuje D-jury/E-jury. Na FX trener potwierdza ręcznie zeskok/ostatnią linię akrobatyczną. Wybór fazy skoku rozróżnia jeden skok w kwalifikacjach/wieloboju i dwa różne skoki w kwalifikacjach do finału skoku lub w finale skoku.
 
 ## Model danych i kontrola jakości
 
