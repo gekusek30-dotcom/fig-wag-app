@@ -1,7 +1,7 @@
 const $=s=>document.querySelector(s);
 const APP_NAMES={VT:"Vault",UB:"Uneven Bars",BB:"Balance Beam",FX:"Floor"};
 const FILES=["data/vault.json","data/uneven-bars.json","data/uneven-bars-casts.json","data/uneven-bars-giant-stalder.json"];
-let records=[];
+let records=[];let currentId=null;const favorites=new Set(JSON.parse(localStorage.getItem("figwag-favorites")||"[]"));const notes=JSON.parse(localStorage.getItem("figwag-notes")||"{}");
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function normalize(raw){return (raw.elements||[]).map(x=>({...x,app:raw.apparatus,group:raw.apparatus==="VT"?String(x.group):String(x.difficultyGroup||""),category:raw.apparatus==="VT"?"Vault group "+x.group:(x.categoryNumber+" · "+x.categoryName),verified:x.status==="verified"}))}
 async function loadData(){
@@ -26,7 +26,7 @@ function refreshFilters(){
 }
 function render(){
  refreshFilters();const q=$("#search").value.trim().toLowerCase(),a=$("#appFilter").value,g=$("#groupFilter").value,c=$("#categoryFilter").value;
- const found=records.filter(x=>(!a||APP_NAMES[x.app]===a)&&(!g||x.group===g)&&(!c||x.category===c)&&[x.id,x.catalogNumber,x.name,x.app,x.group,x.category].join(" ").toLowerCase().includes(q));
+ const found=records.filter(x=>(!a||APP_NAMES[x.app]===a)&&(!g||x.group===g)&&(!c||x.category===c)&&(!$("#onlyFav").checked||favorites.has(x.id))&&[x.id,x.catalogNumber,x.name,x.app,x.group,x.category].join(" ").toLowerCase().includes(q));
  $("#countLabel").textContent=found.length+" elementów · wszystkie widoczne wpisy mają status zweryfikowany";
  $("#results").innerHTML=found.length?found.map(x=>'<button class="element" data-id="'+esc(x.id)+'"><span class="badge">'+esc(x.group||"—")+'</span><span class="eltext"><b>'+esc(x.name)+'</b><small>'+esc(APP_NAMES[x.app])+' · '+esc(x.catalogNumber)+' · '+esc(x.category)+'</small></span><span class="value">'+(typeof x.difficultyValue==="number"?x.difficultyValue.toFixed(1):"—")+'</span></button>').join(""):'<p class="muted">Brak wyników.</p>';
  document.querySelectorAll(".element").forEach(b=>b.onclick=()=>showDetail(b.dataset.id));
@@ -37,11 +37,11 @@ function showDetail(id){
  $("#detailGroup").textContent=x.app==="VT"?"GROUP "+x.group:"DIFFICULTY "+x.group;
  $("#detailName").textContent=x.name;$("#detailDesc").textContent=x.category+" · Wartość trudności: "+(x.difficultyValue??"—");
  $("#detailSource").innerHTML='Źródło: Code of Points WAG 2025–2028, wyd. 1.1, s. '+esc(x.source?.page??"—")+' · <a href="'+esc(x.source?.url||"https://www.gymnastics.sport/site/rules/index.php")+'" target="_blank" rel="noopener">Otwórz dokument FIG ↗</a>';
- $("#detail").showModal();
+ currentId=id;$("#favoriteToggle").textContent=favorites.has(id)?"★ Usuń z ulubionych":"☆ Dodaj do ulubionych";$("#coachNote").value=notes[id]||"";$("#detail").showModal();
 }
 ["#search","#groupFilter","#categoryFilter"].forEach(s=>$(s).addEventListener("input",render));
 $("#appFilter").addEventListener("change",()=>{$("#groupFilter").value="";$("#categoryFilter").value="";render()});
 document.querySelectorAll("[data-app]").forEach(b=>b.onclick=()=>{$("#appFilter").value=b.dataset.app;$("#groupFilter").value="";$("#categoryFilter").value="";render();$("#library").scrollIntoView({behavior:"smooth"})});
-$("#close").onclick=()=>$("#detail").close();
+$("#close").onclick=()=>$("#detail").close();$("#favoriteToggle").onclick=()=>{if(!currentId)return;if(favorites.has(currentId))favorites.delete(currentId);else favorites.add(currentId);localStorage.setItem("figwag-favorites",JSON.stringify([...favorites]));$("#favoriteToggle").textContent=favorites.has(currentId)?"★ Usuń z ulubionych":"☆ Dodaj do ulubionych";render()};$("#coachNote").addEventListener("input",()=>{if(!currentId)return;notes[currentId]=$("#coachNote").value;localStorage.setItem("figwag-notes",JSON.stringify(notes))});$("#onlyFav").addEventListener("change",render);
 function calc(){const d=Number($("#d").value)||0,e=Number($("#e").value)||0,n=Number($("#n").value)||0;$("#total").textContent=Math.max(0,d+e-n).toFixed(3)}
 ["#d","#e","#n"].forEach(s=>$(s).addEventListener("input",calc));calc();if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));loadData();
