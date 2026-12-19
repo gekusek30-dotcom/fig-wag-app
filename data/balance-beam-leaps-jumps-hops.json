@@ -1,0 +1,816 @@
+{
+  "apparatus": "BB",
+  "categoryNumber": "2.000",
+  "categoryName": "Gymnastic leaps, jumps and hops",
+  "source": {
+    "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+    "edition": "1.1",
+    "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf"
+  },
+  "elements": [
+    {
+      "id": "BB-2.101",
+      "apparatus": "BB",
+      "catalogNumber": "2.101",
+      "name": "Forward split leap with 180° leg separation.",
+      "namePl": "Wysk w przód do szpagatu z rozwarciem nóg 180°.",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 120,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.202",
+      "apparatus": "BB",
+      "catalogNumber": "2.202",
+      "name": "Split jump (leg separation 180°) from cross position.",
+      "namePl": "Wyskok szpagatowy z rozwarciem 180° z ustawienia wzdłuż równoważni.",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 120,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.301",
+      "apparatus": "BB",
+      "catalogNumber": "2.301",
+      "name": "Forward split leap with ½ turn (180°).",
+      "namePl": "Wysk w przód do szpagatu z półobrotem.",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 120,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.302",
+      "apparatus": "BB",
+      "catalogNumber": "2.302",
+      "name": "Split jump with ½ turn (180°) from cross position.",
+      "namePl": "Wyskok szpagatowy z półobrotem z ustawienia wzdłuż równoważni.",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 120,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.402",
+      "apparatus": "BB",
+      "catalogNumber": "2.402",
+      "name": "Split jump with 1/1 turn (360°) from cross position.",
+      "namePl": "Wyskok szpagatowy z pełnym obrotem z ustawienia wzdłuż równoważni.",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 120,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.203",
+      "apparatus": "BB",
+      "catalogNumber": "2.203",
+      "name": "Straddle pike jump (both legs above horizontal), or side split jump from cross position.",
+      "namePl": "Wyskok łamany w rozkroku z nogami powyżej poziomu lub wyskok do szpagatu bocznego.",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [
+        "FIG: pozycje/elementy w tym samym polu oznaczone gwiazdką mogą być zaliczone tylko raz, w kolejności wykonania."
+      ],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 121,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.303",
+      "apparatus": "BB",
+      "catalogNumber": "2.303",
+      "name": "Straddle pike jump with ½ turn (180°) from cross position.",
+      "namePl": "Wyskok łamany w rozkroku z półobrotem.",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 121,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.403",
+      "apparatus": "BB",
+      "catalogNumber": "2.403",
+      "name": "Straddle pike jump with 1/1 turn (360°) from cross position.",
+      "namePl": "Wyskok łamany w rozkroku z pełnym obrotem.",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 121,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.204",
+      "apparatus": "BB",
+      "catalogNumber": "2.204",
+      "name": "Fouetté hop with ½ turn (180°), landing in arabesque with free leg above horizontal.",
+      "namePl": "Podskok fouetté z półobrotem, zakończony arabeskiem z nogą wolną powyżej poziomu.",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 122,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.404",
+      "apparatus": "BB",
+      "catalogNumber": "2.404",
+      "name": "Fouetté hop with leg change to cross split (180°) (tour jeté).",
+      "namePl": "Podskok fouetté ze zmianą nóg do szpagatu poprzecznego (tour jeté).",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 122,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.504",
+      "apparatus": "BB",
+      "catalogNumber": "2.504",
+      "name": "Tour jeté with additional ½ turn (180°).",
+      "namePl": "Tour jeté z dodatkowym półobrotem.",
+      "difficultyGroup": "E",
+      "difficultyValue": 0.5,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 122,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.105",
+      "apparatus": "BB",
+      "catalogNumber": "2.105",
+      "name": "Forward stride leap with leg change to wolf position (hip angle 45°).",
+      "namePl": "Wyskoczek w przód ze zmianą nóg do pozycji wilka (kąt w biodrach 45°).",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 122,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.305",
+      "apparatus": "BB",
+      "catalogNumber": "2.305",
+      "name": "Forward leap with leg change to cross split (180°), free leg swing to 45° before split (switch leap).",
+      "namePl": "Wyskoczek ze zmianą nóg do szpagatu poprzecznego; noga wolna najpierw wymachnięta do 45° (switch leap).",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 122,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.405",
+      "apparatus": "BB",
+      "catalogNumber": "2.405",
+      "name": "Switch leap with ½ turn (180°).",
+      "namePl": "Switch leap z półobrotem.",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 122,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.505",
+      "apparatus": "BB",
+      "catalogNumber": "2.505",
+      "name": "Switch leap to ring position (180° leg separation).",
+      "namePl": "Switch leap do pozycji łuku (rozwarcie nóg 180°).",
+      "difficultyGroup": "E",
+      "difficultyValue": 0.5,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 122,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.206",
+      "apparatus": "BB",
+      "catalogNumber": "2.206",
+      "name": "Leap with ¼ turn (90°) into straddle pike position, both legs above horizontal.",
+      "namePl": "Wyskoczek z ćwierćobrotem do pozycji łamanej w rozkroku, obie nogi powyżej poziomu.",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 122,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.306",
+      "apparatus": "BB",
+      "catalogNumber": "2.306",
+      "name": "Forward leap with leg change and ¼ turn (90°) to side split or straddle pike position (Johnson).",
+      "namePl": "Wyskoczek w przód ze zmianą nóg i ćwierćobrotem do szpagatu bocznego lub pozycji łamanej w rozkroku (Johnson).",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 122,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.506",
+      "apparatus": "BB",
+      "catalogNumber": "2.506",
+      "name": "Johnson with additional ½ turn (180°).",
+      "namePl": "Johnson z dodatkowym półobrotem.",
+      "difficultyGroup": "E",
+      "difficultyValue": 0.5,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 122,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.107",
+      "apparatus": "BB",
+      "catalogNumber": "2.107",
+      "name": "Pike jump from cross position, legs above horizontal.",
+      "namePl": "Wyskok łamany z ustawienia wzdłuż równoważni, nogi powyżej poziomu.",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 123,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.207",
+      "apparatus": "BB",
+      "catalogNumber": "2.207",
+      "name": "Pike jump with ½ turn (180°) from cross position.",
+      "namePl": "Wyskok łamany z półobrotem z ustawienia wzdłuż równoważni.",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 123,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.108",
+      "apparatus": "BB",
+      "catalogNumber": "2.108",
+      "name": "Sissone (180° diagonal leg separation, take-off from both feet and land on one foot), or stag jump.",
+      "namePl": "Sissone z rozwarciem 180° po przekątnej, odbicie z dwóch nóg i lądowanie na jednej; także stag jump.",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [
+        "FIG: pozycje/elementy w tym samym polu oznaczone gwiazdką mogą być zaliczone tylko raz, w kolejności wykonania."
+      ],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 123,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.208",
+      "apparatus": "BB",
+      "catalogNumber": "2.208",
+      "name": "Sissone to ring position or stag-ring jump.",
+      "namePl": "Sissone do pozycji łuku lub stag-ring jump.",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [
+        "FIG: pozycje/elementy w tym samym polu oznaczone gwiazdką mogą być zaliczone tylko raz, w kolejności wykonania."
+      ],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 123,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.308",
+      "apparatus": "BB",
+      "catalogNumber": "2.308",
+      "name": "Sheep jump: upper-back arch and head release, feet to head height or closed ring.",
+      "namePl": "Sheep jump: wygięcie górnej części pleców i odchylenie głowy, stopy do wysokości głowy lub zamknięta pozycja łuku.",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 123,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.408",
+      "apparatus": "BB",
+      "catalogNumber": "2.408",
+      "name": "Split jump to ring position, split ring leap, or Yang Bo jump.",
+      "namePl": "Wyskok szpagatowy do pozycji łuku, wyskok szpagatowy w łuku lub skok Yang Bo.",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [
+        "FIG: pozycje/elementy w tym samym polu oznaczone gwiazdką mogą być zaliczone tylko raz, w kolejności wykonania."
+      ],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 123,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.209",
+      "apparatus": "BB",
+      "catalogNumber": "2.209",
+      "name": "Hop with ½ turn (180°), free leg extended forward at horizontal throughout; or stretched jump/hop with 1/1 turn (360°) from cross position.",
+      "namePl": "Podskok z półobrotem i nogą wolną wyprostowaną w przód na poziomie; albo wyskok/podskok prosty z pełnym obrotem.",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [
+        "FIG: pozycje/elementy w tym samym polu oznaczone gwiazdką mogą być zaliczone tylko raz, w kolejności wykonania."
+      ],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 124,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.409",
+      "apparatus": "BB",
+      "catalogNumber": "2.409",
+      "name": "Stretched jump or hop with 1½ turn (540°) from cross position.",
+      "namePl": "Wyskok lub podskok prosty z obrotem 1½.",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 124,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.110",
+      "apparatus": "BB",
+      "catalogNumber": "2.110",
+      "name": "Cat leap (knees above horizontal alternately), or forward scissors leap (legs above horizontal).",
+      "namePl": "Wyskoczek koci (kolana naprzemiennie powyżej poziomu) lub wyskoczek nożycowy w przód.",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [
+        "FIG: pozycje/elementy w tym samym polu oznaczone gwiazdką mogą być zaliczone tylko raz, w kolejności wykonania."
+      ],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 125,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.210",
+      "apparatus": "BB",
+      "catalogNumber": "2.210",
+      "name": "Cat leap with ½ turn (180°).",
+      "namePl": "Wyskoczek koci z półobrotem.",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 125,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.310",
+      "apparatus": "BB",
+      "catalogNumber": "2.310",
+      "name": "Cat leap with 1/1 turn (360°).",
+      "namePl": "Wyskoczek koci z pełnym obrotem.",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 125,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.211",
+      "apparatus": "BB",
+      "catalogNumber": "2.211",
+      "name": "Tuck hop or jump with ½ turn (180°) from cross position (hip and knee angle 45°).",
+      "namePl": "Podskok lub wyskok kuczny z półobrotem z ustawienia wzdłuż równoważni (kąt w biodrach i kolanach 45°).",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 126,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.311",
+      "apparatus": "BB",
+      "catalogNumber": "2.311",
+      "name": "Tuck hop or jump with 1/1 turn (360°) from cross position.",
+      "namePl": "Podskok lub wyskok kuczny z pełnym obrotem.",
+      "difficultyGroup": "C",
+      "difficultyValue": 0.3,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 126,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.411",
+      "apparatus": "BB",
+      "catalogNumber": "2.411",
+      "name": "Tuck hop or jump with 1½ turn (540°) from cross position.",
+      "namePl": "Podskok lub wyskok kuczny z obrotem 1½.",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 126,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.112",
+      "apparatus": "BB",
+      "catalogNumber": "2.112",
+      "name": "Wolf hop or jump from cross position (hip angle 45°, knees together).",
+      "namePl": "Podskok lub wyskok wilczy z ustawienia wzdłuż równoważni (kąt w biodrach 45°, kolana razem).",
+      "difficultyGroup": "A",
+      "difficultyValue": 0.1,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 126,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.212",
+      "apparatus": "BB",
+      "catalogNumber": "2.212",
+      "name": "Wolf hop or jump with ½ turn (180°) from cross position.",
+      "namePl": "Podskok lub wyskok wilczy z półobrotem.",
+      "difficultyGroup": "B",
+      "difficultyValue": 0.2,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 126,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.412",
+      "apparatus": "BB",
+      "catalogNumber": "2.412",
+      "name": "Wolf hop or jump with 1/1 turn (360°) from cross position.",
+      "namePl": "Podskok lub wyskok wilczy z pełnym obrotem.",
+      "difficultyGroup": "D",
+      "difficultyValue": 0.4,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 126,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    },
+    {
+      "id": "BB-2.512",
+      "apparatus": "BB",
+      "catalogNumber": "2.512",
+      "name": "Wolf hop or jump with 1½ turn (540°) from cross position.",
+      "namePl": "Podskok lub wyskok wilczy z obrotem 1½.",
+      "difficultyGroup": "E",
+      "difficultyValue": 0.5,
+      "elementType": "Dance",
+      "technicalCriteria": [],
+      "notes": [],
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "edition": "1.1",
+        "page": 126,
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19"
+      },
+      "status": "verified",
+      "categoryNumber": "2.000",
+      "categoryName": "Gymnastic leaps, jumps and hops"
+    }
+  ]
+}
