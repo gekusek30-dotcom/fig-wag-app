@@ -1,0 +1,17 @@
+{
+  "name": "fig-wag",
+  "version": "0.1.0",
+  "private": true,
+  "description": "FIG WAG companion app",
+  "scripts": {
+    "cap:add:ios": "cap add ios",
+    "cap:sync": "cap sync ios",
+    "ios:open": "cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}
