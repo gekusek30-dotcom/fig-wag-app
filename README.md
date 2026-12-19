@@ -23,3 +23,6 @@ Docelowy adres: https://gekusek30-dotcom.github.io/fig-wag-app/
 2. Model danych z numerem katalogowym, grupą, wartością, opisem i źródłem.
 3. Pełne reguły D-score, wymagań kompozycyjnych, połączeń, bonusów i potrąceń.
 4. Ulubione, notatki trenerskie, multimedia, aktualności i testy eksperckie.
+
+
+<!-- deployment retry: 2026-12-19T19:53:32.812Z -->
