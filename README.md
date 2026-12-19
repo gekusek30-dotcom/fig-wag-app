@@ -1,1 +1,25 @@
-# fig-wag-app
+# FIG WAG — prototyp PWA
+
+Pierwszy demonstracyjny prototyp polskiej aplikacji dla trenerów gimnastyki sportowej kobiet (WAG).
+
+## Funkcje
+- cztery przyrządy WAG: Vault, Uneven Bars, Balance Beam i Floor;
+- wyszukiwanie i filtrowanie przykładowych rekordów;
+- karty demonstracyjne elementów;
+- poglądowy kalkulator D + E − potrącenia neutralne;
+- odnośniki do oficjalnych źródeł World Gymnastics;
+- manifest PWA, service worker i workflow GitHub Pages.
+
+## Ważne
+Wpisy w `app.js` są wyłącznie przykładowymi rekordami interfejsu. Nie są oficjalną, kompletną ani zweryfikowaną bazą FIG. Nie używać ich do planowania układów ani sędziowania.
+
+## Publikacja
+Otwórz **Settings → Pages**, a następnie ustaw **Build and deployment → Source → GitHub Actions**. Workflow uruchomi się po wypchnięciu zmian na gałąź main.
+
+Docelowy adres: https://gekusek30-dotcom.github.io/fig-wag-app/
+
+## Kolejne etapy
+1. Weryfikacja pełnego katalogu z aktualnym Code of Points WAG i Tables of Elements FIG.
+2. Model danych z numerem katalogowym, grupą, wartością, opisem i źródłem.
+3. Pełne reguły D-score, wymagań kompozycyjnych, połączeń, bonusów i potrąceń.
+4. Ulubione, notatki trenerskie, multimedia, aktualności i testy eksperckie.
