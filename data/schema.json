@@ -72,7 +72,6 @@
       "type": "object",
       "required": [
         "document",
-        "edition",
         "page"
       ],
       "properties": {
