@@ -26,7 +26,11 @@ Docelowy adres: https://gekusek30-dotcom.github.io/fig-wag-app/
 - `data/uneven-bars-casts.json` — 18 zweryfikowanych elementów z kategorii 2.000 (Casts and Clear Hip Circles), strony 78–82.
 - `data/uneven-bars-giant-stalder.json` — 13 zweryfikowanych elementów z kategorii 3.000 i 4.000, strony 83 i 90.
 - `data/vault.json` — 64 zweryfikowane wpisy skoków z grup 1–5, z numerem katalogowym, opisem, wartością i stroną źródłową. Puste komórki katalogu bez opisu i wartości zostały pominięte.
-- Katalog VT obejmuje wszystkie opisane i wycenione pozycje z grup 1–5; kolejne prace obejmują pełne katalogi UB, BB i FX.
+- `data/balance-beam-mounts.json` — 24 wpisy BB 1.000 (Mounts), strony 107–110.
+- `data/balance-beam-leaps-jumps-hops.json` — 36 wpisów BB 2.000, strony 120–126.
+- `data/balance-beam-turns.json` — 21 wpisów BB 3.000, strony 127–130.
+- `data/balance-beam-holds-nonflight.json` — 22 wpisy BB 4.000, strony 131–135.
+- Katalog BB pozostaje częściowy; następne są elementy akrobatyczne z fazą lotu i zeskoki.
 - Interfejs odczytuje powyższe pliki JSON, umożliwia wyszukiwanie po numerze i nazwie oraz filtrowanie po przyrządzie, kategorii i grupie trudności.
 - Service worker buforuje pliki katalogu, aby umożliwić ich ponowne otwarcie offline.
 
