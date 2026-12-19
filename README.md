@@ -21,7 +21,9 @@ Docelowy adres: https://gekusek30-dotcom.github.io/fig-wag-app/
 ## Zaimportowane dane FIG
 
 - `data/catalog-index.json` — oficjalny indeks grup/kategorii dla VT, UB, BB i FX.
-- `data/uneven-bars.json` — pierwsze 8 zweryfikowanych elementów poręczy z kategorii 1.000 (Mounts), strony 72–73; import tej kategorii jest nadal częściowy.
+- `data/uneven-bars.json` — 8 zweryfikowanych elementów z kategorii 1.000 (Mounts), strony 72–73.
+- `data/uneven-bars-casts.json` — 18 zweryfikowanych elementów z kategorii 2.000 (Casts and Clear Hip Circles), strony 78–82.
+- `data/uneven-bars-giant-stalder.json` — 13 zweryfikowanych elementów z kategorii 3.000 i 4.000, strony 83 i 90.
 - `data/vault.json` — 64 zweryfikowane wpisy skoków z grup 1–5, z numerem katalogowym, opisem, wartością i stroną źródłową. Puste komórki katalogu bez opisu i wartości zostały pominięte.
 - Katalog VT obejmuje wszystkie opisane i wycenione pozycje z grup 1–5; kolejne prace obejmują pełne katalogi UB, BB i FX.
 - Wpisy w plikach danych nie oznaczają jeszcze, że katalog jest w pełni podłączony do interfejsu.
