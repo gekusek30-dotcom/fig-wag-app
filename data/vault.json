@@ -1,0 +1,793 @@
+{
+  "edition": "2025-2028",
+  "apparatus": "VT",
+  "source": {
+    "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+    "publicationDate": "2026-10-14",
+    "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+    "verifiedAt": "2026-12-19"
+  },
+  "coverage": {
+    "groups": [
+      1,
+      2,
+      3
+    ],
+    "pages": [
+      60,
+      61,
+      62,
+      63,
+      64,
+      65
+    ],
+    "note": "Partial verified import. Groups 4–5 and remaining entries are not yet imported."
+  },
+  "elements": [
+    {
+      "id": "VT-1.00",
+      "catalogNumber": "1.00",
+      "name": "Handspring fwd",
+      "difficultyValue": 1.6,
+      "group": 1,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 60
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-1.01",
+      "catalogNumber": "1.01",
+      "name": "Handspring fwd on – ½ turn (180°) off",
+      "difficultyValue": 2,
+      "group": 1,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 60
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-1.02",
+      "catalogNumber": "1.02",
+      "name": "Handspring fwd on – 1/1 turn (360°) off",
+      "difficultyValue": 2.6,
+      "group": 1,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 60
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-1.03",
+      "catalogNumber": "1.03",
+      "name": "Handspring fwd on – 1½ turn (540°) off (Kim)",
+      "difficultyValue": 3.2,
+      "group": 1,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 60
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-1.04",
+      "catalogNumber": "1.04",
+      "name": "Handspring fwd on – 2/1 turn (720°) off",
+      "difficultyValue": 3.6,
+      "group": 1,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 60
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-1.05",
+      "catalogNumber": "1.05",
+      "name": "Handspring fwd on – 2½ turn (900°) off",
+      "difficultyValue": 4,
+      "group": 1,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 60
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-1.10",
+      "catalogNumber": "1.10",
+      "name": "Yamashita",
+      "difficultyValue": 2,
+      "group": 1,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 60
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-1.11",
+      "catalogNumber": "1.11",
+      "name": "Yamashita with ½ turn (180°) off",
+      "difficultyValue": 2.4,
+      "group": 1,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 60
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-1.12",
+      "catalogNumber": "1.12",
+      "name": "Yamashita with 1/1 turn (360°) off",
+      "difficultyValue": 2.8,
+      "group": 1,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 60
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-1.20",
+      "catalogNumber": "1.20",
+      "name": "Handspring fwd with ½ turn (180°) on – repulsion off",
+      "difficultyValue": 1.6,
+      "group": 1,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 61
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-1.21",
+      "catalogNumber": "1.21",
+      "name": "Handspring fwd with ½ turn (180°) on – ½ turn (180°) off (in either direction)",
+      "difficultyValue": 2.4,
+      "group": 1,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 61
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-1.22",
+      "catalogNumber": "1.22",
+      "name": "Handspring fwd with ½ turn (180°) on – 1/1 turn (360°) off",
+      "difficultyValue": 2.6,
+      "group": 1,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 61
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-1.23",
+      "catalogNumber": "1.23",
+      "name": "Handspring fwd with ½ turn (180°) on – 1½ turn (540°) off",
+      "difficultyValue": 3.2,
+      "group": 1,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 61
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-1.24",
+      "catalogNumber": "1.24",
+      "name": "Handspring fwd with ½ turn (180°) on – 2/1 turn (720°) off",
+      "difficultyValue": 3.6,
+      "group": 1,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 61
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-1.30",
+      "catalogNumber": "1.30",
+      "name": "Handspring fwd with 1/1 turn (360°) on – Handspring fwd off",
+      "difficultyValue": 3.2,
+      "group": 1,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 61
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-1.31",
+      "catalogNumber": "1.31",
+      "name": "Handspring fwd with 1/1 turn (360°) on – 1/1 turn (360°) off (Korbut)",
+      "difficultyValue": 3.6,
+      "group": 1,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 61
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-1.40",
+      "catalogNumber": "1.40",
+      "name": "Round-off, flic-flac on – repulsion off",
+      "difficultyValue": 2,
+      "group": 1,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 62
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-1.50",
+      "catalogNumber": "1.50",
+      "name": "Round-off, flic-flac with ½ turn (180°) on – Handspring fwd off",
+      "difficultyValue": 2.2,
+      "group": 1,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 62
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-1.51",
+      "catalogNumber": "1.51",
+      "name": "Round-off, flic-flac with ½ turn (180°) on – ½ turn (180°) off",
+      "difficultyValue": 2.6,
+      "group": 1,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 62
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-1.52",
+      "catalogNumber": "1.52",
+      "name": "Round-off, flic-flac with ½ turn (180°) on – 1/1 turn (360°) off",
+      "difficultyValue": 3,
+      "group": 1,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 62
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-1.53",
+      "catalogNumber": "1.53",
+      "name": "Round-off, flic-flac with ½ turn (180°) on – 1½ turn (540°) off",
+      "difficultyValue": 3.4,
+      "group": 1,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 62
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-1.60",
+      "catalogNumber": "1.60",
+      "name": "Round-off, flic-flac with 1/1 turn (360°) on – repulsion off",
+      "difficultyValue": 2.4,
+      "group": 1,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 62
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-1.61",
+      "catalogNumber": "1.61",
+      "name": "Round-off, flic-flac with 1/1 turn (360°) on – ½ turn (180°) off",
+      "difficultyValue": 2.8,
+      "group": 1,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 62
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-1.62",
+      "catalogNumber": "1.62",
+      "name": "Round-off, flic-flac with 1/1 turn (360°) on – 1/1 turn (360°) off",
+      "difficultyValue": 3.2,
+      "group": 1,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 62
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-2.10",
+      "catalogNumber": "2.10",
+      "name": "Handspring fwd on – tucked salto fwd off",
+      "difficultyValue": 3.6,
+      "group": 2,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 63
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-2.11",
+      "catalogNumber": "2.11",
+      "name": "Handspring fwd on – tucked salto fwd with ½ twist (180°) off; also ½ turn (180°) and tucked salto bwd off",
+      "difficultyValue": 3.8,
+      "group": 2,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 63
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-2.12",
+      "catalogNumber": "2.12",
+      "name": "Handspring fwd on – tucked salto fwd with 1/1 twist (360°) off",
+      "difficultyValue": 4.2,
+      "group": 2,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 63
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-2.13",
+      "catalogNumber": "2.13",
+      "name": "Handspring fwd on – tucked salto fwd with 1½ twist (540°) off",
+      "difficultyValue": 4.6,
+      "group": 2,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 63
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-2.20",
+      "catalogNumber": "2.20",
+      "name": "Handspring fwd on – piked salto fwd off",
+      "difficultyValue": 3.8,
+      "group": 2,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 63
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-2.21",
+      "catalogNumber": "2.21",
+      "name": "Handspring fwd on – piked salto fwd with ½ twist (180°) off; also ½ turn (180°) and piked salto bwd off",
+      "difficultyValue": 4,
+      "group": 2,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 63
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-2.22",
+      "catalogNumber": "2.22",
+      "name": "Handspring fwd on – piked salto fwd with 1/1 twist (360°) off (Chusovitina)",
+      "difficultyValue": 4.4,
+      "group": 2,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 63
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-2.30",
+      "catalogNumber": "2.30",
+      "name": "Handspring fwd on – stretched salto fwd off (Evdokimova)",
+      "difficultyValue": 4.4,
+      "group": 2,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 64
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-2.31",
+      "catalogNumber": "2.31",
+      "name": "Handspring fwd on – stretched salto fwd with ½ twist (180°) off (Wang)",
+      "difficultyValue": 4.6,
+      "group": 2,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 64
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-2.32",
+      "catalogNumber": "2.32",
+      "name": "Handspring fwd on – stretched salto fwd with 1/1 twist (360°) off",
+      "difficultyValue": 5,
+      "group": 2,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 64
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-2.33",
+      "catalogNumber": "2.33",
+      "name": "Handspring fwd on – stretched salto fwd with 1½ twist (540°) off (Chusovitina)",
+      "difficultyValue": 5.4,
+      "group": 2,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 64
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-2.34",
+      "catalogNumber": "2.34",
+      "name": "Handspring fwd on – stretched salto fwd with 2/1 twist (720°) off (Yeo)",
+      "difficultyValue": 5.8,
+      "group": 2,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 64
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-2.40",
+      "catalogNumber": "2.40",
+      "name": "Handspring fwd with 1/1 turn (360°) on – tucked salto fwd off (Davydova)",
+      "difficultyValue": 4.8,
+      "group": 2,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 64
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-2.41",
+      "catalogNumber": "2.41",
+      "name": "Handspring fwd with 1/1 turn (360°) on – piked salto fwd off",
+      "difficultyValue": 5.2,
+      "group": 2,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 64
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-2.50",
+      "catalogNumber": "2.50",
+      "name": "Handspring fwd on – tucked double salto fwd off (Produnova)",
+      "difficultyValue": 6,
+      "group": 2,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 64
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-3.10",
+      "catalogNumber": "3.10",
+      "name": "Tsukahara tucked (Tourischeva)",
+      "difficultyValue": 3.2,
+      "group": 3,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 65
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-3.11",
+      "catalogNumber": "3.11",
+      "name": "Tsukahara tucked with ½ twist (180°) off",
+      "difficultyValue": 3.4,
+      "group": 3,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 65
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-3.12",
+      "catalogNumber": "3.12",
+      "name": "Tsukahara tucked with 1/1 twist (360°) off (Kim)",
+      "difficultyValue": 3.8,
+      "group": 3,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 65
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-3.13",
+      "catalogNumber": "3.13",
+      "name": "Tsukahara tucked with 1½ twist (540°) off",
+      "difficultyValue": 4.2,
+      "group": 3,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 65
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-3.14",
+      "catalogNumber": "3.14",
+      "name": "Tsukahara tucked with 2/1 twist (720°) off",
+      "difficultyValue": 4.6,
+      "group": 3,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 65
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-3.20",
+      "catalogNumber": "3.20",
+      "name": "Tsukahara piked",
+      "difficultyValue": 3.4,
+      "group": 3,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 65
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-3.30",
+      "catalogNumber": "3.30",
+      "name": "Tsukahara stretched",
+      "difficultyValue": 3.8,
+      "group": 3,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 65
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-3.31",
+      "catalogNumber": "3.31",
+      "name": "Tsukahara stretched with ½ twist (180°) off",
+      "difficultyValue": 4,
+      "group": 3,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 65
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-3.32",
+      "catalogNumber": "3.32",
+      "name": "Tsukahara stretched with 1/1 twist (360°) off (Kim)",
+      "difficultyValue": 4.4,
+      "group": 3,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 65
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-3.33",
+      "catalogNumber": "3.33",
+      "name": "Tsukahara stretched with 1½ twist (540°) off",
+      "difficultyValue": 4.8,
+      "group": 3,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 65
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-3.34",
+      "catalogNumber": "3.34",
+      "name": "Tsukahara stretched with 2/1 twist (720°) off (Zamolodchikova)",
+      "difficultyValue": 5.2,
+      "group": 3,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 65
+      },
+      "status": "verified"
+    },
+    {
+      "id": "VT-3.35",
+      "catalogNumber": "3.35",
+      "name": "Tsukahara stretched with 2½ twist (900°) off",
+      "difficultyValue": 5.6,
+      "group": 3,
+      "source": {
+        "document": "Women's Artistic Gymnastics Code of Points 2025–2028, edition 1.1",
+        "publicationDate": "2026-10-14",
+        "url": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20WAG%20COP%202025-2028.pdf",
+        "verifiedAt": "2026-12-19",
+        "page": 65
+      },
+      "status": "verified"
+    }
+  ]
+}
