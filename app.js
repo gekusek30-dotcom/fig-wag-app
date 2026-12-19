@@ -176,9 +176,12 @@ function routineRenderSummary(){
   if(cr<4){valid=false;status.push("Potwierdź ręcznie wszystkie 4 wymagania kompozycyjne CR.")}
  }
  const links=routineItems.filter(x=>x.connection).length;
+ const crValue=app==="VT"?0:cr*0.5,partialD=dv+crValue;
  $("#routineDV").textContent=dv.toFixed(2);
  $("#routineCR").textContent=app==="VT"?"—":cr+" / 4";
- $("#routineStatus").textContent=(valid?"Podgląd D-score: brak wykrytych braków w sprawdzanych polach. ":"D-score wymaga uzupełnienia: ")+status.join(" ")+" Połączenia oznaczone w układzie: "+links+". CV i SB nie są jeszcze doliczane do podglądu.";
+ $("#routineCRValue").textContent=app==="VT"?"—":crValue.toFixed(2);
+ $("#routinePartialD").textContent=partialD.toFixed(2);
+ $("#routineStatus").textContent=(valid?"Podgląd zawartości D: brak wykrytych braków w sprawdzanych polach. ":"Plan D wymaga uzupełnienia: ")+status.join(" ")+" Oznaczone połączenia: "+links+". CV i bonusy nie są doliczane, więc wynik jest częściowy, a nie oficjalnym D-score.";
 }
 function routineRender(){routineRenderCandidates();routineRenderSequence();routineRenderRequirements();routineRenderSummary()}
 function routineChangeApp(){routineItems=[];routineChecks={};routineConnections={};$("#routineSearch").value="";routineRender();routineSave(true)}
