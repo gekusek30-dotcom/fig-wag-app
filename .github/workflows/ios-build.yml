@@ -25,6 +25,12 @@ jobs:
           node-version: 22
       - name: Install dependencies
         run: npm install
+      - name: Stage web application assets
+        run: |
+          mkdir -p www
+          cp index.html app.js styles.css manifest.webmanifest sw.js www/
+          cp -R data icons www/
+          if [ -d media ]; then cp -R media www/; fi
       - name: Add Capacitor iOS platform
         run: npx cap add ios
       - name: Sync web app
