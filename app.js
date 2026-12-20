@@ -274,7 +274,7 @@ function routineConnectionAudit(){
    if(ka==="acro-flight"&&kb==="acro-flight"&&!routineIsDismount(a.record)&&!routineIsDismount(b.record)&&a.it.bbRebound&&b.it.bbRebound){
     const backward=a.it.bbDirection==="backward"&&b.it.bbDirection==="backward",forward=a.it.bbDirection==="forward"&&b.it.bbDirection==="forward";
     let cv=0,formula="";
-    if(va>=4&&vb>=4){cv=.20;formula="C/D + D lub trudniejsze";}
+    if(va>=3&&vb>=4){cv=.20;formula="C/D + D lub trudniejsze";}
     else if(va>=3&&vb>=3){cv=.10;formula="C + C";}
     if(va===2&&vb>=4&&backward){cv=.10;formula="B + D (oba w tył; ta kolejność)";}
     if(va===2&&vb>=4&&forward){cv=.20;formula="B + D (oba w przód)";}
@@ -289,7 +289,7 @@ function routineConnectionAudit(){
    const chain=items.slice(i,i+3);
    if(!chain[0].it.connection||!chain[1].it.connection)continue;
    const values=chain.map(x=>rank(x.record.difficultyGroup)),kinds=chain.map(x=>x.it.bbKind||"none");
-   if(kinds.every(k=>["acro-flight","dance","mixed","mount"].includes(k))&&values.every(v=>v!==null&&v>=2)&&Math.max(...values)>=3&&!chain.some(x=>routineIsDismount(x.record))){
+   if(kinds.every(k=>["acro-flight","dance","mixed","mount"].includes(k))&&values.every(v=>v!==null&&v>=2)&&Math.max(...values)>=3&&chain.every((x,j)=>!routineIsDismount(x.record)||values[j]>=3)){
     messages.push("Kandydat SB +0,10 · seria 3 elementów od B+B+C lub trudniejsza. Sprawdź chwyt równoważni i warunki dla wejścia/zeskoku. SB nie jest dodawany do D.");
    }
   }
