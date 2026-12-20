@@ -83,7 +83,7 @@ const CR_RULES={
  UB:[
   "Element lotny z drążka wysokiego na niski",
   "Element lotny na tym samym drążku",
-  "Zmiana chwytu (nie może to być wymyk/mount ani zeskok)",
+  "Wykorzystanie dwóch różnych chwytów w układzie (nie licząc wejścia ani zeskoku)",
   "Element bez fazy lotu z obrotem co najmniej 360° (nie mount)"
  ],
  BB:[
