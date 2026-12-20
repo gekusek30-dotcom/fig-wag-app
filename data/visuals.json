@@ -15,6 +15,28 @@
       "title": "World Gymnastics WAG Newsletter No. 2 — Hamelin, element 5.307",
       "url": "https://www.fig-docs.com/website/newsletters/WAG/WAG_NL_2_en.pdf#page=3",
       "note": "Oficjalny materiał World Gymnastics z grudnia 2026. Strona pokazuje piktogram elementu Hamelin 5.307: wymach pod drążkiem wysokim, salto w tył wyprostowane między drążkami i przejście do podporu na dolnym. To ilustracja sekwencji, nie nagranie wideo."
+    },
+    "UB-6.302": {
+      "provider": "fig-pdf",
+      "kind": "official-illustration",
+      "title": "World Gymnastics WAG Newsletter No. 2 — Rodrigues Barbosa, element 6.302",
+      "url": "https://www.fig-docs.com/website/newsletters/WAG/WAG_NL_2_en.pdf#page=3",
+      "note": "Oficjalny materiał World Gymnastics z grudnia 2026. Strona zawiera piktogram zeskoku Rodrigues Barbosa: clear straddle circle i salto w przód w pozycji łamanej z półobrotem. Ilustracja pokazuje ten wariant elementu 6.302, nie wszystkie warianty w tej komórce."
+    },
+    "UB-6.402": {
+      "provider": "fig-pdf",
+      "kind": "official-illustration",
+      "title": "World Gymnastics WAG Newsletter No. 2 — Mesiri, element 6.402",
+      "url": "https://www.fig-docs.com/website/newsletters/WAG/WAG_NL_2_en.pdf#page=3",
+      "note": "Oficjalny materiał World Gymnastics z grudnia 2026. Strona zawiera piktogram zeskoku Mesiri: clear underswing z saltem w przód w pozycji wyprostowanej. Ilustracja dotyczy tego wariantu elementu 6.402, nie wszystkich wariantów w tej komórce."
+    },
+    "BB-6.201": {
+      "provider": "youtube",
+      "kind": "exact-match",
+      "videoId": "DXph5DAFAUY",
+      "title": "2021 European Championships WAG new BB element — Mali Neurauter",
+      "url": "https://www.youtube.com/watch?v=DXph5DAFAUY",
+      "note": "Oficjalny materiał World Gymnastics Channel pokazujący przerzut bokiem bez podporu z obrotem ½ (180°), wariant wpisany w komórce BB 6.201. Nagranie przedstawia ten wariant, nie drugi wariant przerzutu w przód z obrotem 1/1."
     }
   },
   "schemaVersion": 3
