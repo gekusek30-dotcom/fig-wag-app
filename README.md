@@ -1,6 +1,6 @@
 # FIG WAG — Gymnastics Knowledge
 
-Polskojęzyczna aplikacja PWA wspierająca trenerów gimnastyki sportowej kobiet (WAG). Katalog opiera się na Code of Points WAG 2025–2028, wydanie 1.1.
+Polskojęzyczna aplikacja PWA wspierająca trenerów gimnastyki sportowej kobiet (WAG). Stworzona przez Oskara Karasia. Katalog opiera się na Code of Points WAG 2025–2028, wydanie 1.1.
 
 ## Funkcje
 
