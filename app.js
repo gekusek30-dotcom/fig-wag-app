@@ -170,7 +170,7 @@ function routineRenderSequence(){
   const dmt=app==="FX"&&it.dismount;
   const dmtButton=app==="FX"&&routineType(x)==="Acro"
    ?'<button data-dmt="'+i+'" aria-label="Oznacz jako zeskok" title="Oznacz jako zeskok">'+(dmt?"DMT":"D")+'</button>':"";
-  return '<li class="routine-item"><span class="routine-number">'+(i+1)+'</span><div class="routine-item-main"><b>'+esc(x.namePl||x.name)+'</b><small>'+esc(x.catalogNumber)+' · '+esc(x.name)+' · '+(typeof x.difficultyValue==="number"?x.difficultyValue.toFixed(1):"brak DV")+'</small><small>'+esc(routineType(x)==="Unclassified"?"Rodzaj do ręcznej klasyfikacji":routineType(x))+(routineIsDismount(x)||dmt?" · ZESKOK":"")+(repeated?" · POWTÓRZENIE — 0 DV":"")+'</small><button type="button" class="routine-preview inline-preview" data-routine-preview="'+esc(x.id)+'">Otwórz ilustrację / kartę elementu</button></div><div class="routine-item-actions"><button data-up="'+i+'" aria-label="Przesuń w górę">↑</button><button data-down="'+i+'" aria-label="Przesuń w dół">↓</button>'+dmtButton+'<button data-del="'+i+'" aria-label="Usuń">×</button></div>'+(i<routineItems.length-1?'<label class="routine-link"><input type="checkbox" data-link="'+i+'" '+(it.connection?"checked":"")+'> Zaznacz połączenie bezpośrednie (plan)</label>':"")+(app==="UB"?'<label class="routine-link">Cecha do CV: <select data-cv-feature="'+i+'"><option value="none" '+((it.cvFeature||"none")==="none"?"selected":"") +'>niepotwierdzona</option><option value="flight" '+(it.cvFeature==="flight"?"selected":"") +'>lot – rodzaj nieokreślony</option><option value="flight-same-bar" '+(it.cvFeature==="flight-same-bar"?"selected":"") +'>lot na tym samym drążku</option><option value="flight-LB-HB" '+(it.cvFeature==="flight-LB-HB"?"selected":"") +'>lot z dolnego na wysoki</option><option value="flight-HB-LB" '+(it.cvFeature==="flight-HB-LB"?"selected":"") +'>lot z wysokiego na dolny</option><option value="flight-other" '+(it.cvFeature==="flight-other"?"selected":"") +'>inny element lotny</option><option value="turn180" '+(it.cvFeature==="turn180"?"selected":"") +'>bez lotu: obrót min. 180°</option></select></label><label class="routine-link"><input type="checkbox" data-cv-hb="'+i+'" '+(it.onHighBar?"checked":"")+'> Element wykonywany na wysokim drążku (HB)</label>':app==="BB"?'<label class="routine-link">Rodzaj BB: <select data-bb-kind="'+i+'"><option value="none">nieoznaczony</option><option value="acro-flight" '+(it.bbKind==="acro-flight"?"selected":"")+'>akrobatyczny lotny</option><option value="dance" '+(it.bbKind==="dance"?"selected":"")+'>taneczny</option><option value="turn" '+(it.bbKind==="turn"?"selected":"")+'>obrót na jednej nodze</option><option value="mixed" '+(it.bbKind==="mixed"?"selected":"")+'>mieszany</option><option value="mount" '+(it.bbKind==="mount"?"selected":"")+'>wejście (mount)</option></select></label><label class="routine-link">Kierunek: <select data-bb-dir="'+i+'"><option value="none">nieoznaczony</option><option value="forward" '+(it.bbDirection==="forward"?"selected":"")+'>w przód</option><option value="backward" '+(it.bbDirection==="backward"?"selected":"")+'>w tył</option></select></label><label class="routine-link"><input type="checkbox" data-bb-rebound="'+i+'" '+(it.bbRebound?"checked":"")+'> Potwierdzone odbicie (rebound)</label>':"")+'</li>';
+  return '<li class="routine-item"><span class="routine-number">'+(i+1)+'</span><div class="routine-item-main"><b>'+esc(x.namePl||x.name)+'</b><small>'+esc(x.catalogNumber)+' · '+esc(x.name)+' · '+(typeof x.difficultyValue==="number"?x.difficultyValue.toFixed(1):"brak DV")+'</small><small>'+esc(routineType(x)==="Unclassified"?"Rodzaj do ręcznej klasyfikacji":routineType(x))+(routineIsDismount(x)||dmt?" · ZESKOK":"")+(repeated?" · POWTÓRZENIE — 0 DV":"")+'</small><button type="button" class="routine-preview inline-preview" data-routine-preview="'+esc(x.id)+'">Otwórz ilustrację / kartę elementu</button></div><div class="routine-item-actions"><button data-up="'+i+'" aria-label="Przesuń w górę">↑</button><button data-down="'+i+'" aria-label="Przesuń w dół">↓</button>'+dmtButton+'<button data-del="'+i+'" aria-label="Usuń">×</button></div>'+(i<routineItems.length-1?(app==="FX"?'<label class="routine-link">Połączenie do następnego: <select data-fx-link="'+i+'"><option value="none" '+((it.fxLink||"none")==="none"?"selected":"")+'>brak / nieoznaczone</option><option value="direct" '+(it.fxLink==="direct"?"selected":"")+'>bezpośrednie</option><option value="indirect" '+(it.fxLink==="indirect"?"selected":"")+'>pośrednie (tylko akrobatyczne)</option></select></label>':'<label class="routine-link"><input type="checkbox" data-link="'+i+'" '+(it.connection?"checked":"")+'> Zaznacz połączenie bezpośrednie (plan)</label>'):"")+(app==="UB"?'<label class="routine-link">Cecha do CV: <select data-cv-feature="'+i+'"><option value="none" '+((it.cvFeature||"none")==="none"?"selected":"") +'>niepotwierdzona</option><option value="flight" '+(it.cvFeature==="flight"?"selected":"") +'>lot – rodzaj nieokreślony</option><option value="flight-same-bar" '+(it.cvFeature==="flight-same-bar"?"selected":"") +'>lot na tym samym drążku</option><option value="flight-LB-HB" '+(it.cvFeature==="flight-LB-HB"?"selected":"") +'>lot z dolnego na wysoki</option><option value="flight-HB-LB" '+(it.cvFeature==="flight-HB-LB"?"selected":"") +'>lot z wysokiego na dolny</option><option value="flight-other" '+(it.cvFeature==="flight-other"?"selected":"") +'>inny element lotny</option><option value="turn180" '+(it.cvFeature==="turn180"?"selected":"") +'>bez lotu: obrót min. 180°</option></select></label><label class="routine-link"><input type="checkbox" data-cv-hb="'+i+'" '+(it.onHighBar?"checked":"")+'> Element wykonywany na wysokim drążku (HB)</label>':app==="BB"?'<label class="routine-link">Rodzaj BB: <select data-bb-kind="'+i+'"><option value="none">nieoznaczony</option><option value="acro-flight" '+(it.bbKind==="acro-flight"?"selected":"")+'>akrobatyczny lotny</option><option value="dance" '+(it.bbKind==="dance"?"selected":"")+'>taneczny</option><option value="turn" '+(it.bbKind==="turn"?"selected":"")+'>obrót na jednej nodze</option><option value="mixed" '+(it.bbKind==="mixed"?"selected":"")+'>mieszany</option><option value="mount" '+(it.bbKind==="mount"?"selected":"")+'>wejście (mount)</option></select></label><label class="routine-link">Kierunek: <select data-bb-dir="'+i+'"><option value="none">nieoznaczony</option><option value="forward" '+(it.bbDirection==="forward"?"selected":"")+'>w przód</option><option value="backward" '+(it.bbDirection==="backward"?"selected":"")+'>w tył</option></select></label><label class="routine-link"><input type="checkbox" data-bb-rebound="'+i+'" '+(it.bbRebound?"checked":"")+'> Potwierdzone odbicie (rebound)</label>:app==="FX"?'<label class="routine-link">Rola elementu FX: <select data-fx-role="'+i+'"><option value="none">nieoznaczona</option><option value="acro-salto" '+(it.fxRole==="acro-salto"?"selected":"")+'>salto (bez podporu rąk)</option><option value="acro-prep" '+(it.fxRole==="acro-prep"?"selected":"")+'>element przygotowawczy / z podporą</option><option value="dance" '+(it.fxRole==="dance"?"selected":"")+'>element taneczny</option><option value="turn" '+(it.fxRole==="turn"?"selected":"")+'>obrót na jednej nodze</option></select></label><label class="routine-link">Linia akrobatyczna: <select data-fx-line="'+i+'"><option value="0">nieprzypisana</option><option value="1" '+(Number(it.fxLine)===1?"selected":"")+'>linia 1</option><option value="2" '+(Number(it.fxLine)===2?"selected":"")+'>linia 2</option><option value="3" '+(Number(it.fxLine)===3?"selected":"")+'>linia 3</option><option value="4" '+(Number(it.fxLine)===4?"selected":"")+'>linia 4</option></select></label>':"")+'</li>';
  }).join("")||'<li class="muted">Nie dodano jeszcze elementów.</li>';
  document.querySelectorAll("[data-up]").forEach(b=>b.onclick=()=>routineMove(Number(b.dataset.up),-1));
  document.querySelectorAll("[data-down]").forEach(b=>b.onclick=()=>routineMove(Number(b.dataset.down),1));
@@ -178,6 +178,9 @@ function routineRenderSequence(){
  document.querySelectorAll("[data-routine-preview]").forEach(b=>b.onclick=()=>showDetail(b.dataset.routinePreview));
  document.querySelectorAll("[data-dmt]").forEach(b=>b.onclick=()=>{const i=Number(b.dataset.dmt);routineItems.forEach((it,j)=>it.dismount=j===i?!it.dismount:false);routineRender();routineSave(true)});
  document.querySelectorAll("[data-link]").forEach(b=>b.onchange=()=>{routineItems[Number(b.dataset.link)].connection=b.checked;routineConnectionAudit();routineSave(true)});
+ document.querySelectorAll("[data-fx-link]").forEach(b=>b.onchange=()=>{const i=Number(b.dataset.fxLink);routineItems[i].fxLink=b.value;routineItems[i].connection=b.value==="direct";routineConnectionAudit();routineSave(true)});
+ document.querySelectorAll("[data-fx-role]").forEach(b=>b.onchange=()=>{routineItems[Number(b.dataset.fxRole)].fxRole=b.value;routineConnectionAudit();routineSave(true)});
+ document.querySelectorAll("[data-fx-line]").forEach(b=>b.onchange=()=>{routineItems[Number(b.dataset.fxLine)].fxLine=Number(b.value)||null;routineConnectionAudit();routineSave(true)});
  document.querySelectorAll("[data-cv-feature]").forEach(b=>b.onchange=()=>{routineItems[Number(b.dataset.cvFeature)].cvFeature=b.value;routineConnectionAudit();routineSave(true)});
  document.querySelectorAll("[data-cv-hb]").forEach(b=>b.onchange=()=>{routineItems[Number(b.dataset.cvHb)].onHighBar=b.checked;routineConnectionAudit();routineSave(true)});
  document.querySelectorAll("[data-bb-kind]").forEach(b=>b.onchange=()=>{routineItems[Number(b.dataset.bbKind)].bbKind=b.value;routineConnectionAudit();routineSave(true)});
@@ -296,7 +299,55 @@ function routineConnectionAudit(){
   if(!messages.length)messages.push("Oznacz rodzaj elementów, kierunek i efekt odbicia, a następnie zaznacz planowane połączenia.");
   host.innerHTML="<p class=\"notice\">Równoważnia: kontrola kandydatów CV akrobatycznego i SB za serię 3+. CV akrobatyczne wymaga dwóch elementów lotnych, odbicia w każdym połączeniu, bez zeskoku w tej formule. Nie ma jeszcze automatycznej kontroli CV tanecznego/mieszanego ani chwytu belki. Oznaczenia trenera nie są rozpoznaniem z filmu. Wynik nie jest dodawany do D.</p>"+messages.map(m=>"<p class=\"notice\">"+esc(m)+"</p>").join("");
  }
- else if(app==="FX")host.innerHTML="<p class=\"notice\">Ćwiczenia wolne: CV wymaga rozpoznania połączeń akrobatycznych bezpośrednich i pośrednich, linii akrobatycznych oraz połączeń mieszanych/tanecznych. Nie naliczam automatycznie.</p>";
+ else if(app==="FX"){
+  const rank=g=>/^[A-J]$/.test(String(g||""))?String(g).charCodeAt(0)-64:null;
+  const directPair=(a,b)=>{
+   const va=rank(a.record.difficultyGroup),vb=rank(b.record.difficultyGroup),ra=a.it.fxRole||"none",rb=b.it.fxRole||"none";
+   if(ra==="acro-salto"&&rb==="acro-salto"){
+    if((va===1&&vb===4)||(va===3&&vb===3))return "+0,10 · bezpośrednia akrobatyczna";
+    if((va===1&&vb===5)||((va===2||va===3)&&vb===4))return "+0,20 · bezpośrednia akrobatyczna";
+   }
+   if(ra==="acro-salto"&&rb==="dance"&&((va===4&&vb===2)||(va===5&&vb===1)))return (va===4?"+0,10":"+0,20")+" · mieszana (salto, potem taniec)";
+   if(ra==="turn"&&rb==="turn"&&va===4&&vb===2)return "+0,10 · połączenie obrotów";
+   return "";
+  };
+  for(let i=0;i<items.length-1;i++){
+   const a=items[i],b=items[i+1],link=a.it.fxLink||"none";
+   if(link==="direct"){
+    const f=directPair(a,b);
+    if(f)messages.push("Kandydat CV "+f+". Potwierdź technikę, bezpośredniość, kolejność i brak upadku; aplikacja nie przyznaje punktów.");
+    else if((a.it.fxRole||"none")==="none"||(b.it.fxRole||"none")==="none")messages.push("Połączenie "+(a.index+1)+"–"+(b.index+1)+": oznacz role elementów.");
+    else messages.push("Połączenie bezpośrednie "+(a.index+1)+"–"+(b.index+1)+": brak dopasowania do obsługiwanych formuł CV.");
+   }
+  }
+  for(let i=0;i<items.length-2;i++){
+   const a=items[i],b=items[i+1],c=items[i+2];
+   if(a.it.fxLink!=="indirect"||b.it.fxLink!=="indirect")continue;
+   const roles=[a.it.fxRole||"none",b.it.fxRole||"none",c.it.fxRole||"none"];
+   const values=[a,b,c].map(x=>rank(x.record.difficultyGroup));
+   let f="";
+   if(roles[0]==="acro-salto"&&roles[1]==="acro-prep"&&roles[2]==="acro-salto"&&values[0]===2&&values[2]===4)f="+0,10 · pośrednia B + D";
+   else if(roles[0]==="acro-salto"&&roles[1]==="acro-prep"&&roles[2]==="acro-salto"&&values[0]===3&&(values[2]===4||values[2]===5))f="+0,20 · pośrednia C + D/E";
+   else if(roles[0]==="acro-prep"&&roles[1]==="acro-prep"&&roles[2]==="acro-salto"&&values[0]===1&&values[1]===1&&values[2]===4)f="+0,10 · pośrednia A + A + D";
+   else if(roles[0]==="acro-prep"&&roles[1]==="acro-prep"&&roles[2]==="acro-salto"&&values[0]===1&&values[1]===1&&values[2]===5)f="+0,20 · pośrednia A + A + E";
+   if(f)messages.push("Kandydat CV "+f+". Potwierdź lot i podporę elementów przygotowawczych, salto końcowe bez podporu, ciągłość serii i brak upadku.");
+   else messages.push("Seria pośrednia "+(a.index+1)+"–"+(c.index+1)+": nie potwierdzono obsługiwanej formuły. Oznaczenia są deklaracją trenera.");
+  }
+  const lines=new Map();
+  items.forEach(x=>{const n=Number(x.it.fxLine)||0;if(n>0){if(!lines.has(n))lines.set(n,[]);lines.get(n).push(x)}});
+  let validLines=0;
+  for(const [n,line] of lines){
+   const flight=line.filter(x=>["acro-salto","acro-prep"].includes(x.it.fxRole));
+   const hasSalto=line.some(x=>x.it.fxRole==="acro-salto");
+   const connected=line.slice(0,-1).every(x=>x.it.fxLink==="direct"||x.it.fxLink==="indirect");
+   if(flight.length>=2&&hasSalto&&connected)validLines++;
+   else messages.push("Linia "+n+": nie potwierdzono minimum 2 elementów lotnych połączonych w serii, w tym salta.");
+  }
+  if(validLines>2)messages.push("Kandydat DMT Bonus +0,20 · oznaczono "+validLines+" linie spełniające wstępną kontrolę. D-Jury musi potwierdzić rzeczywiste linie i ostatnią linię. Bonus nie jest dodawany do D.");
+  else messages.push("DMT Bonus: "+validLines+" oznaczone linie spełniające wstępną kontrolę; wymagane są więcej niż 2. Bonus nie jest naliczany.");
+  if(!messages.length)messages.push("Oznacz role elementów, rodzaj połączeń i numery linii akrobatycznych.");
+  host.innerHTML="<p class=\"notice\">FX: analiza kandydatów CV bezpośredniego i pośredniego oraz DMT Bonus. Połączenia pośrednie są dopuszczone tylko w seriach akrobatycznych. Elementy salto do CV muszą być bez podporu rąk; elementy przygotowawcze mogą zawierać podporę. Role i numery linii są deklaracją trenera. Nic nie jest automatycznie dodawane do D.</p>"+messages.map(m=>"<p class=\"notice\">"+esc(m)+"</p>").join("");
+ }
  else host.innerHTML="<p class=\"notice\">Skok nie ma CV/SB.</p>";
 }
 function routineRender(){routineRenderCandidates();routineRenderSequence();routineRenderRequirements();routineRenderSummary();routineConnectionAudit()}
