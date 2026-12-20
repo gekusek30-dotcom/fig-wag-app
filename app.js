@@ -244,13 +244,13 @@ function routineConnectionAudit(){
    const va=rank(a.record.difficultyGroup),vb=rank(b.record.difficultyGroup);
    if(va===null||vb===null){messages.push("Połączenie "+(a.index+1)+"–"+(b.index+1)+": brak jednoznacznej litery trudności.");continue;}
    const qa=a.it.cvFeature||"none",qb=b.it.cvFeature||"none";
-   if(va>=4&&vb>=4){
-    if(qa!=="none"&&qb!=="none")messages.push("Kandydat CV +0,10 · D + D lub trudniejsze · elementy "+(a.index+1)+"–"+(b.index+1)+". Oba elementy oznaczono jako mające lot lub obrót ≥180°. D-Jury musi potwierdzić cechy, bezpośredniość, brak pustego/przejściowego wymachu i brak upadku.");
-    else messages.push("D + D: spełniony próg wartości, ale niepotwierdzona cecha techniczna. Dla obu elementów zaznacz widoczny lot albo obrót min. 180°; inaczej nie wskazuję CV.");
-   }else if(va>=5&&vb>=5&&(qa==="flight"||qb==="flight")){
+   if(va>=5&&vb>=5&&(qa==="flight"||qb==="flight")){
     messages.push("Kandydat CV +0,20 · E + E, co najmniej jeden element oznaczony jako lotny. D-Jury musi potwierdzić bezpośredniość i wszystkie warunki FIG.");
    }else if(((va>=6&&vb>=4)||(vb>=6&&va>=4))&&qa==="flight"&&qb==="flight"){
     messages.push("Kandydat CV +0,20 · F + D lub trudniejsze, oba elementy oznaczone jako lotne. D-Jury musi potwierdzić bezpośredniość i wszystkie warunki FIG.");
+   }else if(va>=4&&vb>=4){
+    if(qa!=="none"&&qb!=="none")messages.push("Kandydat CV +0,10 · D + D lub trudniejsze · elementy "+(a.index+1)+"–"+(b.index+1)+". Oba elementy oznaczono jako mające lot lub obrót ≥180°. D-Jury musi potwierdzić cechy, bezpośredniość, brak pustego/przejściowego wymachu i brak upadku.");
+    else messages.push("D + D: spełniony próg wartości, ale niepotwierdzona cecha techniczna. Dla obu elementów zaznacz widoczny lot albo obrót min. 180°; inaczej nie wskazuję CV.");
    }else messages.push("Połączenie "+(a.index+1)+"–"+(b.index+1)+": nie spełnia wykrytych formuł na podstawie obecnych oznaczeń. Nie naliczam CV.");
   }
   if(!messages.length)messages.push("Zaznacz planowane połączenie bezpośrednie i określ cechę techniczną elementów. Samo zaznaczenie nie przyznaje CV.");
