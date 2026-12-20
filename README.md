@@ -111,3 +111,12 @@ Walidator odrzuca wpisy bez potwierdzenia źródła FIG, daty sprawdzenia i nota
 ### Materiały wizualne i przypisanie do elementów
 
 Plik `data/visuals.json` przechowuje własne animacje oraz zewnętrzne materiały referencyjne przypisane do identyfikatora FIG. Każde nagranie musi mieć jawny typ dopasowania: `exact-match` (demonstracja tego elementu), `related-drill` (ćwiczenie zawierające lub przygotowujące element, nie demonstracja 1:1) albo `general-reference` (materiał kontekstowy). Opis musi wyjaśniać zakres i ograniczenia nagrania. Nie przypisujemy filmu do elementu tylko na podstawie podobnej nazwy lub ogólnego wyszukiwania. Brak zweryfikowanego materiału oznacza brak filmu, a nie automatyczne podpięcie przypadkowego wyniku.
+
+
+## Konfigurator układów — analiza CV/SB
+
+Konfigurator zachowuje kolejność i powtórzenia wykonań. Identyczny identyfikator FIG otrzymuje DV tylko przy pierwszym chronologicznym wystąpieniu. Dla UB, BB i FX dostępny jest audyt kandydatów do wybranych formuł CV/SB. Oznaczenia rodzaju elementu, lotu, kierunku, odbicia, połączenia i linii są ręcznymi deklaracjami trenera, a nie automatycznym rozpoznaniem z nagrania. Audyt nie dodaje CV/SB do D-score i nie zastępuje decyzji D-Jury.
+
+Na FX audyt obejmuje wybrane formuły połączeń akrobatycznych bezpośrednich i pośrednich, mieszanych, obrotów oraz wstępną kontrolę DMT Bonus. Połączenia pośrednie są analizowane wyłącznie w seriach akrobatycznych. DMT Bonus jest jedynie wskazywany jako kandydat po oznaczeniu ponad dwóch linii i zeskoku. Nie jest to pełny automat punktacji: nadal wymagają weryfikacji m.in. dokładne role elementów, ciągłość serii, warunki techniczne, rozpoznanie linii i wykonanie bez upadku.
+
+Na BB audyt obejmuje wybrane formuły akrobatycznego CV i SB za serie trzech lub więcej elementów. Taneczne i mieszane CV oraz pełne ograniczenia dotyczące chwytu belki pozostają do implementacji. Na UB wybrane formuły CV są sprawdzane na podstawie ręcznie oznaczonych cech i położenia na drążkach. Żaden z tych audytów nie jest automatycznym przyznaniem punktów.
