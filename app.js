@@ -244,7 +244,7 @@ function routineConnectionAudit(){
    const va=rank(a.record.difficultyGroup),vb=rank(b.record.difficultyGroup);
    if(va===null||vb===null){messages.push("Połączenie "+(a.index+1)+"–"+(b.index+1)+": brak jednoznacznej litery trudności.");continue;}
    const qa=a.it.cvFeature||"none",qb=b.it.cvFeature||"none";
-   if(va>=5&&vb>=5&&(qa==="flight"||qb==="flight")){
+   if(va===5&&vb===5&&(qa==="flight"||qb==="flight")){
     messages.push("Kandydat CV +0,20 · E + E, co najmniej jeden element oznaczony jako lotny. D-Jury musi potwierdzić bezpośredniość i wszystkie warunki FIG.");
    }else if(((va>=6&&vb>=4)||(vb>=6&&va>=4))&&qa==="flight"&&qb==="flight"){
     messages.push("Kandydat CV +0,20 · F + D lub trudniejsze, oba elementy oznaczone jako lotne. D-Jury musi potwierdzić bezpośredniość i wszystkie warunki FIG.");
