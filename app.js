@@ -281,12 +281,12 @@ function routineConnectionAudit(){
    else if(ka==="acro-flight"&&kb==="acro-flight"&&!routineIsDismount(a.record)&&!routineIsDismount(b.record)&&a.it.bbRebound&&b.it.bbRebound){
     const backward=a.it.bbDirection==="backward"&&b.it.bbDirection==="backward",forward=a.it.bbDirection==="forward"&&b.it.bbDirection==="forward";
     let cv=0,formula="";
-    if(va>=3&&vb>=4){cv=.20;formula="C/D + D lub trudniejsze";}
+    if((va===3||va===4)&&vb>=4){cv=.20;formula="C/D + D lub trudniejsze";}
     else if(va>=3&&vb>=3){cv=.10;formula="C + C";}
-    if(va===2&&vb>=4&&backward){cv=.10;formula="B + D (oba w tył; ta kolejność)";}
-    if(va===2&&vb>=4&&forward){cv=.20;formula="B + D (oba w przód)";}
+    if(va===2&&vb===4&&backward){cv=.10;formula="B + D (oba w tył; ta kolejność)";}
+    if(va===2&&vb===4&&forward){cv=.20;formula="B + D (oba w przód)";}
     if(va===2&&vb===5){cv=.10;formula="B + E";}
-    if(va===2&&vb>=6){cv=.20;formula="B + F lub trudniejszy";}
+    if(va===2&&vb===6){cv=.20;formula="B + F";}
     if(cv)messages.push("Kandydat BB CV +"+cv.toFixed(2)+" · "+formula+". Potwierdź dwa elementy lotne, odbicie po każdym, bezpośredniość i brak upadku.");
     else messages.push("Połączenie akrobatyczne "+(a.index+1)+"–"+(b.index+1)+": brak dopasowania do wskazanych progów CV.");
    }else if(ka==="dance"&&kb==="dance"&&!routineIsDismount(a.record)&&!routineIsDismount(b.record)){
@@ -299,7 +299,7 @@ function routineConnectionAudit(){
     else messages.push("Połączenie obrotów: wymaga A + C lub trudniejszych oraz potwierdzenia techniki obu obrotów.");
    }else if(((ka==="acro-flight"&&kb==="dance")||(ka==="dance"&&kb==="acro-flight"))&&!routineIsDismount(a.record)&&!routineIsDismount(b.record)){
     const acro=ka==="acro-flight"?va:vb,dance=ka==="dance"?va:vb;
-    if(acro===2&&dance>=4)messages.push("Kandydat BB CV +0,10 · B + D (mieszane). Potwierdź bezpośredniość, brak chwytu i brak upadku.");
+    if(acro===2&&dance===4)messages.push("Kandydat BB CV +0,10 · B + D (mieszane). Potwierdź bezpośredniość, brak chwytu i brak upadku.");
     else messages.push("Połączenie mieszane: wymagane B akrobatyczne + D lub trudniejsze taneczne.");
    }else if(ka==="none"||kb==="none")messages.push("Połączenie "+(a.index+1)+"–"+(b.index+1)+": oznacz rodzaj obu elementów, aby sprawdzić CV/SB.");
    else messages.push("Połączenie "+(a.index+1)+"–"+(b.index+1)+": nie odpowiada obecnie obsługiwanej formule CV.");
