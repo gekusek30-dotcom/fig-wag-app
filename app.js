@@ -11,8 +11,8 @@ async function loadData(){
   records=loaded.flatMap(normalize).filter(x=>x.verified);
   try{const visualResponse=await fetch("data/visuals.json");if(visualResponse.ok){const visualData=await visualResponse.json();visualAssets=visualData&&visualData.elements&&typeof visualData.elements==="object"?visualData.elements:{};visualReferences=visualData&&visualData.references&&typeof visualData.references==="object"?visualData.references:{}}}catch{visualAssets={};visualReferences={}}
   if(!records.length)throw Error("No catalog data loaded");
-  $("#dataStatus").textContent=records.length+" ZWERYFIKOWANYCH WPISÓW";
-  const counts=Object.fromEntries(["VT","UB","BB","FX"].map(k=>[k,records.filter(x=>x.app===k).length])); const missing=settled.filter(x=>x.error).map(x=>x.file); const ignored=loaded.reduce((n,d)=>n+(d.elements||[]).filter(x=>x.status!=="verified").length,0); $("#dataNotice").textContent="Zweryfikowane rekordy: VT "+counts.VT+", UB "+counts.UB+", BB "+counts.BB+", FX "+counts.FX+". Katalogi są uzupełniane etapami; liczby oznaczają zaimportowane pozycje, nie pełną liczbę elementów FIG."+(ignored?" Pominięto niezweryfikowane wpisy: "+ignored+".":"")+(missing.length?" Pliki niedostępne: "+missing.join(", "):" Wszystkie pliki danych załadowano poprawnie.");
+  $("#dataStatus").textContent="BAZA GOTOWA";
+  const missing=settled.filter(x=>x.error); if(missing.length){$("#dataStatus").textContent="CZĘŚCIOWE DANE";$("#dataNotice").hidden=false;$("#dataNotice").textContent="Nie udało się wczytać części katalogu. Odśwież aplikację lub sprawdź połączenie.";}
   render();
  }catch(e){$("#dataStatus").textContent="BŁĄD ŁADOWANIA";$("#dataNotice").textContent="Nie udało się załadować plików danych. Sprawdź połączenie lub publikację GitHub Pages.";$("#countLabel").textContent="Brak danych"}
 }
@@ -43,7 +43,7 @@ function render(){
   $("#results").innerHTML='<div class="library-back-row"><button class="library-back" data-library-back>← Wszystkie przyrządy</button></div><div class="library-category-list">'+categories.map(cat=>{const list=records.filter(x=>x.app===appKey&&x.category===cat);return '<button class="library-category" data-library-category="'+esc(cat)+'"><span><strong>'+esc(cat)+'</strong><small>'+list.length+' elementów</small></span><b>Otwórz →</b></button>'}).join("")+'</div>';
   return;
  }
- $("#countLabel").textContent=found.length+" elementów · wyłącznie zweryfikowane wpisy";
+ $("#countLabel").textContent=found.length+" elementów";
  const back=!q&&a?'<div class="library-back-row"><button class="library-back" data-library-back>← Wróć do kategorii</button></div>':"";
  $("#results").innerHTML=back+(found.length?renderElements(found):'<p class="muted">Brak wyników.</p>');
  document.querySelectorAll(".element").forEach(b=>b.onclick=()=>showDetail(b.dataset.id));
