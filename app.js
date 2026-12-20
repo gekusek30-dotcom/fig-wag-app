@@ -89,14 +89,14 @@ const CR_RULES={
  BB:[
   "Połączenie dwóch różnych elementów tanecznych; jeden ze szpagatem 180° lub rozkrokiem",
   "Obrót z grupy 3 lub wskazany w FIG roll/flair",
-  "Seria akrobatyczna: min. 2 elementy lotne, w tym salto",
+  "Seria akrobatyczna: min. 2 elementy lotne, w tym salto (elementy mogą być takie same)",
   "Elementy akrobatyczne w różnych kierunkach: przód/bok oraz tył"
  ],
  FX:[
   "Pasaż taneczny: 2 różne skoki/przeskoki połączone bezpośrednio lub pośrednio; jeden ze szpagatem 180° lub rozkrokiem",
   "Salto z obrotem wokół osi podłużnej min. 360°",
   "Salto podwójne",
-  "Salto w tył i salto w przód (bez przerzutów wolnych/aerials)"
+  "Salto w tył i salto w przód (bez przerzutów wolnych/aerials), w tej samej lub różnych liniach akrobatycznych"
  ]
 };
 let routineItems=[],routineChecks={},routineConnections={};
