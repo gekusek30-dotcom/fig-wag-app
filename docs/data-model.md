@@ -69,5 +69,5 @@ Konfigurator zachowuje powtórzenia tego samego ID jako kolejne wykonania w ukł
 Audyt wskazuje kandydatów do wybranych formuł, ale nie przyznaje punktów i nie dodaje CV/SB do podglądu D. Metadane połączeń są deklarowane przez trenera i wymagają potwierdzenia przez D-Jury.
 
 - UB: wybrane formuły D+D, E+E, F+D oraz D w locie + C lub trudniejsze na HB; wymagane są właściwe cechy lotu/obrotu, kierunek transferu, położenie na HB, bezpośredniość i brak pustego lub pośredniego wymachu.
-- BB: wybrane akrobatyczne CV i SB za serię co najmniej trzech elementów. Brak pełnego audytu tanecznego/mieszanego CV i chwytu belki.
+- BB: wybrane akrobatyczne, taneczne, mieszane i obrotowe CV oraz SB za serie trzech elementów. Audyt wymaga ręcznego potwierdzenia braku chwytu belki, odbicia w akrobatycznym CV i techniki obrotów.
 - FX: wybrane bezpośrednie i pośrednie formuły akrobatyczne, mieszane i obrotów oraz kandydat DMT Bonus. Połączenia pośrednie są dozwolone tylko w seriach akrobatycznych. DMT Bonus wymaga ponad dwóch linii akrobatycznych; kontrola wymaga oznaczenia ról, numerów linii i zeskoku.
