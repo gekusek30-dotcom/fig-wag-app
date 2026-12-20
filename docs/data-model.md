@@ -51,14 +51,23 @@ Wdrożone funkcje obejmują wyszukiwanie po numerze FIG, nazwie angielskiej, pol
 
 ## Bezpieczeństwo merytoryczne
 
-Nie wyliczać D-score z samej sumy wartości elementów. Na UB, BB i FX liczy się maksymalnie osiem najwyższych DV, z obowiązkowym zeskokiem; na BB i FX w ośmiu elementach muszą znaleźć się co najmniej 3 elementy taneczne, 3 akrobatyczne i 2 opcjonalne. Dochodzą CR, CV oraz zależne od przyrządu bonusy. Konfigurator w obecnym etapie pokazuje częściową sumę DV + ręcznie potwierdzone CR. Nie nalicza CV/SB i nie kontroluje jeszcze wszystkich ograniczeń powtórzeń. Na UB pozostaje do wdrożenia limit trzech elementów z tego samego root skill; na FX ręcznie oznaczany jest najwyższy DV z ostatniej liczonej linii akrobatycznej.
+Nie wyliczać D-score z samej sumy wartości elementów. Na UB, BB i FX liczy się maksymalnie osiem najwyższych DV, z obowiązkowym zeskokiem; na BB i FX w ośmiu elementach muszą znaleźć się co najmniej 3 elementy taneczne, 3 akrobatyczne i 2 opcjonalne. Dochodzą CR, CV oraz zależne od przyrządu bonusy. Konfigurator pokazuje częściową sumę DV + ręcznie potwierdzone CR. Audyt CV/SB wskazuje wybrane kandydatury na UB, BB i FX na podstawie ręcznych deklaracji trenera; nie dodaje tych wartości do D-score. Nie kontroluje jeszcze wszystkich ograniczeń powtórzeń. Na UB pozostaje do wdrożenia limit trzech elementów z tego samego root skill; na FX ręcznie oznaczany jest najwyższy DV z ostatniej liczonej linii akrobatycznej.
 
 
 ## Ochrona przed powtórzeniem tego samego elementu
 
-Konfigurator nie pozwala dodać drugi raz tego samego identyfikatora FIG do jednego układu. Przy ładowaniu starszych zapisów usuwa duplikaty identycznego ID, zachowując pierwsze wystąpienie i jego pozycję. Jest to zgodne z zasadą WAG Code of Points 2025–2028, pkt 7.2.1 b: ten sam element otrzymuje wartość trudności tylko jeden raz w ćwiczeniu, w kolejności chronologicznej. Ta kontrola dotyczy identycznego ID; nie zastępuje jeszcze pełnego modelu różnych elementów z tej samej komórki tabeli ani pozostałych reguł powtórzeń.
+Konfigurator zachowuje kolejne wykonania tego samego identyfikatora FIG w sekwencji, ale tylko pierwsze chronologiczne wystąpienie otrzymuje DV. Każde następne jest oznaczone jako „POWTÓRZENIE — 0 DV”. Jest to zgodne z zasadą WAG Code of Points 2025–2028, pkt 7.2.1 b. Ta kontrola dotyczy identycznego ID; nie zastępuje pełnego modelu różnych elementów z tej samej komórki tabeli ani pozostałych reguł powtórzeń.
 
 
 ## Powtórzenia elementów w sekwencji
 
 Konfigurator zachowuje powtórzenia tego samego ID jako kolejne wykonania w układzie, ale tylko pierwsze chronologiczne wystąpienie otrzymuje DV. Każde następne jest widocznie oznaczone jako „POWTÓRZENIE — 0 DV”. Jest to zgodne z WAG Code of Points 2025–2028, pkt 7.2.1 b. Reguły CV są odrębne: powtórzenia elementów akrobatycznych na BB/FX i elementów na UB mogą być dopuszczalne w określonych ramach połączenia, a taneczne mają osobne ograniczenia. Obecny konfigurator nie wylicza CV, więc samo oznaczenie połączenia nie nadaje punktów.
+
+
+## Audyt CV/SB w konfiguratorze
+
+Audyt wskazuje kandydatów do wybranych formuł, ale nie przyznaje punktów i nie dodaje CV/SB do podglądu D. Metadane połączeń są deklarowane przez trenera i wymagają potwierdzenia przez D-Jury.
+
+- UB: wybrane formuły D+D, E+E, F+D oraz D w locie + C lub trudniejsze na HB; wymagane są właściwe cechy lotu/obrotu, kierunek transferu, położenie na HB, bezpośredniość i brak pustego lub pośredniego wymachu.
+- BB: wybrane akrobatyczne CV i SB za serię co najmniej trzech elementów. Brak pełnego audytu tanecznego/mieszanego CV i chwytu belki.
+- FX: wybrane bezpośrednie i pośrednie formuły akrobatyczne, mieszane i obrotów oraz kandydat DMT Bonus. Połączenia pośrednie są dozwolone tylko w seriach akrobatycznych. DMT Bonus wymaga ponad dwóch linii akrobatycznych; kontrola wymaga oznaczenia ról, numerów linii i zeskoku.
