@@ -277,11 +277,14 @@ function routineConnectionAudit(){
  const app=$("#routineApp").value,host=$("#routineConnectionAudit");if(!host)return;
  const items=routineItems.map((it,index)=>({it,index,record:records.find(x=>x.id===it.id)})).filter(x=>x.record),messages=[];
  if(app==="UB"){
+  const rootStatus=routineUbRootStatus();
   const hasFlight=q=>String(q||"").startsWith("flight");
   const hasTurn=q=>q==="turn180";
   const hasFlightOrTurn=q=>hasFlight(q)||hasTurn(q);
   for(let i=0;i<items.length-1;i++){
    const a=items[i],b=items[i+1];if(!a.it.connection)continue;
+   if(!rootStatus[a.index]?.known||!rootStatus[b.index]?.known){messages.push("Połączenie "+(a.index+1)+"–"+(b.index+1)+": uzupełnij root skill obu elementów, zanim ocenisz CV.");continue;}
+   if(!rootStatus[a.index]?.eligible||!rootStatus[b.index]?.eligible){messages.push("Połączenie "+(a.index+1)+"–"+(b.index+1)+": co najmniej jeden element przekracza limit trzech z tego samego root skill — brak CV.");continue;}
    const rank=g=>/^[A-J]$/.test(String(g||""))?String(g).charCodeAt(0)-64:null;
    const va=rank(a.record.difficultyGroup),vb=rank(b.record.difficultyGroup);
    if(va===null||vb===null){messages.push("Połączenie "+(a.index+1)+"–"+(b.index+1)+": brak jednoznacznej litery trudności.");continue;}
