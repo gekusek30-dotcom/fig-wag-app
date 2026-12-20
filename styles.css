@@ -282,3 +282,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .info-panel>summary:before{content:"?";display:inline-grid;place-items:center;width:20px;height:20px;flex:0 0 20px;border:1px solid #71849b;border-radius:50%;color:#e5c985;font-size:11px;font-weight:800}
 .info-tip>summary{font-size:0}
 .info-tip>summary:before{content:"?";font-size:13px}
+
+
+/* Compact media availability marker in the element catalogue. */
+.element-media-mark{display:inline-grid;place-items:center;min-width:23px;height:23px;padding:0 4px;margin-left:5px;border:1px solid #53677e;border-radius:7px;color:#aab8c8;font-size:9px;font-weight:800;line-height:1;flex:0 0 auto}
+@media(max-width:520px){.element-media-mark{min-width:21px;height:21px;margin-left:2px;font-size:8px}.element .value{min-width:27px}}
