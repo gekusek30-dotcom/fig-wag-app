@@ -199,3 +199,11 @@ button{font-family:inherit}
 .info-panel>summary{padding:10px 0;color:#d8bd83;font-size:11px;font-weight:700;cursor:pointer;list-style:none}
 .info-panel>.notice{margin:0 0 12px;padding:0;border:0;background:transparent}
 @media(hover:hover){.info-tip:not([open]):hover>div{display:block}.info-tip:not([open])>div{display:none}}
+
+/* Compact routine feedback */
+.routine-status-details{margin-top:7px;font-size:12px}
+.routine-status-details>summary{display:inline-flex;align-items:center;gap:6px;color:#b9c9dc;cursor:pointer;font-weight:600}
+.routine-status-details ul{margin:8px 0 2px;padding-left:18px;line-height:1.5}
+.routine-status-details li+li{margin-top:5px}
+.routine-summary #routineStatus{line-height:1.4}
+.routine-connection-audit #routineConnectionAudit>.notice{margin:6px 0;padding:9px 11px;font-size:12px;line-height:1.45}
