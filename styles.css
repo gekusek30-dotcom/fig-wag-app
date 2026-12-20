@@ -230,3 +230,6 @@ button{font-family:inherit}
 .routine-item-details-content .routine-link{grid-column:auto;width:100%;min-width:0;margin:0}
 .routine-item-details-content select,.routine-item-details-content input[type="text"]{max-width:100%}
 @media(max-width:420px){.routine-item-details{grid-column:2 / -1}.routine-item-details>summary{padding:7px 9px}.routine-item-details-content{padding:0 8px 8px}}
+
+/* Keep the additional D-score counter consistent with the compact summary grid. */
+.routine-summary #routineCountedNumber{font-variant-numeric:tabular-nums}
