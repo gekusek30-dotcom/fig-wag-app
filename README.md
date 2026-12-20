@@ -120,3 +120,8 @@ Konfigurator zachowuje kolejność i powtórzenia wykonań. Identyczny identyfik
 Na FX audyt obejmuje wybrane formuły połączeń akrobatycznych bezpośrednich i pośrednich, mieszanych, obrotów oraz wstępną kontrolę DMT Bonus. Połączenia pośrednie są analizowane wyłącznie w seriach akrobatycznych. DMT Bonus jest jedynie wskazywany jako kandydat po oznaczeniu ponad dwóch linii i zeskoku. Nie jest to pełny automat punktacji: nadal wymagają weryfikacji m.in. dokładne role elementów, ciągłość serii, warunki techniczne, rozpoznanie linii i wykonanie bez upadku.
 
 Na BB audyt obejmuje wybrane formuły akrobatycznego CV i SB za serie trzech lub więcej elementów. Taneczne i mieszane CV oraz pełne ograniczenia dotyczące chwytu belki pozostają do implementacji. Na UB wybrane formuły CV są sprawdzane na podstawie ręcznie oznaczonych cech i położenia na drążkach. Żaden z tych audytów nie jest automatycznym przyznaniem punktów.
+
+
+### Aktualizacja audytu równoważni
+
+Audyt BB obejmuje teraz wybrane formuły CV akrobatycznego, tanecznego, mieszanego i obrotów oraz SB za serię trzech elementów. Trener oznacza rodzaj elementów, kierunek, odbicie, brak chwytu belki i warunki techniczne obrotu. Formuły są sprawdzane według sekcji 12.4 WAG Code of Points 2025–2028. Wyniki pozostają kandydatami: aplikacja nie dolicza CV/SB do D-score, a bezpośredniość, technikę i brak upadku musi potwierdzić D-Jury.
