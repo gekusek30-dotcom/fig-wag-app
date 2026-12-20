@@ -222,8 +222,8 @@ function routineRenderSequence(){
 }
 function routineRenderRequirements(){
  const app=$("#routineApp").value,checks=CR_RULES[app]||[];
- $("#routineRequirements").innerHTML=checks.length?checks.map((s,i)=>'<label class="routine-check"><input type="checkbox" data-cr="'+i+'" '+(routineChecks[app+"-"+i]?"checked":"")+'> <span><b>CR '+(i+1)+' · 0,50</b><small>'+esc(s)+'</small></span></label>').join(""):'<p class="notice">Skok (VT) nie korzysta z czterech wymagań kompozycyjnych CR stosowanych na pozostałych przyrządach. Wymagania fazy zawodów i liczby skoków pokazano osobno.</p>';
- if(app==="FX")$("#routineRequirements").insertAdjacentHTML("afterbegin",'<p class="notice">Na FX oznacz jako DMT element o najwyższej wartości DV z ostatniej liczonej linii akrobatycznej. Zeskok wymaga co najmniej dwóch linii akrobatycznych; aplikacja nie rozpoznaje automatycznie ich przebiegu ani nie nalicza bonusu DMT.</p>');
+ $("#routineRequirements").innerHTML=checks.length?checks.map((s,i)=>'<label class="routine-check"><input type="checkbox" data-cr="'+i+'" '+(routineChecks[app+"-"+i]?"checked":"")+ '> <span><b>CR '+(i+1)+' · 0,50</b><details class="cr-help"><summary>Opis wymagania</summary><small>'+esc(s)+'</small></details></span></label>').join(""):'<p class="notice">Brak wymagań CR na skoku.</p>';
+ if(app==="FX")$("#routineRequirements").insertAdjacentHTML("afterbegin",'<details class="info-panel"><summary>ⓘ Zasada oznaczania DMT</summary><p class="notice">Oznacz element o najwyższej DV z ostatniej liczonej linii akrobatycznej. Zeskok wymaga co najmniej dwóch linii; aplikacja nie rozpoznaje ich automatycznie ani nie nalicza bonusu DMT.</p></details>');
  document.querySelectorAll("[data-cr]").forEach(b=>b.onchange=()=>{routineChecks[app+"-"+b.dataset.cr]=b.checked;routineRenderSummary();routineSave(true)});
 }
 function routineRenderSummary(){
