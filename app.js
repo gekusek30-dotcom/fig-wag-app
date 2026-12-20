@@ -14,7 +14,7 @@ async function loadData(){
   $("#dataStatus").textContent="BAZA GOTOWA";
   const missing=settled.filter(x=>x.error); if(missing.length){$("#dataStatus").textContent="CZĘŚCIOWE DANE";$("#dataNotice").hidden=false;$("#dataNotice").textContent="Nie udało się wczytać części katalogu. Odśwież aplikację lub sprawdź połączenie.";}
   render();
- }catch(e){$("#dataStatus").textContent="BŁĄD ŁADOWANIA";$("#dataNotice").textContent="Nie udało się załadować plików danych. Sprawdź połączenie lub publikację GitHub Pages.";$("#countLabel").textContent="Brak danych"}
+ }catch(e){$("#dataStatus").textContent="BŁĄD ŁADOWANIA";$("#dataNotice").hidden=false;$("#dataNotice").textContent="Nie udało się załadować plików danych. Sprawdź połączenie lub publikację GitHub Pages.";$("#countLabel").textContent="Brak danych"}
 }
 function refreshFilters(){
  const app=$("#appFilter").value,subset=records.filter(x=>!app||APP_NAMES[x.app]===app);
@@ -33,7 +33,7 @@ function render(){
  if(!q&&!a&&!g&&!c&&!onlyFav){
   const cards=[["VT","Vault","Skok"],["UB","Uneven Bars","Poręcze asymetryczne"],["BB","Balance Beam","Równoważnia"],["FX","Floor","Ćwiczenia wolne"]];
   $("#countLabel").textContent="Wybierz przyrząd, aby przejść do odpowiednich grup elementów.";
-  $("#results").innerHTML='<div class="library-apparatus-grid">'+cards.map(([key,en,pl])=>{const list=records.filter(x=>x.app===key);return '<button class="library-apparatus" data-library-app="'+key+'"><span class="library-index">'+({VT:"01",UB:"02",BB:"03",FX:"04"}[key])+' / WAG</span><strong>'+pl+'</strong><small>'+en+'</small><span class="library-count">'+list.length+' elementów w katalogu</span><span class="library-open">Przeglądaj grupy →</span></button>'}).join("")+'</div>';
+  $("#results").innerHTML='<div class="library-apparatus-grid">'+cards.map(([key,en,pl])=>{const list=records.filter(x=>x.app===key);return '<button class="library-apparatus" data-library-app="'+key+'"><span class="library-index">'+({VT:"01",UB:"02",BB:"03",FX:"04"}[key])+' / WAG</span><strong>'+pl+'</strong><small>'+en+'</small><span class="library-open">Przeglądaj grupy →</span></button>'}).join("")+'</div>';
   return;
  }
  if(!q&&a&&!g&&!c&&!onlyFav){
