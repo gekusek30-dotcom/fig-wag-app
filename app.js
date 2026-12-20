@@ -228,7 +228,7 @@ function routineRenderRequirements(){
 }
 function routineRenderSummary(){
  const app=$("#routineApp").value,items=routineItems.map(it=>({...records.find(x=>x.id===it.id),_routineDismount:Boolean(it.dismount)})).filter(x=>x.id);
- let dv=0,cr=0,valid=true,status=[];
+ let dv=0,cr=0,valid=true,hasUnknownDV=false,status=[];
  const athlete=$("#routineAthlete").value.trim(),competition=$("#routineCompetition").value.trim(),date=$("#routineDate").value,category=$("#routineCategory").value.trim();
  const missingRecords=routineItems.filter(it=>!records.some(r=>r.id===it.id)).length;
  if(!athlete||!competition||!date||!category){valid=false;status.push("Uzupełnij wymagane dane startu: zawodniczka, zawody, data i klasa/kategoria.");}
@@ -244,7 +244,7 @@ function routineRenderSummary(){
  }else{
   if(app==="UB"){const roots=routineUbRootStatus(),unknown=roots.filter((x,i)=>routineItems[i]&&records.some(r=>r.id===routineItems[i].id)&&!x.known).length,overflow=roots.filter(x=>x.known&&!x.exception&&!x.eligible).length;if(unknown){valid=false;status.push("Uzupełnij root skill dla "+unknown+" elementów UB: wejście, kierunek obrotu i chwyt albo zaznacz wyjątek FIG (kip, giant, cast do stania na rękach). Bez tego kontrola limitu trzech nie jest kompletna.");}if(overflow)status.push(overflow+" element(y) przekracza limit trzech z tego samego root skill i nie otrzymuje DV, CR ani CV.");}
   if(app==="FX")status.push("DMT oznacza ręcznie wskazany element o najwyższej DV z ostatniej liczonej linii akrobatycznej; aplikacja nie rozpoznaje samodzielnie linii ani liczby linii.");
-  const counted=routineCounted(),values=counted.map(x=>x.record.difficultyValue||0);dv=values.reduce((s,v)=>s+v,0);
+  const counted=routineCounted();hasUnknownDV=counted.some(x=>typeof x.record.difficultyValue!=="number");const values=counted.map(x=>typeof x.record.difficultyValue==="number"?x.record.difficultyValue:0);dv=values.reduce((s,v)=>s+v,0);if(hasUnknownDV){valid=false;const unresolved=counted.filter(x=>typeof x.record.difficultyValue!=="number").map(x=>x.record.catalogNumber);status.push("Nie można podać pełnej sumy DV. FIG łączy wartości trudności tych elementów w komórce tabeli bez jednej przypisanej wartości: "+unresolved.join(", ")+". Wynik D pozostaje niekompletny — nie traktuj ich jako elementów o wartości 0,00.");}
   const dismountItems=app==="FX"?items.filter(x=>x._routineDismount&&routineType(x)==="Acro"):items.filter(x=>routineIsDismount(x));
   const dismount=dismountItems.length>0;
   if(counted.length<8){valid=false;status.push("Dodaj elementy do podglądu 8 liczonych trudności. Na BB/FX wymagany układ wyboru to 3 taneczne, 3 akrobatyczne i 2 dowolne.")}
@@ -266,11 +266,11 @@ function routineRenderSummary(){
  }
  const links=routineItems.filter(x=>x.connection).length;
  const countedNumber=app==="VT"?items.length:routineCounted().length;
- const crValue=app==="VT"?0:cr*0.5,partialD=dv+crValue;
- $("#routineDV").textContent=dv.toFixed(2);
+ const crValue=app==="VT"?0:cr*0.5,partialD=hasUnknownDV?null:dv+crValue;
+ $("#routineDV").textContent=hasUnknownDV?"—":dv.toFixed(2);
  $("#routineCR").textContent=app==="VT"?"—":cr+" / 4";
  $("#routineCRValue").textContent=app==="VT"?"—":crValue.toFixed(2);
- $("#routinePartialD").textContent=partialD.toFixed(2);
+ $("#routinePartialD").textContent=partialD===null?"—":partialD.toFixed(2);
   $("#routineCountedNumber").textContent=app==="VT"?items.length+"/"+(($("#routinePhase").value==="qualification")?1:2):countedNumber+"/8";
  $("#routineStatus").innerHTML="<strong>"+(valid?"Wstępna kontrola zakończona":"Wymaga poprawy")+"</strong><details class=\"routine-status-details\"><summary>"+(status.length?"Pokaż "+status.length+" uwag":"Szczegóły obliczeń")+"</summary><ul>"+(status.length?status.map(m=>"<li>"+esc(m)+"</li>").join(""):"<li>Brak wykrytych problemów w sprawdzanych warunkach.</li>")+"<li>Elementy liczone do DV: "+countedNumber+(app==="VT"?" skok(i).":" / 8.")+"</li><li>Oznaczone połączenia: "+links+". CV i bonusy nie są doliczane do wyniku.</li></ul></details>";
 }
