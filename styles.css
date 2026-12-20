@@ -207,3 +207,14 @@ button{font-family:inherit}
 .routine-status-details li+li{margin-top:5px}
 .routine-summary #routineStatus{line-height:1.4}
 .routine-connection-audit #routineConnectionAudit>.notice{margin:6px 0;padding:9px 11px;font-size:12px;line-height:1.45}
+
+/* Compact candidate rows: DV first, actions kept thumb-friendly */
+.routine-candidate{min-height:58px;padding:8px 9px;margin:4px 0;border-radius:7px;gap:7px}
+.routine-candidate-text{flex:1 1 auto;min-width:0}
+.routine-candidate-text b{display:flex;align-items:center;gap:7px;font-size:11px;line-height:1.35}
+.routine-candidate-text small{font-size:9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:3px}
+.candidate-number{flex:0 0 auto;color:#91a0b2;font:600 9px 'DM Sans';letter-spacing:.03em}
+.routine-candidate .candidate-dv{flex:0 0 auto;padding:5px 7px;border-radius:5px;background:#2b3c50;color:var(--gold);font:800 12px Manrope;white-space:nowrap}
+.routine-candidate .routine-preview{width:34px;height:34px;min-height:34px;padding:0;font-size:14px}
+.routine-candidate .routine-add{min-height:34px;padding:7px 9px;font-size:10px;white-space:nowrap}
+@media(max-width:430px){.routine-candidate{flex-wrap:nowrap}.routine-candidate-text{flex:1 1 0;flex-basis:0}.routine-candidate .candidate-dv{font-size:11px}.routine-candidate .routine-add{padding:7px 8px}.routine-candidate .routine-preview{width:32px;flex-basis:32px}}
