@@ -16,7 +16,7 @@ Polskojęzyczna aplikacja PWA wspierająca trenerów gimnastyki sportowej kobiet
 - Wyświetlanie uwag FIG i kryteriów technicznych, gdy zostały dodane do rekordu.
 - Konfigurator układów D-score: wymagane dane zawodniczki i startu (nazwa zawodów, data, klasa/kategoria), wybór przyrządu, budowanie kolejności elementów, oznaczanie sąsiednich połączeń do późniejszej oceny, kontrola podstawowych wymagań kompozycyjnych i lokalny zapis.
 - Podgląd częściowej sumy DV + ręcznie potwierdzone CR; wybór do 8 liczonych trudności na UB/BB/FX i obsługa jednego lub dwóch różnych skoków na VT zależnie od fazy.
-- Konfigurator nie ocenia E-score, wykonania ani błędów wykonania; służy wyłącznie do planowania D-score.
+- Powtórzenia tego samego elementu pozostają w sekwencji jako wykonane ruchy, ale tylko pierwsze wystąpienie otrzymuje DV zgodnie z pkt 7.2.1 b; kolejne są oznaczane jako 0 DV. To nie oznacza automatycznej oceny CV. Konfigurator nie ocenia E-score, wykonania ani błędów wykonania; służy wyłącznie do planowania D-score.
 - Manifest PWA, service worker z pamięcią podręczną i automatyczna publikacja przez GitHub Pages.
 
 ## Zakres danych
