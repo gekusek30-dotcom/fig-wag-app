@@ -345,8 +345,11 @@ function routineConnectionAudit(){
    if(flight.length>=2&&hasSalto&&connected&&contiguous)validLines++;
    else messages.push("Linia "+n+": nie potwierdzono minimum 2 elementów lotnych połączonych w serii, w tym salta.");
   }
-  if(validLines>2)messages.push("Kandydat DMT Bonus +0,20 · oznaczono "+validLines+" linie spełniające wstępną kontrolę. D-Jury musi potwierdzić rzeczywiste linie i ostatnią linię. Bonus nie jest dodawany do D.");
-  else messages.push("DMT Bonus: "+validLines+" oznaczone linie spełniające wstępną kontrolę; wymagane są więcej niż 2. Bonus nie jest naliczany.");
+  const lastAcro=items.filter(x=>["acro-salto","acro-flight","acro-prep"].includes(x.it.fxRole)).at(-1);
+  const dmtMarked=Boolean(lastAcro&&lastAcro.it.dismount);
+  if(validLines>2&&dmtMarked)messages.push("Kandydat DMT Bonus +0,20 · oznaczono "+validLines+" linie, a ostatni element akrobatyczny oznaczono jako zeskok. D-Jury musi potwierdzić rzeczywiste linie i prawidłowy zeskok. Bonus nie jest dodawany do D.");
+  else if(validLines>2&&!dmtMarked)messages.push("Wykryto więcej niż 2 linie, ale ostatni element akrobatyczny nie jest oznaczony jako zeskok. Nie wskazuję kandydata DMT Bonus.");
+  else messages.push("DMT Bonus: "+validLines+" oznaczone linie spełniające wstępną kontrolę; wymagane są więcej niż 2 i oznaczony zeskok. Bonus nie jest naliczany.");
   if(!messages.length)messages.push("Oznacz role elementów, rodzaj połączeń i numery linii akrobatycznych.");
   host.innerHTML="<p class=\"notice\">FX: analiza kandydatów CV bezpośredniego i pośredniego oraz DMT Bonus. Połączenia pośrednie są dopuszczone tylko w seriach akrobatycznych. Elementy salto do CV muszą być bez podporu rąk; elementy przygotowawcze mogą zawierać podporę. Role i numery linii są deklaracją trenera. Nic nie jest automatycznie dodawane do D.</p>"+messages.map(m=>"<p class=\"notice\">"+esc(m)+"</p>").join("");
  }
