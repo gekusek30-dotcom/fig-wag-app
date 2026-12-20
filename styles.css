@@ -241,3 +241,15 @@ button{font-family:inherit}
 .routine-connection-audit #routineConnectionAudit>.routine-audit-result.is-candidate{border-color:#806c42;border-left-color:#e2bd70;background:rgba(216,180,106,.09);color:#f0d7a4}
 .routine-connection-audit #routineConnectionAudit>.routine-audit-result.is-warning{border-color:#684b42;border-left-color:#d58b68;background:rgba(173,91,62,.09);color:#e7b6a0}
 .routine-connection-audit #routineConnectionAudit>.routine-audit-result.is-neutral{border-left-color:#526b85}
+
+
+/* Mobile accessibility: larger touch targets and visible keyboard focus. */
+.routine-item-actions button{min-width:38px;min-height:40px;height:40px;font-size:16px}
+.routine-item-details>summary{display:flex;align-items:center;min-height:40px}
+.routine-item-details>summary::before{flex:0 0 18px}
+.routine-candidate .routine-preview,.routine-candidate .routine-add{min-height:38px}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid #e2bd70;outline-offset:3px}
+@media(max-width:430px){
+ .routine-item-actions button{min-width:40px;min-height:40px}
+ .routine-item-details>summary{min-height:42px}
+}
