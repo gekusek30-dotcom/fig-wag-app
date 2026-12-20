@@ -274,6 +274,15 @@ function routineRenderSummary(){
   $("#routineCountedNumber").textContent=app==="VT"?items.length+"/"+(($("#routinePhase").value==="qualification")?1:2):countedNumber+"/8";
  $("#routineStatus").innerHTML="<strong>"+(valid?"Wstępna kontrola zakończona":"Wymaga poprawy")+"</strong><details class=\"routine-status-details\"><summary>"+(status.length?"Pokaż "+status.length+" uwag":"Szczegóły obliczeń")+"</summary><ul>"+(status.length?status.map(m=>"<li>"+esc(m)+"</li>").join(""):"<li>Brak wykrytych problemów w sprawdzanych warunkach.</li>")+"<li>Elementy liczone do DV: "+countedNumber+(app==="VT"?" skok(i).":" / 8.")+"</li><li>Oznaczone połączenia: "+links+". CV i bonusy nie są doliczane do wyniku.</li></ul></details>";
 }
+function routineAuditMarkup(intro,messages){
+ const results=messages.map(message=>{
+  const candidate=message.includes("Kandydat");
+  const warning=!candidate&&/(brak CV|nie spełnia|nie potwierdzono|brak dopasowania|uzupełnij|wymaga|przekracza limit)/i.test(message);
+  const kind=candidate?"is-candidate":warning?"is-warning":"is-neutral";
+  return '<p class="notice routine-audit-result '+kind+'">'+esc(message)+'</p>';
+ }).join("");
+ return '<p class="notice routine-audit-intro">'+esc(intro)+'</p>'+results;
+}
 function routineConnectionAudit(){
  const app=$("#routineApp").value,host=$("#routineConnectionAudit");if(!host)return;
  const items=routineItems.map((it,index)=>({it,index,record:records.find(x=>x.id===it.id)})).filter(x=>x.record),messages=[];
@@ -304,7 +313,7 @@ function routineConnectionAudit(){
    }else messages.push("Połączenie "+(a.index+1)+"–"+(b.index+1)+": nie spełnia wykrytych formuł na podstawie obecnych oznaczeń. Nie naliczam CV.");
   }
   if(!messages.length)messages.push("Zaznacz planowane połączenie bezpośrednie i określ cechy elementów. Samo oznaczenie nie przyznaje CV.");
-  host.innerHTML="<p class=\"notice\">Poręcze: kontrola kandydatów według formuł FIG. Cechy i wykonywanie na HB są ręcznymi deklaracjami trenera, nie rozpoznaniem z filmu. Wynik nie jest dodawany do D. CV wymaga bezpośredniego połączenia, bez pustego lub pośredniego wymachu i bez upadku. Hop-grip change nie jest elementem lotnym.</p>"+messages.map(m=>"<p class=\"notice\">"+esc(m)+"</p>").join("");
+   host.innerHTML=routineAuditMarkup("Poręcze: kontrola kandydatów według formuł FIG. Cechy i wykonywanie na HB są ręcznymi deklaracjami trenera, nie rozpoznaniem z filmu. Wynik nie jest dodawany do D. CV wymaga bezpośredniego połączenia, bez pustego lub pośredniego wymachu i bez upadku. Hop-grip change nie jest elementem lotnym.",messages);
  }else if(app==="BB"){
   const rank=g=>/^[A-J]$/.test(String(g||""))?String(g).charCodeAt(0)-64:null;
   for(let i=0;i<items.length-1;i++){
@@ -351,7 +360,7 @@ function routineConnectionAudit(){
    }
   }
   if(!messages.length)messages.push("Oznacz rodzaje elementów, kierunki, odbicia, brak chwytu belki i połączenia bezpośrednie.");
-  host.innerHTML="<p class=\"notice\">Równoważnia: audyt wybranych formuł CV akrobatycznego, tanecznego, mieszanego i obrotów oraz SB za serię 3+. Każde CV/SB wymaga połączenia bez chwytu belki; CV akrobatyczne wymaga dwóch elementów lotnych i odbicia. Oznaczenia trenera nie są rozpoznaniem z filmu. Wynik nie jest dodawany do D.</p>"+messages.map(m=>"<p class=\"notice\">"+esc(m)+"</p>").join("");
+   host.innerHTML=routineAuditMarkup("Równoważnia: audyt wybranych formuł CV akrobatycznego, tanecznego, mieszanego i obrotów oraz SB za serię 3+. Każde CV/SB wymaga połączenia bez chwytu belki; CV akrobatyczne wymaga dwóch elementów lotnych i odbicia. Oznaczenia trenera nie są rozpoznaniem z filmu. Wynik nie jest dodawany do D.",messages);
  }
  else if(app==="FX"){
   const rank=g=>/^[A-J]$/.test(String(g||""))?String(g).charCodeAt(0)-64:null;
@@ -404,7 +413,7 @@ function routineConnectionAudit(){
   else if(validLines>2&&!dmtMarked)messages.push("Wykryto więcej niż 2 linie, ale ostatni element akrobatyczny nie jest oznaczony jako zeskok. Nie wskazuję kandydata DMT Bonus.");
   else messages.push("DMT Bonus: "+validLines+" oznaczone linie spełniające wstępną kontrolę; wymagane są więcej niż 2 i oznaczony zeskok. Bonus nie jest naliczany.");
   if(!messages.length)messages.push("Oznacz role elementów, rodzaj połączeń i numery linii akrobatycznych.");
-  host.innerHTML="<p class=\"notice\">FX: analiza kandydatów CV bezpośredniego i pośredniego oraz DMT Bonus. Połączenia pośrednie są dopuszczone tylko w seriach akrobatycznych. Elementy salto do CV muszą być bez podporu rąk; elementy przygotowawcze mogą zawierać podporę. Role i numery linii są deklaracją trenera. Nic nie jest automatycznie dodawane do D.</p>"+messages.map(m=>"<p class=\"notice\">"+esc(m)+"</p>").join("");
+   host.innerHTML=routineAuditMarkup("FX: analiza kandydatów CV bezpośredniego i pośredniego oraz DMT Bonus. Połączenia pośrednie są dopuszczone tylko w seriach akrobatycznych. Elementy salto do CV muszą być bez podporu rąk; elementy przygotowawcze mogą zawierać podporę. Role i numery linii są deklaracją trenera. Nic nie jest automatycznie dodawane do D.",messages);
  }
  else host.innerHTML="<p class=\"notice\">Skok nie ma CV/SB.</p>";
 }
