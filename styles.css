@@ -218,3 +218,15 @@ button{font-family:inherit}
 .routine-candidate .routine-preview{width:34px;height:34px;min-height:34px;padding:0;font-size:14px}
 .routine-candidate .routine-add{min-height:34px;padding:7px 9px;font-size:10px;white-space:nowrap}
 @media(max-width:430px){.routine-candidate{flex-wrap:nowrap}.routine-candidate-text{flex:1 1 0;flex-basis:0}.routine-candidate .candidate-dv{font-size:11px}.routine-candidate .routine-add{padding:7px 8px}.routine-candidate .routine-preview{width:32px;flex-basis:32px}}
+
+
+/* Compact per-element FIG settings: keep the routine sequence readable on mobile. */
+.routine-item-details{grid-column:2 / -1;min-width:0;margin:7px 0 2px;border:1px solid var(--line,#d9dee7);border-radius:10px;background:var(--surface-soft,#f7f8fa);overflow:hidden}
+.routine-item-details>summary{cursor:pointer;list-style:none;padding:8px 10px;color:var(--muted,#667085);font-size:.78rem;font-weight:650;user-select:none}
+.routine-item-details>summary::-webkit-details-marker{display:none}
+.routine-item-details>summary::before{content:"+";display:inline-flex;width:18px;height:18px;align-items:center;justify-content:center;margin-right:7px;border-radius:50%;background:var(--surface,#fff);color:var(--text,#202938);font-size:1rem}
+.routine-item-details[open]>summary::before{content:"−"}
+.routine-item-details-content{display:grid;gap:7px;padding:0 9px 9px}
+.routine-item-details-content .routine-link{grid-column:auto;width:100%;min-width:0;margin:0}
+.routine-item-details-content select,.routine-item-details-content input[type="text"]{max-width:100%}
+@media(max-width:420px){.routine-item-details{grid-column:2 / -1}.routine-item-details>summary{padding:7px 9px}.routine-item-details-content{padding:0 8px 8px}}
