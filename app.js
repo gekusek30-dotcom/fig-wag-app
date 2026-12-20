@@ -170,7 +170,7 @@ function routineRenderSequence(){
   const dmt=app==="FX"&&it.dismount;
   const dmtButton=app==="FX"&&routineType(x)==="Acro"
    ?'<button data-dmt="'+i+'" aria-label="Oznacz jako zeskok" title="Oznacz jako zeskok">'+(dmt?"DMT":"D")+'</button>':"";
-  return '<li class="routine-item"><span class="routine-number">'+(i+1)+'</span><div class="routine-item-main"><b>'+esc(x.namePl||x.name)+'</b><small>'+esc(x.catalogNumber)+' · '+esc(x.name)+' · '+(typeof x.difficultyValue==="number"?x.difficultyValue.toFixed(1):"brak DV")+'</small><small>'+esc(routineType(x)==="Unclassified"?"Rodzaj do ręcznej klasyfikacji":routineType(x))+(routineIsDismount(x)||dmt?" · ZESKOK":"")+(repeated?" · POWTÓRZENIE — 0 DV":"")+'</small><button type="button" class="routine-preview inline-preview" data-routine-preview="'+esc(x.id)+'">Otwórz ilustrację / kartę elementu</button></div><div class="routine-item-actions"><button data-up="'+i+'" aria-label="Przesuń w górę">↑</button><button data-down="'+i+'" aria-label="Przesuń w dół">↓</button>'+dmtButton+'<button data-del="'+i+'" aria-label="Usuń">×</button></div>'+(i<routineItems.length-1?'<label class="routine-link"><input type="checkbox" data-link="'+i+'" '+(it.connection?"checked":"")+'> Zaznacz połączenie bezpośrednie (plan)</label>':"")+'</li>';
+  return '<li class="routine-item"><span class="routine-number">'+(i+1)+'</span><div class="routine-item-main"><b>'+esc(x.namePl||x.name)+'</b><small>'+esc(x.catalogNumber)+' · '+esc(x.name)+' · '+(typeof x.difficultyValue==="number"?x.difficultyValue.toFixed(1):"brak DV")+'</small><small>'+esc(routineType(x)==="Unclassified"?"Rodzaj do ręcznej klasyfikacji":routineType(x))+(routineIsDismount(x)||dmt?" · ZESKOK":"")+(repeated?" · POWTÓRZENIE — 0 DV":"")+'</small><button type="button" class="routine-preview inline-preview" data-routine-preview="'+esc(x.id)+'">Otwórz ilustrację / kartę elementu</button></div><div class="routine-item-actions"><button data-up="'+i+'" aria-label="Przesuń w górę">↑</button><button data-down="'+i+'" aria-label="Przesuń w dół">↓</button>'+dmtButton+'<button data-del="'+i+'" aria-label="Usuń">×</button></div>'+(i<routineItems.length-1?'<label class="routine-link"><input type="checkbox" data-link="'+i+'" '+(it.connection?"checked":"")+'> Zaznacz połączenie bezpośrednie (plan)</label>':"")+(app==="UB"?'<label class="routine-link">Cecha do CV: <select data-cv-feature="'+i+'"><option value="none" '+((it.cvFeature||"none")==="none"?"selected":"") +'>niepotwierdzona</option><option value="flight" '+(it.cvFeature==="flight"?"selected":"") +'>widoczna faza lotu</option><option value="turn180" '+(it.cvFeature==="turn180"?"selected":"") +'>obrót min. 180°</option></select></label>':"")+'</li>';
  }).join("")||'<li class="muted">Nie dodano jeszcze elementów.</li>';
  document.querySelectorAll("[data-up]").forEach(b=>b.onclick=()=>routineMove(Number(b.dataset.up),-1));
  document.querySelectorAll("[data-down]").forEach(b=>b.onclick=()=>routineMove(Number(b.dataset.down),1));
@@ -178,6 +178,7 @@ function routineRenderSequence(){
  document.querySelectorAll("[data-routine-preview]").forEach(b=>b.onclick=()=>showDetail(b.dataset.routinePreview));
  document.querySelectorAll("[data-dmt]").forEach(b=>b.onclick=()=>{const i=Number(b.dataset.dmt);routineItems.forEach((it,j)=>it.dismount=j===i?!it.dismount:false);routineRender();routineSave(true)});
  document.querySelectorAll("[data-link]").forEach(b=>b.onchange=()=>{routineItems[Number(b.dataset.link)].connection=b.checked;routineConnectionAudit();routineSave(true)});
+ document.querySelectorAll("[data-cv-feature]").forEach(b=>b.onchange=()=>{routineItems[Number(b.dataset.cvFeature)].cvFeature=b.value;routineConnectionAudit();routineSave(true)});
  const hint=$("#routineVaultHint");hint.hidden=app!=="VT";if(app==="VT"){const two=$("#routinePhase").value!=="qualification";hint.textContent=two?"W tej fazie wymagane są dwa różne skoki; wynik to średnia z dwóch skoków. Dodaj dwa różne skoki.":"Kwalifikacje / wielobój: wykonuje się jeden skok. Wybierz jeden skok do planu."}
 }
 function routineRenderRequirements(){
@@ -241,11 +242,19 @@ function routineConnectionAudit(){
    const a=items[i],b=items[i+1];if(!a.it.connection)continue;
    const rank=g=>/^[A-J]$/.test(String(g||""))?String(g).charCodeAt(0)-64:null;
    const va=rank(a.record.difficultyGroup),vb=rank(b.record.difficultyGroup);
-   if(va!==null&&vb!==null&&va>=4&&vb>=4)messages.push("Kandydat CV +0,10 · D + D lub trudniejsze · elementy "+(a.index+1)+"–"+(b.index+1)+". To nie jest naliczenie: D-Jury musi potwierdzić bezpośredniość, brak pustego/przejściowego wymachu, prawidłowe wykonanie i brak upadku.");
-   else messages.push("Połączenie "+(a.index+1)+"–"+(b.index+1)+": wymaga dalszej klasyfikacji. Nie naliczam CV.");
+   if(va===null||vb===null){messages.push("Połączenie "+(a.index+1)+"–"+(b.index+1)+": brak jednoznacznej litery trudności.");continue;}
+   const qa=a.it.cvFeature||"none",qb=b.it.cvFeature||"none";
+   if(va>=4&&vb>=4){
+    if(qa!=="none"&&qb!=="none")messages.push("Kandydat CV +0,10 · D + D lub trudniejsze · elementy "+(a.index+1)+"–"+(b.index+1)+". Oba elementy oznaczono jako mające lot lub obrót ≥180°. D-Jury musi potwierdzić cechy, bezpośredniość, brak pustego/przejściowego wymachu i brak upadku.");
+    else messages.push("D + D: spełniony próg wartości, ale niepotwierdzona cecha techniczna. Dla obu elementów zaznacz widoczny lot albo obrót min. 180°; inaczej nie wskazuję CV.");
+   }else if(va>=5&&vb>=5&&(qa==="flight"||qb==="flight")){
+    messages.push("Kandydat CV +0,20 · E + E, co najmniej jeden element oznaczony jako lotny. D-Jury musi potwierdzić bezpośredniość i wszystkie warunki FIG.");
+   }else if(((va>=6&&vb>=4)||(vb>=6&&va>=4))&&qa==="flight"&&qb==="flight"){
+    messages.push("Kandydat CV +0,20 · F + D lub trudniejsze, oba elementy oznaczone jako lotne. D-Jury musi potwierdzić bezpośredniość i wszystkie warunki FIG.");
+   }else messages.push("Połączenie "+(a.index+1)+"–"+(b.index+1)+": nie spełnia wykrytych formuł na podstawie obecnych oznaczeń. Nie naliczam CV.");
   }
-  if(!messages.length)messages.push("Zaznacz planowane połączenie między sąsiednimi elementami. Samo zaznaczenie nie przyznaje CV.");
-  host.innerHTML="<p class=\"notice\">Poręcze: wykrywany jest na razie tylko kandydat D + D (lub trudniejsze). Pozostałe formuły wymagają dodatkowych danych o locie i drążku.</p>"+messages.map(m=>"<p class=\"notice\">"+esc(m)+"</p>").join("");
+  if(!messages.length)messages.push("Zaznacz planowane połączenie bezpośrednie i określ cechę techniczną elementów. Samo zaznaczenie nie przyznaje CV.");
+  host.innerHTML="<p class=\"notice\">Poręcze: sprawdzane są progi D+D, E+E i F+D. Oznaczenie cechy jest ręczną deklaracją trenera, nie rozpoznaniem z filmu. Wynik nie jest dodawany do D. Formuła D (lot na tym samym drążku lub LB→HB) + C lub więcej na HB wymaga jeszcze oznaczenia kierunku i drążka zakończenia.</p>"+messages.map(m=>"<p class=\"notice\">"+esc(m)+"</p>").join("");
  }else if(app==="BB")host.innerHTML="<p class=\"notice\">Równoważnia: CV wymaga rodzaju elementów, kierunku, fazy lotu i efektu odbicia; SB wymaga sprawdzenia serii 3+ elementów. Katalog nie ma jeszcze kompletu tych metadanych — nie naliczam.</p>";
  else if(app==="FX")host.innerHTML="<p class=\"notice\">Ćwiczenia wolne: CV wymaga rozpoznania połączeń akrobatycznych bezpośrednich i pośrednich, linii akrobatycznych oraz połączeń mieszanych/tanecznych. Nie naliczam automatycznie.</p>";
  else host.innerHTML="<p class=\"notice\">Skok nie ma CV/SB.</p>";
