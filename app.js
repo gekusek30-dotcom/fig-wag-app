@@ -331,7 +331,7 @@ function routineConnectionAudit(){
     if(va===2&&vb===6){cv=.20;formula="B + F";}
     if(cv)messages.push("Kandydat BB CV +"+cv.toFixed(2)+" · "+formula+". Potwierdź dwa elementy lotne, odbicie po każdym, bezpośredniość i brak upadku.");
     else messages.push("Połączenie akrobatyczne "+(a.index+1)+"–"+(b.index+1)+": brak dopasowania do wskazanych progów CV.");
-   }else if(ka==="dance"&&kb==="dance"&&a.id!==b.id&&!routineIsDismount(a.record)&&!routineIsDismount(b.record)){
+   }else if(ka==="dance"&&kb==="dance"&&a.it.id!==b.it.id&&!routineIsDismount(a.record)&&!routineIsDismount(b.record)){
     if(va>=4&&vb>=4)messages.push("Kandydat BB CV +0,20 · D + D lub trudniejsze (taniec). Potwierdź różne elementy taneczne, bezpośredniość i brak upadku.");
     else if(va>=3&&vb>=3)messages.push("Kandydat BB CV +0,10 · C + C lub trudniejsze (taniec). Potwierdź różne elementy taneczne, bezpośredniość i brak upadku.");
     else messages.push("Połączenie taneczne: wartości nie spełniają progu C + C.");
