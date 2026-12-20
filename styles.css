@@ -263,3 +263,12 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .routine-audit-help>summary{padding:8px 0}
 .routine-audit-intro{font-size:11px;line-height:1.5}
 .routine-audit-result{margin:6px 0;padding:9px 11px;font-size:12px;line-height:1.45}
+
+
+/* Small question-mark controls for element help and media previews. */
+.routine-candidate .routine-preview,.routine-item .inline-preview{display:inline-grid;place-items:center;width:34px;height:34px;min-height:34px;padding:0;border:1px solid #71849b;border-radius:50%;background:#17283e;color:#e5c985;font:700 15px Manrope;cursor:pointer;flex:0 0 34px}
+.routine-item .inline-preview{margin-top:7px}
+.routine-candidate .routine-preview:hover,.routine-item .inline-preview:hover{border-color:var(--gold);background:#22364d}
+.element-visual{margin-top:16px}
+#detailFigure{display:block;width:100%;min-height:300px;border:1px solid #30445b;border-radius:8px;background:#fff}
+@media(max-width:520px){#detailFigure{min-height:250px}.routine-candidate .routine-preview{width:36px;height:36px;flex-basis:36px}}
