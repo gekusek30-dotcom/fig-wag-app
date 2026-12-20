@@ -209,10 +209,10 @@ function routineRenderSequence(){
  document.querySelectorAll("[data-fx-turn-tech]").forEach(b=>b.onchange=()=>{routineItems[Number(b.dataset.fxTurnTech)].fxTurnOppositeStep=b.checked;routineConnectionAudit();routineSave(true)});
  document.querySelectorAll("[data-cv-feature]").forEach(b=>b.onchange=()=>{routineItems[Number(b.dataset.cvFeature)].cvFeature=b.value;routineConnectionAudit();routineSave(true)});
  document.querySelectorAll("[data-cv-hb]").forEach(b=>b.onchange=()=>{routineItems[Number(b.dataset.cvHb)].onHighBar=b.checked;routineConnectionAudit();routineSave(true)});
- document.querySelectorAll("[data-root-entry]").forEach(b=>b.onchange=()=>{routineItems[Number(b.dataset.rootEntry)].rootEntry=b.value;routineRenderSummary();routineConnectionAudit();routineSave(true)});
- document.querySelectorAll("[data-root-direction]").forEach(b=>b.onchange=()=>{routineItems[Number(b.dataset.rootDirection)].rootDirection=b.value;routineRenderSummary();routineConnectionAudit();routineSave(true)});
- document.querySelectorAll("[data-root-grip]").forEach(b=>b.onchange=()=>{routineItems[Number(b.dataset.rootGrip)].rootGrip=b.value;routineRenderSummary();routineConnectionAudit();routineSave(true)});
- document.querySelectorAll("[data-root-exception]").forEach(b=>b.onchange=()=>{routineItems[Number(b.dataset.rootException)].rootException=b.checked;routineRenderSummary();routineConnectionAudit();routineSave(true)});
+ document.querySelectorAll("[data-root-entry]").forEach(b=>b.onchange=()=>{routineItems[Number(b.dataset.rootEntry)].rootEntry=b.value;routineRenderSequence();routineRenderSummary();routineConnectionAudit();routineSave(true)});
+ document.querySelectorAll("[data-root-direction]").forEach(b=>b.onchange=()=>{routineItems[Number(b.dataset.rootDirection)].rootDirection=b.value;routineRenderSequence();routineRenderSummary();routineConnectionAudit();routineSave(true)});
+ document.querySelectorAll("[data-root-grip]").forEach(b=>b.onchange=()=>{routineItems[Number(b.dataset.rootGrip)].rootGrip=b.value;routineRenderSequence();routineRenderSummary();routineConnectionAudit();routineSave(true)});
+ document.querySelectorAll("[data-root-exception]").forEach(b=>b.onchange=()=>{routineItems[Number(b.dataset.rootException)].rootException=b.checked;routineRenderSequence();routineRenderSummary();routineConnectionAudit();routineSave(true)});
  document.querySelectorAll("[data-bb-kind]").forEach(b=>b.onchange=()=>{routineItems[Number(b.dataset.bbKind)].bbKind=b.value;routineConnectionAudit();routineSave(true)});
  document.querySelectorAll("[data-bb-dir]").forEach(b=>b.onchange=()=>{routineItems[Number(b.dataset.bbDir)].bbDirection=b.value;routineConnectionAudit();routineSave(true)});
  document.querySelectorAll("[data-bb-rebound]").forEach(b=>b.onchange=()=>{routineItems[Number(b.dataset.bbRebound)].bbRebound=b.checked;routineConnectionAudit();routineSave(true)});
