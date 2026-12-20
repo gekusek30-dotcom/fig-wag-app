@@ -233,3 +233,11 @@ button{font-family:inherit}
 
 /* Keep the additional D-score counter consistent with the compact summary grid. */
 .routine-summary #routineCountedNumber{font-variant-numeric:tabular-nums}
+
+
+/* Visual hierarchy for CV/SB audit: candidate, warning and neutral guidance. */
+.routine-connection-audit #routineConnectionAudit>.routine-audit-intro{color:#aab8c8;background:#101d2b;border-left-color:#60758d}
+.routine-connection-audit #routineConnectionAudit>.routine-audit-result{border-left-width:3px}
+.routine-connection-audit #routineConnectionAudit>.routine-audit-result.is-candidate{border-color:#806c42;border-left-color:#e2bd70;background:rgba(216,180,106,.09);color:#f0d7a4}
+.routine-connection-audit #routineConnectionAudit>.routine-audit-result.is-warning{border-color:#684b42;border-left-color:#d58b68;background:rgba(173,91,62,.09);color:#e7b6a0}
+.routine-connection-audit #routineConnectionAudit>.routine-audit-result.is-neutral{border-left-color:#526b85}
