@@ -248,7 +248,7 @@ function routineConnectionAudit(){
    const va=rank(a.record.difficultyGroup),vb=rank(b.record.difficultyGroup);
    if(va===null||vb===null){messages.push("Połączenie "+(a.index+1)+"–"+(b.index+1)+": brak jednoznacznej litery trudności.");continue;}
    const qa=a.it.cvFeature||"none",qb=b.it.cvFeature||"none";
-   if(va>=4&&vb>=3&&(qa==="flight-same-bar"||qa==="flight-LB-HB")&&b.it.onHighBar&&hasFlightOrTurn(qb)){
+   if(va===4&&vb>=3&&(qa==="flight-same-bar"||qa==="flight-LB-HB")&&b.it.onHighBar&&(vb>4||hasFlightOrTurn(qb))){
     messages.push("Kandydat CV +0,20 · D w locie (ten sam drążek lub LB→HB) + C lub trudniejszy na HB, w tej kolejności. Potwierdź technikę, bezpośredniość i brak upadku.");
    }else if(va===5&&vb===5&&(hasFlight(qa)||hasFlight(qb))){
     messages.push("Kandydat CV +0,20 · E + E, co najmniej jeden element lotny. D-Jury musi potwierdzić bezpośredniość i wszystkie warunki FIG.");
@@ -257,7 +257,7 @@ function routineConnectionAudit(){
    }else if(va>=4&&vb>=4){
     if(hasFlightOrTurn(qa)&&hasFlightOrTurn(qb))messages.push("Kandydat CV +0,10 · D + D lub trudniejsze · elementy "+(a.index+1)+"–"+(b.index+1)+". Oba oznaczono jako lotne lub z obrotem ≥180°. D-Jury musi potwierdzić cechy, bezpośredniość, brak pustego/przejściowego wymachu i brak upadku.");
     else messages.push("D + D: próg wartości spełniony, ale brakuje wymaganej cechy. Dla obu elementów potwierdź lot lub obrót min. 180°.");
-   }else if(va>=4&&vb>=3&&(qa==="flight-same-bar"||qa==="flight-LB-HB")&&!b.it.onHighBar){
+   }else if(va===4&&vb>=3&&(qa==="flight-same-bar"||qa==="flight-LB-HB")&&!b.it.onHighBar){
     messages.push("Możliwa formuła D + C lub trudniejszy: potwierdź, czy drugi element jest wykonywany na wysokim drążku (HB), oraz jego lot lub obrót ≥180°.");
    }else messages.push("Połączenie "+(a.index+1)+"–"+(b.index+1)+": nie spełnia wykrytych formuł na podstawie obecnych oznaczeń. Nie naliczam CV.");
   }
