@@ -189,3 +189,13 @@ button{font-family:inherit}
  .routine-link select{width:100%;min-width:0}
  .routine-item-main b{font-size:11px}
 }
+
+/* Progressive disclosure: keep secondary explanations out of the main flow */
+.info-tip{position:relative;display:inline-block;margin:0 0 12px}
+.info-tip>summary{display:grid;place-items:center;list-style:none;width:25px;height:25px;border:1px solid #71849b;border-radius:50%;color:#d9e3ef;font-size:13px;font-weight:700;cursor:pointer}
+.info-tip>summary::-webkit-details-marker,.info-panel>summary::-webkit-details-marker{display:none}
+.info-tip>div{position:absolute;z-index:20;top:32px;left:0;width:min(290px,calc(100vw - 48px));padding:12px 14px;border:1px solid #405672;border-radius:9px;background:#17283e;box-shadow:0 12px 30px #0008;color:#dce5ef;font-size:12px;line-height:1.55}
+.info-panel{margin:10px 0;padding:0 12px;border:1px solid #304660;border-radius:8px;background:#101d30}
+.info-panel>summary{padding:10px 0;color:#d8bd83;font-size:11px;font-weight:700;cursor:pointer;list-style:none}
+.info-panel>.notice{margin:0 0 12px;padding:0;border:0;background:transparent}
+@media(hover:hover){.info-tip:not([open]):hover>div{display:block}.info-tip:not([open])>div{display:none}}
