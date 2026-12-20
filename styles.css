@@ -42,3 +42,5 @@ button{touch-action:manipulation}
 
 /* Disabled candidate: this FIG element is already present in the routine */
 .routine-add:disabled{opacity:.55;cursor:not-allowed;background:#263444;border-color:#3a4a5d;color:#aab7c6}
+
+.app-credit{margin:30px 18px 105px;padding:18px 0 4px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:6px;text-align:center}.app-credit span{font-size:9px;letter-spacing:1.6px;color:var(--muted)}.app-credit strong{font:600 12px "DM Sans",sans-serif;color:#d9bd83}
