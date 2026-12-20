@@ -1,6 +1,13 @@
 {
-  "schemaVersion": 3,
-  "description": "Rejestr wyłącznie własnych, zweryfikowanych animacji WAG. Każdy materiał wymaga metadanych weryfikacji względem źródła FIG oraz opisu co najmniej trzech faz ruchu.",
   "elements": {},
-  "references": {}
+  "references": {
+    "FX-5.101": {
+      "provider": "youtube",
+      "kind": "related-drill",
+      "videoId": "jFc8-sxWKfc",
+      "title": "Age Group Programme – Floor Exercise 3.2",
+      "url": "https://www.youtube.com/watch?v=jFc8-sxWKfc",
+      "note": "Materiał World Gymnastics Education Channel opisuje ćwiczenie „snap down (Korbut) onto mini-tramp and salto backward tucked”. Zawiera salto w tył kuczne, ale jest to ćwiczenie złożone, a nie izolowana demonstracja elementu FIG FX-5.101. Oglądaj jako materiał powiązany; nie traktuj go jako wzorca pełnej techniki ani potwierdzenia wszystkich wariantów z komórki 5.101."
+    }
+  }
 }
