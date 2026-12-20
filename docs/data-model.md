@@ -37,21 +37,21 @@ Wdrożone funkcje obejmują wyszukiwanie po numerze FIG, nazwie angielskiej, pol
 
 ## Braki modelu potrzebne do pełnych reguł
 
-- Audyt 444 rekordów wykazał, że katalog nie zawiera obecnie pola identyfikującego `root skill` / korzeń elementu. Nie da się więc wiarygodnie automatycznie sprawdzić limitu trzech elementów z tego samego root skill na UB na podstawie obecnych danych. Sama kategoria katalogowa nie jest wystarczającym zamiennikiem root skill.
+- Katalog nie zawiera zweryfikowanego pola `root skill`. Aplikacja nie zgaduje go z numeru kategorii. W konfiguratorze UB trener ręcznie opisuje wejście, kierunek obrotu i chwyt; na tej podstawie aplikacja grupuje korzenie, liczy chronologicznie maksymalnie trzy elementy z danego korzenia i uwzględnia wyjątki FIG dla kipów, giantów oraz castów do stania na rękach. To kontrola oparta na deklaracji trenera, nie automatyczna klasyfikacja elementów.
 - Model nie opisuje jeszcze pełnych właściwości połączeń: rodzaju połączenia, relacji między elementami, warunków technicznych i reguł zależnych od przyrządu. Samo zaznaczenie połączenia nie wystarcza do naliczenia CV/SB.
 - Na FX trener ręcznie wskazuje element DMT. Aplikacja nie modeluje jeszcze przebiegu ani liczby linii akrobatycznych.
 
 ## Dalszy rozwój
 
 1. Systematyczne rozszerzanie katalogu o kolejne zweryfikowane elementy i warianty ze wszystkich przyrządów.
-2. Uzupełnienie danych o root skill oraz jawny model połączeń, na podstawie zweryfikowanych reguł FIG.
+2. Uzupełnienie katalogu o zweryfikowane metadane root skill i jawny model połączeń, aby ograniczyć ręczne oznaczenia trenera.
 3. Pełna implementacja CV/SB i reguł powtórzeń, z testami przykładów FIG.
 4. Testy eksperckie zgodności danych i punktacji z aktualnymi dokumentami FIG.
 5. Multimedia, materiały szkoleniowe i aktualności FIG.
 
 ## Bezpieczeństwo merytoryczne
 
-Nie wyliczać D-score z samej sumy wartości elementów. Na UB, BB i FX liczy się maksymalnie osiem najwyższych DV, z obowiązkowym zeskokiem; na BB i FX w ośmiu elementach muszą znaleźć się co najmniej 3 elementy taneczne, 3 akrobatyczne i 2 opcjonalne. Dochodzą CR, CV oraz zależne od przyrządu bonusy. Konfigurator pokazuje częściową sumę DV + ręcznie potwierdzone CR. Audyt CV/SB wskazuje wybrane kandydatury na UB, BB i FX na podstawie ręcznych deklaracji trenera; nie dodaje tych wartości do D-score. Nie kontroluje jeszcze wszystkich ograniczeń powtórzeń. Na UB pozostaje do wdrożenia limit trzech elementów z tego samego root skill; na FX ręcznie oznaczany jest najwyższy DV z ostatniej liczonej linii akrobatycznej.
+Nie wyliczać D-score z samej sumy wartości elementów. Na UB, BB i FX liczy się maksymalnie osiem najwyższych DV, z obowiązkowym zeskokiem; na BB i FX w ośmiu elementach muszą znaleźć się co najmniej 3 elementy taneczne, 3 akrobatyczne i 2 opcjonalne. Dochodzą CR, CV oraz zależne od przyrządu bonusy. Konfigurator pokazuje częściową sumę DV + ręcznie potwierdzone CR. Audyt CV/SB wskazuje wybrane kandydatury na UB, BB i FX na podstawie ręcznych deklaracji trenera; nie dodaje tych wartości do D-score. Nie kontroluje jeszcze wszystkich ograniczeń powtórzeń. Na UB limit trzech elementów z tego samego root skill jest kontrolowany na podstawie ręcznych oznaczeń wejścia, kierunku i chwytu; na FX ręcznie oznaczany jest najwyższy DV z ostatniej liczonej linii akrobatycznej.
 
 
 ## Ochrona przed powtórzeniem tego samego elementu
