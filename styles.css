@@ -253,3 +253,13 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
  .routine-item-actions button{min-width:40px;min-height:40px}
  .routine-item-details>summary{min-height:42px}
 }
+
+/* Compact secondary explanations in routine builder */
+.cr-help{margin-top:3px}
+.cr-help>summary{display:inline-block;color:#9eafc4;font-size:10px;cursor:pointer;list-style:none}
+.cr-help>summary:before{content:"ⓘ ";color:#d8bd83}
+.cr-help>small{display:block;margin-top:5px;max-width:48rem;color:#c0ccda;font-size:11px;line-height:1.45}
+.routine-audit-help{margin:8px 0}
+.routine-audit-help>summary{padding:8px 0}
+.routine-audit-intro{font-size:11px;line-height:1.5}
+.routine-audit-result{margin:6px 0;padding:9px 11px;font-size:12px;line-height:1.45}
