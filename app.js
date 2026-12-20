@@ -233,7 +233,24 @@ function routineRenderSummary(){
  $("#routinePartialD").textContent=partialD.toFixed(2);
  $("#routineStatus").textContent=(valid?"Podgląd częściowy D: spełnione sprawdzane warunki; sprawdź uwagi poniżej. ":"Plan D wymaga uzupełnienia: ")+status.join(" ")+" Liczba wybranych do DV: "+countedNumber+(app==="VT"?" skok(i).":" / 8 elementów.")+" Oznaczone połączenia: "+links+". CV i bonusy nie są doliczane, więc wynik jest częściowy, a nie oficjalnym D-score.";
 }
-function routineRender(){routineRenderCandidates();routineRenderSequence();routineRenderRequirements();routineRenderSummary()}
+function routineConnectionAudit(){
+ const app=$("#routineApp").value,host=$("#routineConnectionAudit");if(!host)return;
+ const items=routineItems.map((it,index)=>({it,index,record:records.find(x=>x.id===it.id)})).filter(x=>x.record),messages=[];
+ if(app==="UB"){
+  for(let i=0;i<items.length-1;i++){
+   const a=items[i],b=items[i+1];if(!a.it.connection)continue;
+   const rank=g=>/^[A-J]$/.test(String(g||""))?String(g).charCodeAt(0)-64:null;
+   const va=rank(a.record.difficultyGroup),vb=rank(b.record.difficultyGroup);
+   if(va!==null&&vb!==null&&va>=4&&vb>=4)messages.push("Kandydat CV +0,10 · D + D lub trudniejsze · elementy "+(a.index+1)+"–"+(b.index+1)+". To nie jest naliczenie: D-Jury musi potwierdzić bezpośredniość, brak pustego/przejściowego wymachu, prawidłowe wykonanie i brak upadku.");
+   else messages.push("Połączenie "+(a.index+1)+"–"+(b.index+1)+": wymaga dalszej klasyfikacji. Nie naliczam CV.");
+  }
+  if(!messages.length)messages.push("Zaznacz planowane połączenie między sąsiednimi elementami. Samo zaznaczenie nie przyznaje CV.");
+  host.innerHTML="<p class=\"notice\">Poręcze: wykrywany jest na razie tylko kandydat D + D (lub trudniejsze). Pozostałe formuły wymagają dodatkowych danych o locie i drążku.</p>"+messages.map(m=>"<p class=\"notice\">"+esc(m)+"</p>").join("");
+ }else if(app==="BB")host.innerHTML="<p class=\"notice\">Równoważnia: CV wymaga rodzaju elementów, kierunku, fazy lotu i efektu odbicia; SB wymaga sprawdzenia serii 3+ elementów. Katalog nie ma jeszcze kompletu tych metadanych — nie naliczam.</p>";
+ else if(app==="FX")host.innerHTML="<p class=\"notice\">Ćwiczenia wolne: CV wymaga rozpoznania połączeń akrobatycznych bezpośrednich i pośrednich, linii akrobatycznych oraz połączeń mieszanych/tanecznych. Nie naliczam automatycznie.</p>";
+ else host.innerHTML="<p class=\"notice\">Skok nie ma CV/SB.</p>";
+}
+function routineRender(){routineRenderCandidates();routineRenderSequence();routineRenderRequirements();routineRenderSummary();routineConnectionAudit()}
 function routineChangeApp(){routineItems=[];routineChecks={};routineConnections={};$("#routineSearch").value="";routineRender();routineSave(true)}
 $("#routineApp").addEventListener("change",routineChangeApp);
 $("#routinePhase").addEventListener("change",()=>{routineRenderSequence();routineRenderSummary();routineSave(true)});
