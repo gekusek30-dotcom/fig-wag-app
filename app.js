@@ -271,7 +271,7 @@ function routineRenderSummary(){
  $("#routineCR").textContent=app==="VT"?"—":cr+" / 4";
  $("#routineCRValue").textContent=app==="VT"?"—":crValue.toFixed(2);
  $("#routinePartialD").textContent=partialD.toFixed(2);
- $("#routineStatus").textContent=(valid?"Podgląd częściowy D: spełnione sprawdzane warunki; sprawdź uwagi poniżej. ":"Plan D wymaga uzupełnienia: ")+status.join(" ")+" Liczba wybranych do DV: "+countedNumber+(app==="VT"?" skok(i).":" / 8 elementów.")+" Oznaczone połączenia: "+links+". CV i bonusy nie są doliczane, więc wynik jest częściowy, a nie oficjalnym D-score.";
+ $("#routineStatus").innerHTML="<strong>"+(valid?"Wstępna kontrola zakończona":"Wymaga poprawy")+"</strong><details class=\"routine-status-details\"><summary>"+(status.length?"Pokaż "+status.length+" uwag":"Szczegóły obliczeń")+"</summary><ul>"+(status.length?status.map(m=>"<li>"+esc(m)+"</li>").join(""):"<li>Brak wykrytych problemów w sprawdzanych warunkach.</li>")+"<li>Elementy liczone do DV: "+countedNumber+(app==="VT"?" skok(i).":" / 8.")+"</li><li>Oznaczone połączenia: "+links+". CV i bonusy nie są doliczane do wyniku.</li></ul></details>";
 }
 function routineConnectionAudit(){
  const app=$("#routineApp").value,host=$("#routineConnectionAudit");if(!host)return;
