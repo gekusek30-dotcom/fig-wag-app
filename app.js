@@ -115,7 +115,7 @@ function routineType(x){
 function routineLoad(){
  const saved=readLocal(ROUTINE_KEY,null);if(!saved||typeof saved!=="object")return;
  $("#routineAthlete").value=saved.athlete||"";$("#routineCompetition").value=saved.competition||"";$("#routineDate").value=saved.date||"";$("#routineCategory").value=saved.category||"";$("#routineApp").value=saved.app||"UB";$("#routinePhase").value=saved.phase||"qualification";
- routineItems=Array.isArray(saved.items)?saved.items.filter(x=>x&&typeof x.id==="string").filter((x,i,arr)=>arr.findIndex(y=>y.id===x.id)===i).map(x=>({...x})): [];
+ routineItems=Array.isArray(saved.items)?saved.items.filter(x=>x&&typeof x.id==="string").map(x=>({...x})): [];
  routineChecks=saved.checks&&typeof saved.checks==="object"?saved.checks:{};
  routineConnections=saved.connections&&typeof saved.connections==="object"?saved.connections:{};
 }
@@ -126,17 +126,16 @@ function routineSave(silent=false){
 function routineRenderCandidates(){
  const q=$("#routineSearch").value.trim().toLowerCase(),app=$("#routineApp").value;
  const found=routineRecords().filter(x=>[x.id,x.catalogNumber,x.name,x.namePl||"",x.difficultyGroup||"",x.categoryName||""].join(" ").toLowerCase().includes(q)).slice(0,35);
- $("#routineCandidates").innerHTML=found.length?found.map(x=>{const alreadyAdded=routineItems.some(item=>item.id===x.id);return '<div class="routine-candidate"><span class="routine-candidate-text"><b>'+esc(x.catalogNumber)+' · '+esc(x.namePl||x.name)+'</b><small>'+esc(x.name)+' · '+esc(x.categoryName||"")+'</small></span><strong>'+(typeof x.difficultyValue==="number"?x.difficultyValue.toFixed(1):"—")+'</strong><button type="button" class="routine-preview" data-routine-preview="'+esc(x.id)+'">Podgląd</button><button type="button" class="routine-add" data-routine-add="'+esc(x.id)+'" '+(alreadyAdded?'disabled aria-label="Element już dodany"':'')+'>'+(alreadyAdded?'Dodano':'Dodaj')+'</button></div>'}).join(""):'<p class="muted">Brak elementów w aktualnie zaimportowanej bazie.</p>';
+ $("#routineCandidates").innerHTML=found.length?found.map(x=>{const alreadyAdded=routineItems.some(item=>item.id===x.id);return '<div class="routine-candidate"><span class="routine-candidate-text"><b>'+esc(x.catalogNumber)+' · '+esc(x.namePl||x.name)+'</b><small>'+esc(x.name)+' · '+esc(x.categoryName||"")+'</small></span><strong>'+(typeof x.difficultyValue==="number"?x.difficultyValue.toFixed(1):"—")+'</strong><button type="button" class="routine-preview" data-routine-preview="'+esc(x.id)+'">Podgląd</button><button type="button" class="routine-add" data-routine-add="'+esc(x.id)+'" '+''+'>'+(alreadyAdded?'Dodaj ponownie · 0 DV':'Dodaj')+'</button></div>'}).join(""):'<p class="muted">Brak elementów w aktualnie zaimportowanej bazie.</p>';
  document.querySelectorAll("[data-routine-add]").forEach(b=>b.onclick=()=>routineAdd(b.dataset.routineAdd));
  document.querySelectorAll("[data-routine-preview]").forEach(b=>b.onclick=()=>showDetail(b.dataset.routinePreview));
 }
 function routineAdd(id){
  const x=records.find(r=>r.id===id);if(!x||x.app!==$("#routineApp").value)return;
- if(routineItems.some(item=>item.id===x.id)){
-  $("#routineSaved").textContent="Tego samego elementu FIG nie można dodać ponownie do układu. Powtórzenie nie otrzyma drugiej wartości trudności (DV).";
-  routineRenderCandidates();return;
- }
- routineItems.push({id:x.id,connection:false});$("#routineSaved").textContent="Dodano element do układu.";routineRender();routineRenderCandidates();routineSave(true);
+ const repeated=routineItems.some(item=>item.id===x.id);
+ routineItems.push({id:x.id,connection:false});
+ $("#routineSaved").textContent=repeated?"Dodano powtórzenie. FIG nie przyzna drugiej wartości DV za ten sam element.":"Dodano element do układu.";
+ routineRender();routineRenderCandidates();routineSave(true);
 }
 function routineMove(i,delta){const j=i+delta;if(j<0||j>=routineItems.length)return;[routineItems[i],routineItems[j]]=[routineItems[j],routineItems[i]];routineRender();routineSave(true)}
 function routineRemove(i){routineItems.splice(i,1);routineRender();routineSave(true)}
@@ -164,8 +163,10 @@ function routineCounted(){
 function routineRenderSequence(){
  const app=$("#routineApp").value;
  $("#routineCount").textContent=routineItems.length+" ELEMENTÓW";
+ const seenInSequence=new Set();
  $("#routineSequence").innerHTML=routineItems.map((it,i)=>{
   const x=records.find(r=>r.id===it.id);if(!x)return "";
+  const repeated=seenInSequence.has(it.id);seenInSequence.add(it.id);
   const dmt=app==="FX"&&it.dismount;
   const dmtButton=app==="FX"&&routineType(x)==="Acro"
    ?'<button data-dmt="'+i+'" aria-label="Oznacz jako zeskok" title="Oznacz jako zeskok">'+(dmt?"DMT":"D")+'</button>':"";
@@ -207,7 +208,7 @@ function routineRenderSummary(){
   const dismountItems=app==="FX"?items.filter(x=>x._routineDismount&&routineType(x)==="Acro"):items.filter(x=>routineIsDismount(x));
   const dismount=dismountItems.length>0;
   if(counted.length<8){valid=false;status.push("Dodaj elementy do podglądu 8 liczonych trudności. Na BB/FX wymagany układ wyboru to 3 taneczne, 3 akrobatyczne i 2 dowolne.")}
-  if(new Set(items.map(x=>x.id)).size<items.length)status.push("Powtórzony numer elementu nie jest ponownie zaliczany do DV w tym podglądzie.");
+  if(new Set(items.map(x=>x.id)).size<items.length)status.push("Powtórzenia tego samego elementu pozostają w kolejności układu, ale zgodnie z pkt 7.2.1 b FIG tylko pierwsze wystąpienie otrzymuje DV. Powtórzenie oznaczono jako 0 DV; ewentualne CV wymaga osobnej oceny reguł połączeń.");
   if(!dismount){valid=false;status.push(app==="FX"?"Oznacz element o najwyższej DV z ostatniej liczonej linii akrobatycznej jako DMT.":"Dodaj element zeskoku z kategorii 6.000.");}
   if((app==="UB"||app==="BB")&&dismountItems.length!==1){valid=false;status.push("W układzie na poręczach i równoważni powinien być dokładnie jeden zeskok z kategorii 6.000.");}
   if(app==="FX"&&dismountItems.length!==1){valid=false;status.push("Na wolnych ćwiczeniach oznacz dokładnie jeden element jako DMT. Wskaż najwyższą trudność z ostatniej liczonej linii akrobatycznej.");}
