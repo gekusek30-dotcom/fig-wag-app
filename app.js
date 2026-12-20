@@ -281,7 +281,7 @@ function routineAuditMarkup(intro,messages){
   const kind=candidate?"is-candidate":warning?"is-warning":"is-neutral";
   return '<p class="notice routine-audit-result '+kind+'">'+esc(message)+'</p>';
  }).join("");
- return '<p class="notice routine-audit-intro">'+esc(intro)+'</p>'+results;
+ return '<details class="info-panel routine-audit-help"><summary>ⓘ Jak działa kontrola połączeń?</summary><p class="notice routine-audit-intro">' +esc(intro)+'</p></details>'+results;
 }
 function routineConnectionAudit(){
  const app=$("#routineApp").value,host=$("#routineConnectionAudit");if(!host)return;
